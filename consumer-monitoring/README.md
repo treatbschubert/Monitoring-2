@@ -1,4 +1,4 @@
-更新日時: 2026年11月29日（日）02:52 JST
+更新日時: 2026年11月29日（日）03:17 JST
 
 【ニュース】
 
@@ -8,11 +8,15 @@
 
 ○11月26日 [自民、税収偏在是正で折り合わず 税調で地方要求、東京都側が反発](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aV1lsaDVVVU9aRUpUV0d3WDd4V1dHajJHRHBPdUI0UmZUYzM3eU52WDJyb2RxT0h5RUVGSVNuclRGT0FKdzdqQ0NfMFRlYlNPQTZKeEJNb2ZudEU2REVidkpIbUZKMjBI?oc=5) 山陽新聞
 
+○11月27日 [税収の偏在是正「断固反対」と小池都知事](https://news.google.com/rss/articles/CBMihAFBVV95cUxOVGY2RDdma3lTMzVDWHlpZk1wWlFJUFlxd1dPQ3NRZlhETE1KWlpHemNMSm1KUHZVSlJrdGZDaXZyNFk2SWdLWmFIdDktbHFqUnJ1QzZlRnh6d0FlTm1pQjJpSDJTUVhNc3g0NjFqSVhwak5CYnJyNVZybHNPdlRCRFRmVmvSAYQBQVVfeXFMTlRmNkQ3Zmt5UzM1Q1h5aWZNcFpRSVBZcXdXT0NzUWZYRExNSlpaR3pjTEptSlB2VUpSa3RmQ2l2cjRZNklnS1phSHQ5LWxxalJydUM2ZUZ4endBZU5taUIyaUgyU1FYTXN4NDYxaklYcGpOQmJycjVWcmxzT3ZUQkRUZlZr?oc=5) 大分合同新聞
+
 ○11月27日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
 
 ○11月27日 [「東京狙い撃ちは断じて認められない」…税収の「偏在是正」巡り、自民都連が小野寺党税調会長に申し入れ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UVEljU0N2c284czlZdjVVUklJb2RqSS1ZdC16V3lBUzRvOS1RVHd4ZDhWUXJ3VFhkZERWVDczOFUzNlZOU0t1azRtaHU1X0lKMGc0a0xGbWZLWnZ5QVgtY2c1YXRYUQ?oc=5) 読売新聞
 
-○11月27日 [地方と東京、税収巡り溝 一極集中是正策、都知事は反対](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qMnRnbXF1LTNoRFRUeURuU3dHMkRxZFdHeUo1czJkZmRyeldITXhpVkJwWjlRMEdhcDZ1YWFFclBTak5rSFlmVHBOUDdMYmkw?oc=5) 日本海新聞
+○11月27日 [地方と東京、税収巡り溝 一極集中是正策、都知事は反対 - - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93bWFSSDFwY0w4NVFqcTM3QTd0NEd2d2MxVkY2YU1QODl6ZlhNVC1OdFBDTFpCZUExMzB0c3J3eVRVS19Za2kzV3RONU9ucHBac0RQU213?oc=5) 佐賀新聞
+
+○11月27日 [【写真】地方と東京、税収巡り溝 一極集中是正策、都知事は反対](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nSV80TDZ4T2FQSEs5V1NJQzF3ZHJ6azd2UXhCZnptS1lvVy1vY3A5NHRsS0dSM1UwMHlMX2ZRUE1VRFFPS192Z2wtalVva0s0dEhURGZKNW5XMGxCLTlRbXFCMEN6Rjg?oc=5) 南日本新聞
 
 ○11月27日 [小池百合子 若いころから人と違う道を選んできた （3ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mS09GVElFOFNQRDhlS1Y5Z21wWXZhS2xIc0JmSjlwNXFnUjZlaHBJUFhIbThkYzMxM29zbS15dzRReFBEWWhwMkhKRzBiTVhwS2RZWVN2RmVaRG9fenhv?oc=5) 日本経済新聞
 
@@ -22,17 +26,19 @@
 
 ○11月27日 [小池都知事、全国知事会の議論を批判「東京を相手に闘う知事会」「都税を狙う不合理な措置には断固反対」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uXzczaDVkVjc5LVZKUnkzdTNnOEEzNkhrYjZpV2NtSDV6cDJZNDJOajhjRzJac3M2c0lVQ2lxa1RrNzc5cVhkQW5YN0dNSS0xUU5QOUNQV3FYWVZqbzBxc3dJWVVrQQ?oc=5) 読売新聞
 
+○11月27日 [地方と東京、税収巡り溝 一極集中是正策、都知事は反対](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2eUJxZ2R2eEhWYTlTd3o2Y3RCeEZHclg4ZW1MSEE3Wk16YTdmWnlMWFl3dnplNFIwdms0b1VBcWFBMmloN0ZsZ24zLUVTUlVwMGdwbm9ESXJxLWU3VzJkV2I2SUs0N2M?oc=5) 山陽新聞
+
 ○11月27日 [旧こどもの城跡地周辺「智の創造拠点」へ 小池百合子知事「図書館は世界である種のブーム」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zSU0xc0lkRVlXM2h3eHBJQnc4NkdpTzZRQWI4OHV4ck5DQ2hvbnN5SV8yNGpiVnhuZEpiWEp4Z1hERTVwLVg4MmNaVVBjLTdrUmtj?oc=5) 東京新聞
 
 ○11月27日 [知事会は「東京を相手に闘っている」 小池都知事が発言、異論相次ぐ 「東京都」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83ajE1X29PNlp1dzBfTmlFc0VNM1pRSlgxNmZFNWdGcjIyNWw0T0FaNTZmdmRrVWEyZEdBcFpUTGJFenFOWU9KaDd6N1YzZ0pqaktiaEp5SzZQRy1YaEY3SS1kY3RkdWc?oc=5) 朝日新聞
-
-○11月27日 [発言する小池都知事](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CR0w0OGk0d1VzdTNhZVd1Nnp1eEhyTWlIUjRuRzRKWFNlODlJeFZWbmNvdkFqRFdYVTlMLUxIek11aDR0aVNBR2RBc0xTQ01LOHJuRHBwSQ?oc=5) 新橋経済新聞
 
 ○11月27日 [発言する小池都知事](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Fbll1NmZFRWF5WEtCTUgzckpoQW5hMHF6RkdvaS1SZG9xUGM2U1V4RHZoNEtudENMTElleUkyQmtfajdGVnRfdktfU1RaS3o3?oc=5) 佐賀経済新聞
 
 ○11月27日 [発言する小池都知事](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GcnVyT1BvSXc1NHhlRDFqakIyUnhGbUY5aXdqdVBNaXA4SXQxSWF5NmZvdVY2cmcteDFEY1QtTEhLblVGdlRaMXdqaHlsd0JTMWc?oc=5) 小樽経済新聞
 
 ○11月27日 [藤井総務相の「東京一極集中の是正」発言 自民都連が抗議](https://news.google.com/rss/articles/CBMiaEFVX3lxTE93Z2J1YWx2VEVaWWRhdElkSVVlQURkR0FDenBlamJKSzM5a2wzTGl5VHhzcmliOUFqMGxSZUx6RTBTc2Z1cV8zd0pYakpXNWM5dGdiU2dLc3VkMFBVUlhDVTVnVC1sUzlB?oc=5) 毎日新聞
+
+○11月27日 [発言する小池都知事](https://news.google.com/rss/articles/CBMiV0FVX3lxTE45eEl3M3QwSnFPWDdoSzhJQll5d0tGSk1RM29OZmtyWW5vWHJmT0VwMXAtV3pteTRZMHJLaFZZZEsxQzhBX3cycmtjeWpMZU5ueHVZeHNsbw?oc=5) 品川経済新聞
 
 ○11月28日 [「東京相手に戦う知事会としか映らない」…小池百合子知事が税収の偏在是正を言われて不満隠さず](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3MDctbldaNG1vVFcxRWxCMGZDTHFkT1hEUmF1R1J4T05YQVJvSkNOcmU5Vnl5VjI1UlFWSldoQi1ocWtYUF9JMFQycmoyaHRmSkpN?oc=5) 東京新聞
 
@@ -52,6 +58,8 @@
 
 ○11月17日 [Omura advances Japan casino resort plan for 2030s opening](https://news.google.com/rss/articles/CBMicEFVX3lxTE54bUtIX3JoU3V5amhjVEt3NFF3dHRyS2VkM3FELUZ6WENmSS1CSm5QaEduZ3RXdlVIVE51Ny1FTXhCUzhnc0JvT3dWb2hSbno3WC1faXF5alhqOHFZOEFSWFhoMUlRTW9EWGVScWtsUFY?oc=5) Focus Gaming News
 
+○11月17日 [Japan’s Omura City eyes IR project with a ‘2030s’ opening schedule](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWFrN0k5dXhNZ3NZZEZEMGE4a0s5cklMcXk1TThsVU53OHVqQ3h3eUdiZTZkM2pxMnBCa0hTUV9ZSUtYZmR5ejRCekYzTUxtWkwyYmRHMkh0UHhOZTRhZWZJME91SVVOUUpGMnZ1RDRuQXFLbl94TF9ub3l6WXlqNWN6Tm91VmtwMVlSTGotOFk?oc=5) GGRAsia
+
 ○11月18日 [ギャンブル依存症家族の会村田氏「福岡にカジノいらず」 無理解懸念](https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMHRGMDVzRmhzYTZ1eVhfT1pPM3YxOVI1QWZ1NFVXM21Gby1zeDhqOVdQWnpvS3lDeFVudWlrMl80NzByQlhrb1hYWW1NSXBmZUpJUDFMdV9DTDZaYVVlTkpGMkFzVnh5eWd4YQ?oc=5) 日本経済新聞
 
 ○11月18日 [大村IR「候補地は複数」 検討協 1月にも長崎県、大村市に要望へ](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZR29iRHUzLUc5LUlzRVZVdXNERTlGNGFpLXNhRUJUWEoxVmxKZy1ZMGtmQ05tZnhQOVpCakFQVkFWTU9WcUx2SmtWSkdUXzk0cUV3aTN3?oc=5) 西日本新聞me
@@ -62,7 +70,7 @@
 
 ○11月18日 [Hokkaido to Skip Japan's 2027 IR Application Round](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1VCOXBsVy1Kbld2TEhwSnJmU2NDNjdBQ0xabVk5TlBZRkZMMU8zT0dqcV9MZ3VmdmFGUHZ3cFQ3U2pLUzBfRnpYcHp4d3NqbUxFeWtzUU9ISDVHdW5wbWZfZW9hbUhvbnMzeEc1VlgxSEpZQUxoZlZzd0NXNEVPeUdEZVJwdXMzUjFvU2hTRlVKemxKVnZpc1U3ZG15QWpsQTNuM0diOFIzZ1pEak41dGM0RnBGWDl0RUtCT3pyemZqQQ?oc=5) Asia Gaming Brief
 
-○11月19日 [東京都、来年のＩＲ追加申請せず](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNWHpVTGItOXZNSlZiX1FwVnhuX29HVEh6UXlLX0FFNUJMekxCWk9jUXhlSjNWWExFSjNuTFlIX2t4YmF2VkgwbWpZckhZOEUzYmpseFN5RDUxSHc?oc=5) 下野新聞社
+○11月18日 [Hokkaido confirms it will skip 2027 IR application, seeks easing on facility requirements](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVFYZ3VDZ29ucFNPSVgzWUh4R0FvQmVnNnAxU3Zjd1lYYmRkZ21hUzVSSjRLdUhCWUd5MGcxRmNuOE9FN2NrUF8xa2ZCSEoyNWk2MjhzYy1YdUh5TzYtOUhNdVZ1NHR4RVVWX1IzV2VNYnl4QzNnOW5PcGM2Vm5FZ2g1VnYtaXB5QzR2QllrOUJ4MTRWdERUbmY5Z2FFdTdtRXNnR205cDZUT2EtSS1LNnRn?oc=5) GGRAsia
 
 ○11月19日 [４９００人の町、突如ＩＲ構想 町長「起死回生の一手」 福岡・大任](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEN2pQMEc2akdoWkRTSldKWWR4cFlOeXgyMlFZNTA4QnNjeUFXTEFBREhnSTRFQWFnMThheG1oVmJ6YUdoakdfNVZPb045UnNHNGFZN3M3Z19fYkww?oc=5) 朝日新聞
 
@@ -73,6 +81,10 @@
 ○11月19日 [JR北海道の黄線区「IRで稼ぎ増やせば鉄路守れる」 苫小牧市長](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ScEpxNVliMVZtcmNNTF8xdmlJYUs0X0pndEFUeGZBNlJLNEI1NjEzdkplUFBIOWFwekNGMzc5d25DYlotOG90Z2EwVHF2U1hqa2ZrR2FlZU15V2diY3FyUnBYR2ItTkpabHZPaw?oc=5) 日本経済新聞
 
 ○11月19日 [Hokkaido Seeks Changes to Japan’s Casino Resort Facility Rules](https://news.google.com/rss/articles/CBMingFBVV95cUxPakZYOE5ydEM2V0dVT054YXdaM21NSVB4cW5oTlBobW8zLXFXSU00UkNaaTZwdTd1UWVZeXpVaWRNb1JvWU1melhYeWgwbjVhU2NRU1hvakgtaVByZnkycFlsV0doR1FIbzJkc0JqbEJ6Ni01WUc2R1pNQmQzYUUzcnRaeWRfM3pTZ0FlQ3psYzd0Ymhhc2ZTN0ZPdWJUZw?oc=5) World Casino News
+
+○11月19日 [日本カジノスクール、ＭＧＭ大阪公認コースを2027年1月6日に特別先行開講](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdUVhVDUtSDk0NGVwcWhMT1RST3p3dEJ6YzVnNWpRRFJnYzBvcmJOLXF0RHBBTDZRQ3RNN3pZejlhR1k0OW85WVhraDMyN1ktUmJDWlI4UWVQRTJx?oc=5) 愛媛新聞
+
+○11月19日 [東京都、来年のＩＲ追加申請せず](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zWHJsZHBJVS1zSS1ZSGh6WWMwb29jS25SYUliZzZjV2pRVHRXNGhhZW96bDU2NjEzUTJtUU0tZnpuRzZBTDF3b0Z2dWRtbDNYOUdnR291V3I?oc=5) 京都新聞デジタル
 
 ○11月19日 [東京都、来年のIR追加申請せず（共同通信）](https://news.google.com/rss/articles/CBMif0FVX3lxTE54aUJJUHpXTjhmcHFMRFY4d0k1ZWswMGZIVWE0N0ZKcVE3ejBNY3FuUDA2OTVaSXdqZTBjT3ZWQUxZSGM3TjU0Rl80bmdQaVZQVzVDUE5ORDVJZUxSemdoYnhFcDVoU1NGOUVJOTdJSVZYU2Z0RFRIUEc2TUdMTWs?oc=5) Yahoo!ニュース
 
