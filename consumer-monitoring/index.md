@@ -1,18 +1,22 @@
-更新日時: 2026年12月2日（水）17:03 JST
+更新日時: 2026年12月3日（木）02:11 JST
 
 【ニュース】
 
-○11月29日 [成績 台東学童都知事杯（11月29日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FZU4yNDgzeHdyZmRNSmM2eThlRENONHNpdFZhTkszQ1diS21MbUFsWmlaOGs5SnFmMUlFbHBxWURBc3pPOWNrWXpRMTlXNzNqRWtn?oc=5) 東京新聞
-
 ○11月29日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
 
-○11月30日 [小池百合子 夢を言語化する「迷ったら勇気を出して崖から飛べ」 （2ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeld2TWJHTnp4Q2pJUlpRTlU4YXM5eUpqcTVDSklEN18wbmR5dVhlaVNEQUpCb3Z1QWpQM01WMW52RDN0d1JPYmlRaFFhN1YxOXdSM3pvT0dtWGRLaFJ0alFNd0FpSWJLckpDTkY2akxIQTR1TW5DMUZGY3o3eFlJSEN3SFVwTnUxUzNtU19YS0Nkb052WGZtSGNR?oc=5) 日本経済新聞
+○11月30日 [小池百合子 夢を言語化する「迷ったら勇気を出して崖から飛べ」 （2ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVG8wY2xRSnlNT1VjbW4yMlRpTUdULXZYcmkwc1NxTVNxcHlBWjUxeThkb2QzdnpwaWViMGVOcFJTRllZU0UwcmtGNTUyX0E5Q096VENJT3MtQVNReUkxaXFfWU5jWmE0X21QT3NZVHZfTm1weGRJSTB0VWRqeUhJb2hPOHpIdlV3eTBqYjhIUHVPUk1aakpzd2hB?oc=5) 日本経済新聞
+
+○11月30日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GSEU1UGdiOWNxNzJUWmRxRTFtODNycmVkT3E0LW9jdjZ0eldHRUsyY3JkQ1EwZWFpNWVjdUtsQktvUDJxTTh2TFkxRTFnQ3VlWC1Wby1HSlRDbl9ialI2Rw?oc=5) 山陽新聞
+
+○11月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WbFJoTi1OZjN3Q3lPRURTUVBlenBpYk0zSlQxcmRFNktKOFdBbEcyX293SjNSY1p0UmRzTHNYdXpXSnFkaGptaUFFWkx0RmNtclRpaVhYak9jRDB6?oc=5) 山陽新聞
 
 ○12月1日 [小池都知事、スタートアップ支援や民泊条例の制定検討 都議会で表明](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUFFfNG1QejV2U0hiY0VZVW5qcFlmOGZNYXE1X2ZWSER6Z3JhRXRuZGQ5XzdqS0prYVBQY0luU1VxUUtDNjJhSUZ2amc5cVlrNnpfb0hMOV9yZEtaMkg0OFJtSVhEZmtHNnQ3QQ?oc=5) 日本経済新聞
 
 ○12月2日 [東京：民泊対策強化へ条例検討 小池知事所信表明：地域ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBRck5mWTEtYVRfcUVyYnZsY2RNRkR3RkQzdjY5WDdaODNicFVSWGk2RUc3VlBMRzQwVWxQRUk1NmF3NlRQQk1Zbng4Q2dnd0ZhTVVUWkUyWk9jdE9nM085Ti03eDE5ZEZGaHlJbHVyUElTRjA?oc=5) 読売新聞
 
-○12月2日 [〈論戦 都議会〉定例会開会 スタートアップ支援条例検討 知事所信表明 クマ対策など課題解決へ](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qMzdGR2dUaEI0bTY4N0NzTkV2b044M3FRSU9hYkgybVRSQXlGeklSdU95V2FDa0xER2ZlcXROczBwR3FaNFR1eWd4azRzWnBsZ1R0SUJBS1pKbFhMVzRFZFZn?oc=5) 東京新聞
+○12月2日 [東京都が「民泊」規制条例を検討へ 騒音やゴミ出しトラブル増加を受けて小池知事「実効性ある対策を」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE83WkpEcFFVMUxVWUlLOHFva1N5SW12cjlHMW1CZWtWU0lYRkFyMzBvdmVlS1pIQUI3Y1o4dENHUFR0c3NwNDhUaWdpTjJBQ0IwNllZ?oc=5) 東京新聞
+
+○12月2日 [〈論戦 都議会〉定例会開会 スタートアップ支援条例検討 知事所信表明 クマ対策など課題解決へ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoaWlBQWlLLTFCazFzMTY4SjUxOWxONmt0ZVptRWZvMkJqS000SmlvUEJYemNtOEllWHlFdjFmUjNRQmViU0Z0cEF5T1B1NFVHa1d3?oc=5) 東京新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
@@ -39,6 +43,8 @@
 ○11月19日 [東京都、IR申請しない方針 来年追加期間、 ギャンブル依存症など調査費は計上](https://news.google.com/rss/articles/CBMidkFVX3lxTE9hXzdwRjhBRnMzUzlra3ZtOENjM2ZTeDV1S3ZEdGRfTWJZMVZad3dYQy1UVjQtb1NDdkhOeG1GY050Yy0zZ1paUFY2Y2QzSnl6RUxfa1ZheEt5UEU3Wm8wYThmVnFVXzVKcktpREtXWmx6enZlWGc?oc=5) 産経ニュース
 
 ○11月19日 [JR北海道の黄線区「IRで稼ぎ増やせば鉄路守れる」 苫小牧市長](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ScEpxNVliMVZtcmNNTF8xdmlJYUs0X0pndEFUeGZBNlJLNEI1NjEzdkplUFBIOWFwekNGMzc5d25DYlotOG90Z2EwVHF2U1hqa2ZrR2FlZU15V2diY3FyUnBYR2ItTkpabHZPaw?oc=5) 日本経済新聞
+
+○11月19日 [東京、IR申請しない方針 来年追加期間、調査は継続](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jTlV6WXo3YXVhNC1JVkZCNDc5LWJLUkVkMFhiaXhsSUFsNkFvTHJEY185VHltUnJUMHNyRzRqUlBhWktEMHNtWGtsWnFrS0ZoWXZrcVc0YUF4dw?oc=5) 北海道新聞デジタル
 
 ○11月19日 [Hokkaido Seeks Changes to Japan’s Casino Resort Facility Rules](https://news.google.com/rss/articles/CBMingFBVV95cUxPakZYOE5ydEM2V0dVT054YXdaM21NSVB4cW5oTlBobW8zLXFXSU00UkNaaTZwdTd1UWVZeXpVaWRNb1JvWU1melhYeWgwbjVhU2NRU1hvakgtaVByZnkycFlsV0doR1FIbzJkc0JqbEJ6Ni01WUc2R1pNQmQzYUUzcnRaeWRfM3pTZ0FlQ3psYzd0Ymhhc2ZTN0ZPdWJUZw?oc=5) World Casino News
 
@@ -103,6 +109,8 @@
 ○11月30日 [「ＩＲ誘致は重要」苫小牧市長、成長戦略を語る 市政報告会](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56R0F4Q1BDNGJ1X1pOQ0FqXzhQM1lRMmxYLXMzZjZ1MGRoT200MFRCOHBjUnFOb185NktFdjdjd3JqblljRFFTcGtHRQ?oc=5) 47NEWS
 
 ○11月30日 [Tomakomai launches Hokkaido IR council despite 2027 bid exit](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFBVcDJlVzFnSTJDbUFaVHk0Sjk2THhGNkpVQXJhR1FBTFNfTU9hXzZTRDhRQmFNdHh0NHE5ZHFya1FiQ0xnZEtxZ3paSlE1alk1QXdVdEFKamxwVG1aNjhjOWFkNk5TQmZsdHlnSDlpal83dzdpa2xtZFRqbWc4RjVDYlpuVG83?oc=5) Focus Gaming News
+
+○12月2日 [関西同友会、代表幹事に道岡俊浩氏内定 「IRやMICEで成長探る」](https://news.google.com/rss/articles/CBMibEFVX3lxTE52U01QV2J5ZkFWbC1VTHJWVHVGWWZhN1E3OW5vY2hFQkw1NHR1R3BHRnRCX0VuaGNacTJCTERLRzVWLUJrQklJNnNmcUgwYjdDcVJRcndEZXdUUFJNZGlaMWN2dV93NDZkUTJDMQ?oc=5) 日本経済新聞
 
 【東京都知事（小池百合子）】
 
