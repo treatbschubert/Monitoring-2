@@ -1,14 +1,16 @@
-更新日時: 2026年12月3日（木）02:11 JST
+更新日時: 2026年12月3日（木）02:35 JST
 
 【ニュース】
+
+○11月29日 [成績 台東学童都知事杯（11月29日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FZU4yNDgzeHdyZmRNSmM2eThlRENONHNpdFZhTkszQ1diS21MbUFsWmlaOGs5SnFmMUlFbHBxWURBc3pPOWNrWXpRMTlXNzNqRWtn?oc=5) 東京新聞
 
 ○11月29日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
 
 ○11月30日 [小池百合子 夢を言語化する「迷ったら勇気を出して崖から飛べ」 （2ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVG8wY2xRSnlNT1VjbW4yMlRpTUdULXZYcmkwc1NxTVNxcHlBWjUxeThkb2QzdnpwaWViMGVOcFJTRllZU0UwcmtGNTUyX0E5Q096VENJT3MtQVNReUkxaXFfWU5jWmE0X21QT3NZVHZfTm1weGRJSTB0VWRqeUhJb2hPOHpIdlV3eTBqYjhIUHVPUk1aakpzd2hB?oc=5) 日本経済新聞
 
-○11月30日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GSEU1UGdiOWNxNzJUWmRxRTFtODNycmVkT3E0LW9jdjZ0eldHRUsyY3JkQ1EwZWFpNWVjdUtsQktvUDJxTTh2TFkxRTFnQ3VlWC1Wby1HSlRDbl9ialI2Rw?oc=5) 山陽新聞
-
 ○11月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WbFJoTi1OZjN3Q3lPRURTUVBlenBpYk0zSlQxcmRFNktKOFdBbEcyX293SjNSY1p0UmRzTHNYdXpXSnFkaGptaUFFWkx0RmNtclRpaVhYak9jRDB6?oc=5) 山陽新聞
+
+○12月1日 [都知事所信表明 避難所のレジリエンス強化に前倒しで着手](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWNZZk9mN19fSVpheXJqbkxaOE1jUXdrOVRFckdLSlRmY0JyN1N4T1A2ak1fTnYxbEIycUYzVlN2WlV1UjZXandVVDM1Y3BUcUN3Y2o5YkFKZHhUMXJEZUZ4X1c2YmdZdkFuUWE2cTZUS2tNV3dtdlgyZi1pS21ueA?oc=5) 建通新聞
 
 ○12月1日 [小池都知事、スタートアップ支援や民泊条例の制定検討 都議会で表明](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUFFfNG1QejV2U0hiY0VZVW5qcFlmOGZNYXE1X2ZWSER6Z3JhRXRuZGQ5XzdqS0prYVBQY0luU1VxUUtDNjJhSUZ2amc5cVlrNnpfb0hMOV9yZEtaMkg0OFJtSVhEZmtHNnQ3QQ?oc=5) 日本経済新聞
 
@@ -16,7 +18,7 @@
 
 ○12月2日 [東京都が「民泊」規制条例を検討へ 騒音やゴミ出しトラブル増加を受けて小池知事「実効性ある対策を」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE83WkpEcFFVMUxVWUlLOHFva1N5SW12cjlHMW1CZWtWU0lYRkFyMzBvdmVlS1pIQUI3Y1o4dENHUFR0c3NwNDhUaWdpTjJBQ0IwNllZ?oc=5) 東京新聞
 
-○12月2日 [〈論戦 都議会〉定例会開会 スタートアップ支援条例検討 知事所信表明 クマ対策など課題解決へ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoaWlBQWlLLTFCazFzMTY4SjUxOWxONmt0ZVptRWZvMkJqS000SmlvUEJYemNtOEllWHlFdjFmUjNRQmViU0Z0cEF5T1B1NFVHa1d3?oc=5) 東京新聞
+○12月2日 [〈論戦 都議会〉定例会開会 スタートアップ支援条例検討 知事所信表明 クマ対策など課題解決へ](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qMzdGR2dUaEI0bTY4N0NzTkV2b044M3FRSU9hYkgybVRSQXlGeklSdU95V2FDa0xER2ZlcXROczBwR3FaNFR1eWd4azRzWnBsZ1R0SUJBS1pKbFhMVzRFZFZn?oc=5) 東京新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
@@ -40,11 +42,13 @@
 
 ○11月19日 [ギャンブル依存の相談最多 大阪、IR開業に向け実証](https://news.google.com/rss/articles/CBMidkFVX3lxTE0tQlh4R0lhNDRqb0d1MElyNW1Ral9PVFVlSGlkS3VNbUw0aDdSWXAwQmVzYmNCRmdrUXloMFYySzRSYngxTFVZUlBXLV9kWkFhcjZ6SkszcVNndjZEbEk1OVJ5ZEVpS0t2N1RmUmd6aHM4Z3ZYbnc?oc=5) 産経ニュース
 
-○11月19日 [東京都、IR申請しない方針 来年追加期間、 ギャンブル依存症など調査費は計上](https://news.google.com/rss/articles/CBMidkFVX3lxTE9hXzdwRjhBRnMzUzlra3ZtOENjM2ZTeDV1S3ZEdGRfTWJZMVZad3dYQy1UVjQtb1NDdkhOeG1GY050Yy0zZ1paUFY2Y2QzSnl6RUxfa1ZheEt5UEU3Wm8wYThmVnFVXzVKcktpREtXWmx6enZlWGc?oc=5) 産経ニュース
+○11月19日 [東京、IR申請しない方針 来年追加期間、調査は継続](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jTlV6WXo3YXVhNC1JVkZCNDc5LWJLUkVkMFhiaXhsSUFsNkFvTHJEY185VHltUnJUMHNyRzRqUlBhWktEMHNtWGtsWnFrS0ZoWXZrcVc0YUF4dw?oc=5) 北海道新聞デジタル
+
+○11月19日 [【速報】東京都、来年のIR追加申請せず](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JX2RHMmlyRXpQcVE4MzZTVTFVSFJkS2w3UWhpa2c0QUctalo4b25GSk8wbjlGMVR5OTVUXy1XY1BNcVJqSkFzaV9wRQ?oc=5) 47NEWS
 
 ○11月19日 [JR北海道の黄線区「IRで稼ぎ増やせば鉄路守れる」 苫小牧市長](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ScEpxNVliMVZtcmNNTF8xdmlJYUs0X0pndEFUeGZBNlJLNEI1NjEzdkplUFBIOWFwekNGMzc5d25DYlotOG90Z2EwVHF2U1hqa2ZrR2FlZU15V2diY3FyUnBYR2ItTkpabHZPaw?oc=5) 日本経済新聞
 
-○11月19日 [東京、IR申請しない方針 来年追加期間、調査は継続](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jTlV6WXo3YXVhNC1JVkZCNDc5LWJLUkVkMFhiaXhsSUFsNkFvTHJEY185VHltUnJUMHNyRzRqUlBhWktEMHNtWGtsWnFrS0ZoWXZrcVc0YUF4dw?oc=5) 北海道新聞デジタル
+○11月19日 [東京都、IR申請しない方針 来年追加期間、 ギャンブル依存症など調査費は計上](https://news.google.com/rss/articles/CBMidkFVX3lxTE9hXzdwRjhBRnMzUzlra3ZtOENjM2ZTeDV1S3ZEdGRfTWJZMVZad3dYQy1UVjQtb1NDdkhOeG1GY050Yy0zZ1paUFY2Y2QzSnl6RUxfa1ZheEt5UEU3Wm8wYThmVnFVXzVKcktpREtXWmx6enZlWGc?oc=5) 産経ニュース
 
 ○11月19日 [Hokkaido Seeks Changes to Japan’s Casino Resort Facility Rules](https://news.google.com/rss/articles/CBMingFBVV95cUxPakZYOE5ydEM2V0dVT054YXdaM21NSVB4cW5oTlBobW8zLXFXSU00UkNaaTZwdTd1UWVZeXpVaWRNb1JvWU1melhYeWgwbjVhU2NRU1hvakgtaVByZnkycFlsV0doR1FIbzJkc0JqbEJ6Ni01WUc2R1pNQmQzYUUzcnRaeWRfM3pTZ0FlQ3psYzd0Ymhhc2ZTN0ZPdWJUZw?oc=5) World Casino News
 
@@ -60,23 +64,15 @@
 
 ○11月25日 [北海道・鈴木知事記者会見（2026年11月25日）：北海道IR推進協議会への見解](https://www.pref.hokkaido.lg.jp/ss/tkk/hodo/pressconference/r8/275613.html) 北海道庁・知事記者会見（公式）
 
-○11月25日 [福岡・大任町のIR計画、服部知事が改めて慎重姿勢](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zUGF2eGhiaGU5QU5LUklmNFdaMjlQWGZlZlUwUnNRUElOSkZNUm5SckpJYVRaaDVZSUxwZUhya1VGeUd1czgxZl9jUjl1czNhM1FBd0d3?oc=5) 西日本新聞me
-
 ○11月25日 [Japan’s Fukuoka not able to start ‘immediately’ on an IR implemention policy: governor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWtwZWMxMGJteVRmR3JQb2RlNGUxQ0VTdTF2VjVuM1dicnhwRWJITGhUSWluaEVaSmVvTEt5d1Q1NDlUQWExaXFMM2pocXZnSHRUYjFZVHNVQjBEbmJjcWtwSU9BMkFJamJ1VGhpTDNZOTh0bmNYUzMwZTJKN3NTdGFUemx2SHdDMEhJSkRQX1dCMHRjcExRSmRtWXMyVU5MaVljRW1TVmxiQQ?oc=5) GGRAsia
 
 ○11月25日 [大任町のＩＲ誘致構想「想定する経済波及効果が専門家の検証を受けておらず民間事業者との接触もない」…知事が明らかに](https://news.google.com/rss/articles/CBMickFVX3lxTFBhWjdvWXRWRzN2TUh4WjltY1cybGU5MTZYX2VqZ19CaTRMLUh5WnctUjZGRnlRWXJkU0pnRV9ucGxHNkRZaFBPV09pbDBWUGR6OHgzQXBuakFLQjlxQTZUcEprbUdxUU1aR1dZTEdUS3NQZw?oc=5) 読売新聞
 
 ○11月25日 [北海道苫小牧市長、IR誘致を目指し協議会設置へ 依存症対策など含めて市民の理解を促す狙い](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LLURjQ3J6Q3VVbjhlSVRmQTdGcTVoQ0hvWUJ5TTA3MEZMcUZ6NmxhanMtUVg3LU5yMFRsZ0ZpWjF1SXNvdFQ1UUg0LVkzZEoybHFoZXZUMEUydw?oc=5) HTB 北海道テレビ
 
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル、国庫納付制度の拡大検討を 自民党の歳出改革提言案](https://news.google.com/rss/articles/CBMibEFVX3lxTE9haWM2M1BSdzhBOGdhbDRsNnFkYlZSd084STdEYVktLWpXdlRoUVJFdUxzZnUyX2JOaVIxYy1aSTdGaG5pUWJXTU4xOFBOQWN5UEpzR01Wa3JnWFk1aUZJazJhRGFDSmpXZ2lzbQ?oc=5) 日本経済新聞
-
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDZiTXdfUlpkRS1OX25rbDRCWDBVVGh2ZTNwYURqdHJqc25mNGhqQk1tS21CeV92SV9fVzN5cUFiRE44MmVBeUVDdTBUU3prM04xSE41UG1fTkN5bndwWXJHQjNWS2dU?oc=5) 毎日新聞
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案 (毎日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2N4aG5rRG8tNFM3TmhYaXVNYXRXT0J2NnkySXlFU09VVzlwdmJVOEdScERNc2treE81U1FGZUxZLUJoMXpmWDk3Zm5ad1BJd3k2VFQxbFc0aEtkRmc2aFF2ZWZXMV82M0xER2V6RlR3MGd0Um5VbEtfSjJiVVRRNVNabzZVSHlCSEtrWm5B?oc=5) Yahoo!ニュース
-
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル「国庫納付拡大を」 消費減税で自民の財源PTが提言 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRHU0bERub1NqN1BZVm94TDJfUHBBVEs4dkFUVm1YRHl2NFNqLXZ0blVjOW9wWktRYnZDTW9uUm5ReUxxeExGdGpZdE9MamtROHlvYm9iekpsV2l3SVBDY0pvRXkxQkE?oc=5) 朝日新聞
-
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル「国庫納付拡大を」 消費減税で自民の財源PTが提言 (朝日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNElZX3ZNQ0E2SVlFZXhnYkU5UktRLTFvRUI3RHJJXzBCTWJLbDB5Z1lrN3hOeUlTamlnbi1XWWxIQ1Vjc1BVZlZNalVINGpuZzVTQzdqeUFlak9aTkZPR0ROM0F6akhBdW5kc3J1YVdJanFieUNGN2ItRTBxN2lvQ0E3eXhSd0k3YU43WHlB?oc=5) Yahoo!ニュース
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言 (時事通信)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTZQZm5UOEQ5dFp5RmFBajM1Y2ZIUm5wLWRoSVlsN21ELXc5cUFLLUxaWTdhN3VJenR3TzJ5VlEzSG5TSEd5R2xWYjBhU2tNQV95aGJEZFNTX2lmTkJmTWRtLU1UUXUyZDJsVjNtS0RKWkVmTGgwSVFPUTZ3VFd4Y2I1QVI3SVJiSzhTYXRB?oc=5) Yahoo!ニュース
 
