@@ -1,8 +1,10 @@
-更新日時: 2026年12月4日（金）06:18 JST
+更新日時: 2026年12月4日（金）06:36 JST
 
 【ニュース】
 
 ○11月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WbFJoTi1OZjN3Q3lPRURTUVBlenBpYk0zSlQxcmRFNktKOFdBbEcyX293SjNSY1p0UmRzTHNYdXpXSnFkaGptaUFFWkx0RmNtclRpaVhYak9jRDB6?oc=5) 山陽新聞
+
+○12月1日 [都知事所信表明 避難所のレジリエンス強化に前倒しで着手](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWNZZk9mN19fSVpheXJqbkxaOE1jUXdrOVRFckdLSlRmY0JyN1N4T1A2ak1fTnYxbEIycUYzVlN2WlV1UjZXandVVDM1Y3BUcUN3Y2o5YkFKZHhUMXJEZUZ4X1c2YmdZdkFuUWE2cTZUS2tNV3dtdlgyZi1pS21ueA?oc=5) 建通新聞
 
 ○12月1日 [小池都知事、スタートアップ支援や民泊条例の制定検討 都議会で表明](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUFFfNG1QejV2U0hiY0VZVW5qcFlmOGZNYXE1X2ZWSER6Z3JhRXRuZGQ5XzdqS0prYVBQY0luU1VxUUtDNjJhSUZ2amc5cVlrNnpfb0hMOV9yZEtaMkg0OFJtSVhEZmtHNnQ3QQ?oc=5) 日本経済新聞
 
@@ -20,13 +22,13 @@
 
 ○11月20日 [Tokyo to forgo 2027 casino resort bid, plans to retain research budget](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0lueG0ycDdLQ1l0d2VLRVF0R0FZSlkxb0hyMkN6bTNpUVlxRldRRDItMU04bHNwUUliV1BpX19nQnFseUdVaUwyLXFGR3NGaWIxQWJGLVY2TjJWeUpwUU5wRFhBSVJkZEpUTHREZTRjRGtyVUV2M2hrSFRidWRzanJHOGs0dlhEMGZZNmg3YUpvV3pJQ2xYTA?oc=5) GGRAsia
 
-○11月20日 [Japan tourism chief says easing IR requirements ‘difficult’ at this stage](https://news.google.com/rss/articles/CBMimwFBVV95cUxNTE9pXzMtYUlHOXZZYmVwZk91ZkcwZm9Dc1dXTjk5TElEeF8wdWI5WEQxdWlwMzlWeGtHNUdhcERmSGVjVGRBWFJ2eWstbnNkMXgwa1BwUXRmUFY3Z29haENneFhtaWhPbjc4MXlyQkZjeFpyamZETjVTSU1YZHZrY0RYSHc3aWxRTXdHaWFieUhvRDVwRGE3R0pCNA?oc=5) GGRAsia
-
 ○11月20日 [Tokyo Skips Japan's 2027 IR Round, Keeps Research Budget](https://news.google.com/rss/articles/CBMizgFBVV95cUxNNy15a3ZCcWl2ejNpcGt4VGtGdGFOb25vZ2tjMW9paS03T3hvNThqZXd1d2l5TWRWTHU2TjI4dmliYWlnaVhSUGJzS09aTXpTMmR1cEZvVkZVU1VheER2Y2NxUEZPenlIRnlseWxWVmNjNTJPRV9Sc0RHOFJYZlpOb3hlWkZNWldHTmlLSjlkWmU5SXI0Q3dJUF9sNU9vQ29PM0QxMThmVHNZc2tXQ1BZVm1sRnU3WDBiWEp0bXlBc1VZcGJqNXM3WHJ4WGx5UQ?oc=5) Asia Gaming Brief
 
-○11月24日 [難波のホテルで大阪の観光考える勉強会 IR開業やAI活用テーマに（みんなの経済新聞ネットワーク）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB2eC1aVmR0SmNNQnF4Z09NZmpnMU1WXzJ2T3pna0tKdXVzNE1JNkwxOHJKZm1HVFN1WHpuWndXdnhyUTRvcmdNSlViTy1Ua1p3akNudEdpdXZjbVpaa29yUV83UTBEcF93MlE4Zl9MWnVoM0p0WjBJSVJDRGJHY2s?oc=5) Yahoo!ニュース
+○11月20日 [Japan tourism chief says easing IR requirements ‘difficult’ at this stage](https://news.google.com/rss/articles/CBMimwFBVV95cUxNTE9pXzMtYUlHOXZZYmVwZk91ZkcwZm9Dc1dXTjk5TElEeF8wdWI5WEQxdWlwMzlWeGtHNUdhcERmSGVjVGRBWFJ2eWstbnNkMXgwa1BwUXRmUFY3Z29haENneFhtaWhPbjc4MXlyQkZjeFpyamZETjVTSU1YZHZrY0RYSHc3aWxRTXdHaWFieUhvRDVwRGE3R0pCNA?oc=5) GGRAsia
 
-○11月24日 [難波のホテルで大阪の観光考える勉強会 IR開業やAI活用テーマに](https://news.google.com/rss/articles/CBMiekFVX3lxTE11Sm5neVRnUlZCMzdWV2pVZ2RLLWIzZzczeFdhUHBobTJ0amZWaVA1VFBaWjZUZjQ4VVVMNWZDbnROYk45YkprMFpKWTgtd244bTRlWTMtNjVadEY5SldjMjVnYzVBUnVUSUwxREZGZjFCdWN4ZUFDQzFn0gF_QVVfeXFMTzNvZ0xacXl4VEpCTXFaeU1WYnBpbDFvb2pWUGdFcng5am1yMC1ZVGxSNUlHTER0bmtIbTlaSno2VHRBZUIxT0hkZVkxeEZVRThtcnlDZmNjaUs0ckpqVnBHR0ZNbFZMN0dxMmt4VU44amFsUkNnRnpqTXl0RlFIaw?oc=5) ｄメニューニュース
+○11月23日 [Tokyo Rules Out Casino, Hurting Japan’s 2027 Bidding Round](https://www.casino.org/news/tokyo-rules-out-casino-hurting-japans-2027-bidding-round/) Casino.org
+
+○11月24日 [難波のホテルで大阪の観光考える勉強会 IR開業やAI活用テーマに（みんなの経済新聞ネットワーク）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB2eC1aVmR0SmNNQnF4Z09NZmpnMU1WXzJ2T3pna0tKdXVzNE1JNkwxOHJKZm1HVFN1WHpuWndXdnhyUTRvcmdNSlViTy1Ua1p3akNudEdpdXZjbVpaa29yUV83UTBEcF93MlE4Zl9MWnVoM0p0WjBJSVJDRGJHY2s?oc=5) Yahoo!ニュース
 
 ○11月24日 [大任町IR誘致に「直ちに着手できる状況ではない」服部知事が懸念を示す（KBC九州朝日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5LSnlscU1Gc1AtcWdKeXA4MUFsMHhHUm5rYzhZRHlVd0N2cThsUE8yUk5qdk9MT210aUxhOEluc3RqVlBVeXZuQmpVWXBUX3Fqb1p3bm1GT1pOVm9xWVRIcXhnQzQySldsLU9qUUZtbDZYTndJWTdDLTFIRkdJUU0?oc=5) Yahoo!ニュース
 
@@ -74,9 +76,11 @@
 
 ○11月30日 [New IR promotion body launches in Hokkaido, days after governor rules out applying in 2027 round](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWF3X1dJUkVuLVRUUXlrWm9DVGF0Q3hzTjgwUzJJU29DazY4dDlXemRxSEJ6MTAwMzd1TGREVFRqc0N0cGRyTlR1ZFlIblBMYzVSblNZRU9Yc3Z0QXp4R0dTZWVZd3ZROGx5ZlVyU0xReE5lcE1tbDA3ZUF2cTFFY3NCZ3daaUlENFBtalJpMFU4RVdxYmhkbF9FZGdaNnZzSE5FRHE3c2pLTTBYWEw1aDNGYk94TU1VREFJ?oc=5) GGRAsia
 
+○11月30日 [大任町、IR誘致「一定の賛同得られた」 田川市郡8首長らが共同会見](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByUTJOZTFrdjgtTkdjcHNnektFenJfblNxdW5aWHpKcHFSQXg3ZFpXOXdhaTNEYU5MYk9sLXZJZmxaWTB4amJaSjh5SjBnZnJkMmpTWXNB?oc=5) 西日本新聞me
+
 ○11月30日 [「ＩＲ誘致は重要」苫小牧市長、成長戦略を語る 市政報告会](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56R0F4Q1BDNGJ1X1pOQ0FqXzhQM1lRMmxYLXMzZjZ1MGRoT200MFRCOHBjUnFOb185NktFdjdjd3JqblljRFFTcGtHRQ?oc=5) 47NEWS
 
-○12月2日 [関西同友会、代表幹事に道岡俊浩氏内定 「IRやMICEで成長探る」](https://news.google.com/rss/articles/CBMibEFVX3lxTE52U01QV2J5ZkFWbC1VTHJWVHVGWWZhN1E3OW5vY2hFQkw1NHR1R3BHRnRCX0VuaGNacTJCTERLRzVWLUJrQklJNnNmcUgwYjdDcVJRcndEZXdUUFJNZGlaMWN2dV93NDZkUTJDMQ?oc=5) 日本経済新聞
+○12月3日 [MGM Resorts CEO signs off on final casino floor design for MGM Osaka](https://agbrief.com/news/japan/03/12/2026/mgm-resorts-ceo-signs-off-on-final-casino-floor-design-for-mgm-osaka/) Asia Gaming Brief
 
 ○12月3日 [Osaka governor links MGM Osaka IR to bid to become Japan’s secondary capital](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzFCUlI0c2xhNjVmeVBGSWRWbktLUmpaakNKZlRhazdEaHJGbnpRcVo0QXNBZTRZenlKaVM2VGlveUxiUHZXanZuSGltMmp4SFdFR093SDdRY0syVnI2MW5kVEgxRTdBLVRMMjQ0RnNhYzVXVkJJNGMtUFRMMkpmczhKdXg2TDZULW5UeXVXdGVuX2wzR21LRTV4T3hBZ290SkZvM2p0NEVjejhFRmhDTkJTWDdiQmo3amc?oc=5) Asia Gaming Brief
 
@@ -85,6 +89,8 @@
 ○12月3日 [Final casino floor design nodded for MGM Osaka, says MGM Resorts CEO](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUtCLXJmeE1PRXEteVU4THZweldPaUVmb19nbG54eHp5cTFKblpVRXhYN2lQVmNIQ0NPNUxXcHViTFAzQncyZ0lfUWNuUHlsSk84Qk1HRFJXdzFSY1ZlZnFRbW1HM01GTGhKclNVTmsyUzhQN2c1bkZLdzdudi1sbG0yWFpoY25sVjJaNG5WYm5Pd0NPUGc?oc=5) GGRAsia
 
 ○12月3日 [大阪府・市、依存症対策にバーチャル相談 IR開業見据え2度目実証](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LZFJNRlJLdEVjZVBfekZ1OFFvajFoREt5WFR1YmFfOEVVTnNxc2xHVEdSWEY2OGViUkdNTEJoRFJqS0tLUlRrR3d2RG53MTdTR05KTHg1SUVJbEJvaFkxbm1TT1lUYXFCeTREUA?oc=5) 日本経済新聞
+
+○12月3日 [Hornbuckle says final MGM Osaka casino floor design now approved](https://asgam.com/2026/12/04/hornbuckle-says-final-mgm-osaka-casino-floor-design-now-approved/) Inside Asian Gaming
 
 ○12月3日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMNVB6WEIybW5DYjJrVFJpN2Rhbm44VF9uMFpYQ2wtTGFGeFJJb1ZvbUxPMkJhNWU1WVplbEtWb1djbHNnV3RHUTFibw?oc=5) 47NEWS
 
