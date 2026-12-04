@@ -1,14 +1,12 @@
-更新日時: 2026年12月4日（金）19:53 JST
+更新日時: 2026年12月4日（金）20:05 JST
 
 【ニュース】
 
 ○12月1日 [小池都知事、スタートアップ支援や民泊条例の制定検討 都議会で表明](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUFFfNG1QejV2U0hiY0VZVW5qcFlmOGZNYXE1X2ZWSER6Z3JhRXRuZGQ5XzdqS0prYVBQY0luU1VxUUtDNjJhSUZ2amc5cVlrNnpfb0hMOV9yZEtaMkg0OFJtSVhEZmtHNnQ3QQ?oc=5) 日本経済新聞
 
-○12月2日 [東京：民泊対策強化へ条例検討 小池知事所信表明：地域ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBRck5mWTEtYVRfcUVyYnZsY2RNRkR3RkQzdjY5WDdaODNicFVSWGk2RUc3VlBMRzQwVWxQRUk1NmF3NlRQQk1Zbng4Q2dnd0ZhTVVUWkUyWk9jdE9nM085Ti03eDE5ZEZGaHlJbHVyUElTRjA?oc=5) 読売新聞
-
-○12月2日 [東京都が「民泊」規制条例を検討へ 騒音やゴミ出しトラブル増加を受けて小池知事「実効性ある対策を」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE83WkpEcFFVMUxVWUlLOHFva1N5SW12cjlHMW1CZWtWU0lYRkFyMzBvdmVlS1pIQUI3Y1o4dENHUFR0c3NwNDhUaWdpTjJBQ0IwNllZ?oc=5) 東京新聞
-
 ○12月2日 [〈論戦 都議会〉定例会開会 スタートアップ支援条例検討 知事所信表明 クマ対策など課題解決へ](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qMzdGR2dUaEI0bTY4N0NzTkV2b044M3FRSU9hYkgybVRSQXlGeklSdU95V2FDa0xER2ZlcXROczBwR3FaNFR1eWd4azRzWnBsZ1R0SUJBS1pKbFhMVzRFZFZn?oc=5) 東京新聞
+
+○12月3日 [待機児童問題のために新都知事がすべき8つのこと](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdWdMNEJLbmk1dkl1U3IwNG1TckRTS1ZHSk5kVE82NVlKTXFHS1ZsaHN6OUFnWW1xc1ZSWV9sWFdVUW1henowTHJYVjdSd1VmdmJjeFBzdTZhZw?oc=5) 日本経済新聞
 
 ○12月3日 [【写真・画像】自民、税収偏在是正で折り合わず 税調で地方要求、東京都側が反発 - - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6SWNIOVBCQVQxdktNVU5ERDhNUXZPZGNuRmFDRUxaelA4Snp2XzJtU2VEV203TE9wdkdPVGsxSTVmckUzZDZNdU13TDJXMlZpWlNiTXhsSmdackFMZEN2VkItT04?oc=5) 佐賀新聞
 
@@ -44,7 +42,9 @@
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル、国庫納付制度の拡大検討を 自民党の歳出改革提言案](https://news.google.com/rss/articles/CBMibEFVX3lxTE9haWM2M1BSdzhBOGdhbDRsNnFkYlZSd084STdEYVktLWpXdlRoUVJFdUxzZnUyX2JOaVIxYy1aSTdGaG5pUWJXTU4xOFBOQWN5UEpzR01Wa3JnWFk1aUZJazJhRGFDSmpXZ2lzbQ?oc=5) 日本経済新聞
 
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案（毎日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMmRkMzZpNENnV1dPZDNsbzFmOHZuQ01lM2QxUWx3WUdlTVJxYno4bGpMbmNTUUotUkdwRk9SSlYzQmRFUlFQZWNwQU5IQ1VncXhndURJeEZPS2FkQm5OUmxhdDFOM0UzeDk2UjRoald3UTgzWGtYQUNJM3BmWmc?oc=5) Yahoo!ニュース
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDZiTXdfUlpkRS1OX25rbDRCWDBVVGh2ZTNwYURqdHJqc25mNGhqQk1tS21CeV92SV9fVzN5cUFiRE44MmVBeUVDdTBUU3prM04xSE41UG1fTkN5bndwWXJHQjNWS2dU?oc=5) 毎日新聞
+
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案 (毎日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2N4aG5rRG8tNFM3TmhYaXVNYXRXT0J2NnkySXlFU09VVzlwdmJVOEdScERNc2treE81U1FGZUxZLUJoMXpmWDk3Zm5ad1BJd3k2VFQxbFc0aEtkRmc2aFF2ZWZXMV82M0xER2V6RlR3MGd0Um5VbEtfSjJiVVRRNVNabzZVSHlCSEtrWm5B?oc=5) Yahoo!ニュース
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル「国庫納付拡大を」 消費減税で自民の財源PTが提言 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRHU0bERub1NqN1BZVm94TDJfUHBBVEs4dkFUVm1YRHl2NFNqLXZ0blVjOW9wWktRYnZDTW9uUm5ReUxxeExGdGpZdE9MamtROHlvYm9iekpsV2l3SVBDY0pvRXkxQkE?oc=5) 朝日新聞
 
