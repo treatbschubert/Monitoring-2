@@ -1,12 +1,6 @@
-更新日時: 2026年12月5日（土）12:41 JST
+更新日時: 2026年12月6日（日）03:32 JST
 
 【ニュース】
-
-○12月1日 [小池都知事、スタートアップ支援や民泊条例の制定検討 都議会で表明](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUFFfNG1QejV2U0hiY0VZVW5qcFlmOGZNYXE1X2ZWSER6Z3JhRXRuZGQ5XzdqS0prYVBQY0luU1VxUUtDNjJhSUZ2amc5cVlrNnpfb0hMOV9yZEtaMkg0OFJtSVhEZmtHNnQ3QQ?oc=5) 日本経済新聞
-
-○12月2日 [東京：民泊対策強化へ条例検討 小池知事所信表明：地域ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBRck5mWTEtYVRfcUVyYnZsY2RNRkR3RkQzdjY5WDdaODNicFVSWGk2RUc3VlBMRzQwVWxQRUk1NmF3NlRQQk1Zbng4Q2dnd0ZhTVVUWkUyWk9jdE9nM085Ti03eDE5ZEZGaHlJbHVyUElTRjA?oc=5) 読売新聞
-
-○12月2日 [東京都が「民泊」規制条例を検討へ 騒音やゴミ出しトラブル増加を受けて小池知事「実効性ある対策を」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE83WkpEcFFVMUxVWUlLOHFva1N5SW12cjlHMW1CZWtWU0lYRkFyMzBvdmVlS1pIQUI3Y1o4dENHUFR0c3NwNDhUaWdpTjJBQ0IwNllZ?oc=5) 東京新聞
 
 ○12月3日 [待機児童問題のために新都知事がすべき8つのこと](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdWdMNEJLbmk1dkl1U3IwNG1TckRTS1ZHSk5kVE82NVlKTXFHS1ZsaHN6OUFnWW1xc1ZSWV9sWFdVUW1henowTHJYVjdSd1VmdmJjeFBzdTZhZw?oc=5) 日本経済新聞
 
@@ -14,7 +8,9 @@
 
 ○12月3日 [【写真・画像】自民、税収偏在是正で折り合わず 税調で地方要求、東京都側が反発 - - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6SWNIOVBCQVQxdktNVU5ERDhNUXZPZGNuRmFDRUxaelA4Snp2XzJtU2VEV203TE9wdkdPVGsxSTVmckUzZDZNdU13TDJXMlZpWlNiTXhsSmdackFMZEN2VkItT04?oc=5) 佐賀新聞
 
-○12月3日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
+○12月4日 [小池百合子「女性たちよ、ファースト・ペンギンに！」](https://news.google.com/rss/articles/CBMiekFVX3lxTFBIXzZqMm5DamFZSFBhaFNSc0lUb24wcHJVX1B1OElZTGlTeE9tTzEzSFFqTU10T0ttWmZ1UGlJajRVelk5NTk2Q0xIOTZRWFFrTERmdk9iOTltVHJ4Z19Eek9kcUNVR1FINXFQQWFTa20xdkxiblJ6UVRR?oc=5) 日本経済新聞
+
+○12月4日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
 
 ○12月4日 [小池都知事、２３区内の大学定員増制限は「亡国の規制」「東京抑えると地方が伸びるという発想から脱却を」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jem9QMlhSN2cwei0zSE1RN3BYZG5MYnBuNUpaRUYzUWR2SkNWY2hKX2diT0xraWtsejRvZ0Jndy1oT25EZ0x4ZWtaLV9TMWM1VXh3YkpxaERPbEluNU5vVWQ0Q2Zldw?oc=5) 読売新聞
 
@@ -38,15 +34,21 @@
 
 ○12月4日 [小池百合子 若いころから人と違う道を選んできた （3ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mS09GVElFOFNQRDhlS1Y5Z21wWXZhS2xIc0JmSjlwNXFnUjZlaHBJUFhIbThkYzMxM29zbS15dzRReFBEWWhwMkhKRzBiTVhwS2RZWVN2RmVaRG9fenhv?oc=5) 日本経済新聞
 
-○12月4日 [小池百合子知事「100年こんなのを続けていたら、死んじゃいますよね、国が」 23区の大学定員規制](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xR1BOSGU5RXp1cWlQWnZKT3RxdFZoSzA2RUZEVi0yOFZETUFJdkt6cnFBNy1QcTV5S0FqVGhWaEd5c25XTWVvV1M2OEFlaG1VQ29J?oc=5) 東京新聞
+○12月4日 [JR馬喰町駅ホーム突き落とし、小池都知事「朝から晩まで抗日映画」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZT18xV2RabTNjTVFjam1GUEhETHFsZURWdENoclV1U25BQ2RJVnBYRXFaMjZsR2xVTTZCTG41TFlMZHVsVEdvakJRMm5DMWxBTTFWSXk0clVIZEFGMHo0RWtSV0M0LTFZOXhfNA?oc=5) 日本経済新聞
 
-○12月4日 [小池百合子知事インタビュー詳報…税収「是正すべき偏在はない」、２３区の大学定員規制「国家の衰亡につながる」](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5eHZVYTRHbjh6YlBFYXRMZVV0N3lnX0ZLOW54UVNoNDE4d1c2NDJYb1cxSm9BQnpmUTR6a1ZJNHFJTXJYT0VycmcxTmdoTG5uQmZuU0REOTBlWlF5SGc3YmxyTnF6Zw?oc=5) 読売新聞
+○12月4日 [小池百合子知事「100年こんなのを続けていたら、死んじゃいますよね、国が」 23区の大学定員規制](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xR1BOSGU5RXp1cWlQWnZKT3RxdFZoSzA2RUZEVi0yOFZETUFJdkt6cnFBNy1QcTV5S0FqVGhWaEd5c25XTWVvV1M2OEFlaG1VQ29J?oc=5) 東京新聞
 
 ○12月4日 [「かの国は朝から晩まで抗日映画」小池都知事、突き落とし事件で言及 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYWRDUHZ2SHUza3NGTVp4dlZPaldGc21BWEc4djhic1hCc2hLSTlEY2VMdDlCcEJ2RjlocGdNekxDYmpmNkNJMjB1VUNqY1VEREtKRm5TTk1NOGIxT3E3b1A1ZldzYWM?oc=5) 朝日新聞
 
 ○12月5日 [地方交付税「見直し必要」 小池都知事インタビュー](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1waWljQm4yTUYtT1pfYnIyanhVNDZ5eGVUYy1JbS1yaXpleHhLcllLWGdYNTV5WnhVMldsUVo5MlJfQUVTRndDRkdrSzZfS2U5U1AzT3JsdndkNFdGcVpKeUNsQQ?oc=5) 読売新聞
 
+○12月5日 [税収 是正すべき偏在ない 小池都知事に聞く](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BN1VYczliTHpyN0xUMHpXNG5iaW1xSFVlb2xwbTk1UDd2b05iVXJ2dzZZNDFSQk83THVCX1pZX3pmT1RESk5oZ19IOHRDVENtSVVwd3ZTc3R0WTNBdG9XcGdZOA?oc=5) 読売新聞
+
 ○12月5日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
+
+○12月5日 [成績 台東学童都知事杯（12月5日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZURQRXNONUVQMEhGY3dHSWxyc0EweEFLa3ZTTm9iLWdGclo0Y1RlZktscEcwLS11SDN3Y3RoaFQ5bGRuUWNQU19fWktDdnZIbFFr?oc=5) 東京新聞
+
+○12月6日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wclFDU0ZaRGtxNlZnMFRFWmFfSUt5aHBrd0JPTlRGbkNlOHE1XzhCdXRpbjRvNThTaVJnOUxGclZHa3prVGk0NkdKVmp2MDc1NG5vOFlFTXE5eC1RSndtLTdzYWUyTWlP?oc=5) 山陽新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
@@ -76,7 +78,7 @@
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言：時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tZURCSkdrcTZWbWJoeVN3dzQxdHFENUlDb29pZkYtaURrUEZNeXpoUkVtNDVyVG1lYmtFSk5wLTgxaENWWlRXYTFZQXhsU2psbjJnN285bFZwdVNKVnpTVjJoTQ?oc=5) 時事ドットコム
 
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxON3M4elpBZHpPdUVnODhhVlg0ckxqbVJhQ0JYS0dCZHZJZjdXSjNFQ21WWk1xaGdEMEN0c0JjU1pISkFoTU5iQmY4R2xtOWhjUVdfZGU4eE5peHJXaTU1MjkwTFhzRmpGY2taMEhPa1lsZ0dDcEFGaTFTTE12WnNIWVVn?oc=5) 時事ドットコム
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHpYUkE3WGE5MGlvYTRuVEFrX0xHLTdYUXZsYXBfUlRiazFsSEZ3SFo3ZkhXYnFMRXAtdzJYVEFCVkJVQ0Y4cEpUaHJwOURUTDRyMG4zU2NTVTVNVTc4Rkdnazg4SjRkNl84NGFDY2QybEttT01SUnJMSFpHMWMwZ0Jn?oc=5) 時事ドットコム
 
 ○11月27日 [Osaka IR project part of city’s growth strategy in bid to be a secondary capital: governor](https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3N4R2lxQ2xCVURqenJ3UXlOU3BkdFNFdGQyRGtONHNsMWJDV1ZmMmt5cV9LM1FjMm5BenBLb2FZaEU1dDQ2ZEtUQUJ4bUJuWnZQV2RjbFU0ejVwZ0s3Q2lVOS1kejBVUU1veklGaTFBQkxCWnAtMzV0NjRDTHcxOHplZnJ6SjNBNFVrUWVSNTgwVk9FRk9wMmI5dFoya1djQmZVbFp3SDJfbGp2U2NjcWhn?oc=5) GGRAsia
 
@@ -116,7 +118,11 @@
 
 ○12月3日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWZqb0tCcTc1aWNCRFl5ZXNLcVoxelpRZE91bDlaVnVkQzEwVG1oSkt5WWZaeHVBRTNlT3FLTEcwOUhGZ1lmT1ZfMDdLLS1YcTlLRHYxWnN4RUxzVGZrTEtObFpZSEJEeHl1c25LN29vNkhoV0d4Mld0enJKbUxLQUhOanlveHhPOS1DUkNn?oc=5) Yahoo!ニュース
 
+○12月4日 [焦って投資「カジノになった」韓国株式市場 日本市場「巻き添え」も](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xa0Y5S3lZV01NSnloU2ZUeEpoXzFydjN1VjA1UjloSXNjQlJKZG1hODBLNDNGT3VkN1ctdDVQOGNHV0FsSllzZG9zbFpYV0h6emd3RmhENUJLWTVJYkxaN2F4eE1xdTA?oc=5) 朝日新聞
+
 ○12月4日 [MGM CEO Touts ‘Visually Stunning’ Casino at $9B Osaka Resort](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1d3ZUVJQWU1a2ZYV0p6WXhyVnhITkJLNk1VM28wTXVxVHg1MGdXVEZkTmhERmpYUFJCQXRlaUpxaEQ3VWZ3STFpaVlYdm5yeFdzMldHWVdPUFR6M2ZYWkM3MnlMR3ZzeXdkai1id29vcDZyM0FLR08yc3pfcFVIaExIdkxubUJXQ0wwSWNRUQ?oc=5) Casino.org
+
+○12月4日 [「大阪都」毎年５００億円黒字か 特別区移行後、ＩＲが後押し](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TVlfcEVVTUFyRXlsbkFGekVENTRjYURLWEp1c1BLcE0wVEQyRVRBTDA1RzEtVEZlMTRCNjBXZlIxb0dFa1lzbUI4ZHZRenJkcF9QYm03c2QwT0RwbWU1UEtiZkRaa2M?oc=5) 山陽新聞
 
 【東京都知事（小池百合子）】
 
