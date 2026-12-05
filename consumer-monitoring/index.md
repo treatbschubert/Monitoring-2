@@ -1,6 +1,10 @@
-更新日時: 2026年12月6日（日）03:32 JST
+更新日時: 2026年12月6日（日）03:49 JST
 
 【ニュース】
+
+○12月2日 [東京：民泊対策強化へ条例検討 小池知事所信表明：地域ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBRck5mWTEtYVRfcUVyYnZsY2RNRkR3RkQzdjY5WDdaODNicFVSWGk2RUc3VlBMRzQwVWxQRUk1NmF3NlRQQk1Zbng4Q2dnd0ZhTVVUWkUyWk9jdE9nM085Ti03eDE5ZEZGaHlJbHVyUElTRjA?oc=5) 読売新聞
+
+○12月2日 [東京都が「民泊」規制条例を検討へ 騒音やゴミ出しトラブル増加を受けて小池知事「実効性ある対策を」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE83WkpEcFFVMUxVWUlLOHFva1N5SW12cjlHMW1CZWtWU0lYRkFyMzBvdmVlS1pIQUI3Y1o4dENHUFR0c3NwNDhUaWdpTjJBQ0IwNllZ?oc=5) 東京新聞
 
 ○12月3日 [待機児童問題のために新都知事がすべき8つのこと](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdWdMNEJLbmk1dkl1U3IwNG1TckRTS1ZHSk5kVE82NVlKTXFHS1ZsaHN6OUFnWW1xc1ZSWV9sWFdVUW1henowTHJYVjdSd1VmdmJjeFBzdTZhZw?oc=5) 日本経済新聞
 
@@ -90,8 +94,6 @@
 
 ○11月28日 [ＩＲ理解促進目指す 苫小牧で官民協議会設立](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mbkRwVDlESTF1cUVoZy1iWkhtelU1MjZvVWRCeTN1ZzE5dVBUMmNIdDFuMDJ1ZWhMS2lsUmxxTXN5b05XMVlFb1RScmpoQTNTR01tRXpoQVZ6Zw?oc=5) 北海道新聞デジタル
 
-○11月28日 [苫小牧市がIR推進協 総会に500人 機運醸成図り発足 ／北海道](https://news.google.com/rss/articles/CBMiaEFVX3lxTE54bXJYTXFBQkdQRHI3ajhUYTNJTXV0Ym9qN0pWR2RzRUhwMHo1UXBDRFF4NWhiZDQwM3RzdnhONzF0N1FabmI2eEhFU25RM1FVSFRRcmswQ0ladlZoYWZVaGRSbWRJaFJm?oc=5) 毎日新聞
-
 ○11月28日 [「駅はガラガラ」「人がまったくいない」大阪･関西万博の跡地《夢洲》の現在…1.5兆円の巨大カジノ計画に感じた違和感](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta3VKWnFfQmJWZEdfQWNzaVZDdWZsQWE4LWRnd2pUcGJFcmpudG40OEhtaUdYLXdrYWMtMjJVUWpEVDNvdE9maDFfSjBxQ1dncU9oc09PSFJkX3ZnSzZxLXlkM0xOVmtQQ2FndTdZN21CUDdTaEtQdjM0Q3VPWW8?oc=5) Yahoo!ニュース
 
 ○11月28日 [北海道ＩＲ推進協設立、道民理解促進と機運醸成へ 市内外１２０社・団体で発足（苫小牧民報）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PUExHZTIwTTVpaU9BemF1NmpCUm1sNHhFcUNzYVpNUmwtRmpZeWQ3dTMyVjB4LTI1Zml5ajV3T05PaGRIRy1PVElfcXdtQ250MHIwLWkzQU9oTjlDS0tEX2JRYmxLaEpjVjB6ZU5GYVNZQmQxYWRyX3hjdnNaUjg?oc=5) Yahoo!ニュース
@@ -99,8 +101,6 @@
 ○11月30日 [ＩＲ誘致へ推進協設立 会長に苫小牧・金澤市長就任 １３団体、１０７社が参画](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RUTQxa0RUVmZ6RGt4cWdHNlFHU3RiUFhFTl9yY2pzM28zTUlRTzBUSWEydHdwRmRIQ2RYRThMOUNJdXluRUR2amkxaw?oc=5) 47NEWS
 
 ○11月30日 [New IR promotion body launches in Hokkaido, days after governor rules out applying in 2027 round](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWF3X1dJUkVuLVRUUXlrWm9DVGF0Q3hzTjgwUzJJU29DazY4dDlXemRxSEJ6MTAwMzd1TGREVFRqc0N0cGRyTlR1ZFlIblBMYzVSblNZRU9Yc3Z0QXp4R0dTZWVZd3ZROGx5ZlVyU0xReE5lcE1tbDA3ZUF2cTFFY3NCZ3daaUlENFBtalJpMFU4RVdxYmhkbF9FZGdaNnZzSE5FRHE3c2pLTTBYWEw1aDNGYk94TU1VREFJ?oc=5) GGRAsia
-
-○11月30日 [大任町、IR誘致「一定の賛同得られた」 田川市郡8首長らが共同会見](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByUTJOZTFrdjgtTkdjcHNnektFenJfblNxdW5aWHpKcHFSQXg3ZFpXOXdhaTNEYU5MYk9sLXZJZmxaWTB4amJaSjh5SjBnZnJkMmpTWXNB?oc=5) 西日本新聞me
 
 ○11月30日 [「ＩＲ誘致は重要」苫小牧市長、成長戦略を語る 市政報告会](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56R0F4Q1BDNGJ1X1pOQ0FqXzhQM1lRMmxYLXMzZjZ1MGRoT200MFRCOHBjUnFOb185NktFdjdjd3JqblljRFFTcGtHRQ?oc=5) 47NEWS
 
