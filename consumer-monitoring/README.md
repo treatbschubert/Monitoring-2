@@ -1,4 +1,4 @@
-更新日時: 2026年12月5日（土）12:15 JST
+更新日時: 2026年12月5日（土）12:41 JST
 
 【ニュース】
 
@@ -49,10 +49,6 @@
 ○12月5日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
-
-○11月23日 [Tokyo rules out 2027 IR bid](https://asgam.com/2026/11/23/tokyo-rules-out-2027-ir-bid/) Inside Asian Gaming
-
-○11月23日 [Tokyo Rules Out Casino, Hurting Japan’s 2027 Bidding Round](https://www.casino.org/news/tokyo-rules-out-casino-hurting-japans-2027-bidding-round/) Casino.org
 
 ○11月24日 [難波のホテルで大阪の観光考える勉強会 IR開業やAI活用テーマに（みんなの経済新聞ネットワーク）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB2eC1aVmR0SmNNQnF4Z09NZmpnMU1WXzJ2T3pna0tKdXVzNE1JNkwxOHJKZm1HVFN1WHpuWndXdnhyUTRvcmdNSlViTy1Ua1p3akNudEdpdXZjbVpaa29yUV83UTBEcF93MlE4Zl9MWnVoM0p0WjBJSVJDRGJHY2s?oc=5) Yahoo!ニュース
 
@@ -121,8 +117,6 @@
 ○12月3日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWZqb0tCcTc1aWNCRFl5ZXNLcVoxelpRZE91bDlaVnVkQzEwVG1oSkt5WWZaeHVBRTNlT3FLTEcwOUhGZ1lmT1ZfMDdLLS1YcTlLRHYxWnN4RUxzVGZrTEtObFpZSEJEeHl1c25LN29vNkhoV0d4Mld0enJKbUxLQUhOanlveHhPOS1DUkNn?oc=5) Yahoo!ニュース
 
 ○12月4日 [MGM CEO Touts ‘Visually Stunning’ Casino at $9B Osaka Resort](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1d3ZUVJQWU1a2ZYV0p6WXhyVnhITkJLNk1VM28wTXVxVHg1MGdXVEZkTmhERmpYUFJCQXRlaUpxaEQ3VWZ3STFpaVlYdm5yeFdzMldHWVdPUFR6M2ZYWkM3MnlMR3ZzeXdkai1id29vcDZyM0FLR08yc3pfcFVIaExIdkxubUJXQ0wwSWNRUQ?oc=5) Casino.org
-
-○12月4日 [カジノIRを巡る経過 - 長崎でくすぶるIR誘致「再挑戦論」 雇用期待 ...](https://www.nishinippon.co.jp/image/797821/) 西日本新聞
 
 【東京都知事（小池百合子）】
 
