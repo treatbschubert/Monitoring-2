@@ -1,10 +1,6 @@
-更新日時: 2026年12月6日（日）03:49 JST
+更新日時: 2026年12月6日（日）11:54 JST
 
 【ニュース】
-
-○12月2日 [東京：民泊対策強化へ条例検討 小池知事所信表明：地域ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBRck5mWTEtYVRfcUVyYnZsY2RNRkR3RkQzdjY5WDdaODNicFVSWGk2RUc3VlBMRzQwVWxQRUk1NmF3NlRQQk1Zbng4Q2dnd0ZhTVVUWkUyWk9jdE9nM085Ti03eDE5ZEZGaHlJbHVyUElTRjA?oc=5) 読売新聞
-
-○12月2日 [東京都が「民泊」規制条例を検討へ 騒音やゴミ出しトラブル増加を受けて小池知事「実効性ある対策を」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE83WkpEcFFVMUxVWUlLOHFva1N5SW12cjlHMW1CZWtWU0lYRkFyMzBvdmVlS1pIQUI3Y1o4dENHUFR0c3NwNDhUaWdpTjJBQ0IwNllZ?oc=5) 東京新聞
 
 ○12月3日 [待機児童問題のために新都知事がすべき8つのこと](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdWdMNEJLbmk1dkl1U3IwNG1TckRTS1ZHSk5kVE82NVlKTXFHS1ZsaHN6OUFnWW1xc1ZSWV9sWFdVUW1henowTHJYVjdSd1VmdmJjeFBzdTZhZw?oc=5) 日本経済新聞
 
@@ -44,9 +40,9 @@
 
 ○12月4日 [「かの国は朝から晩まで抗日映画」小池都知事、突き落とし事件で言及 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYWRDUHZ2SHUza3NGTVp4dlZPaldGc21BWEc4djhic1hCc2hLSTlEY2VMdDlCcEJ2RjlocGdNekxDYmpmNkNJMjB1VUNqY1VEREtKRm5TTk1NOGIxT3E3b1A1ZldzYWM?oc=5) 朝日新聞
 
-○12月5日 [地方交付税「見直し必要」 小池都知事インタビュー](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1waWljQm4yTUYtT1pfYnIyanhVNDZ5eGVUYy1JbS1yaXpleHhLcllLWGdYNTV5WnhVMldsUVo5MlJfQUVTRndDRkdrSzZfS2U5U1AzT3JsdndkNFdGcVpKeUNsQQ?oc=5) 読売新聞
-
 ○12月5日 [税収 是正すべき偏在ない 小池都知事に聞く](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BN1VYczliTHpyN0xUMHpXNG5iaW1xSFVlb2xwbTk1UDd2b05iVXJ2dzZZNDFSQk83THVCX1pZX3pmT1RESk5oZ19IOHRDVENtSVVwd3ZTc3R0WTNBdG9XcGdZOA?oc=5) 読売新聞
+
+○12月5日 [地方交付税「見直し必要」 小池都知事インタビュー](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1waWljQm4yTUYtT1pfYnIyanhVNDZ5eGVUYy1JbS1yaXpleHhLcllLWGdYNTV5WnhVMldsUVo5MlJfQUVTRndDRkdrSzZfS2U5U1AzT3JsdndkNFdGcVpKeUNsQQ?oc=5) 読売新聞
 
 ○12月5日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
 
@@ -68,6 +64,8 @@
 
 ○11月25日 [大任町のＩＲ誘致構想「想定する経済波及効果が専門家の検証を受けておらず民間事業者との接触もない」…知事が明らかに](https://news.google.com/rss/articles/CBMickFVX3lxTFBhWjdvWXRWRzN2TUh4WjltY1cybGU5MTZYX2VqZ19CaTRMLUh5WnctUjZGRnlRWXJkU0pnRV9ucGxHNkRZaFBPV09pbDBWUGR6OHgzQXBuakFLQjlxQTZUcEprbUdxUU1aR1dZTEdUS3NQZw?oc=5) 読売新聞
 
+○11月25日 [福岡・大任町のIR計画、服部知事が改めて慎重姿勢](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zUGF2eGhiaGU5QU5LUklmNFdaMjlQWGZlZlUwUnNRUElOSkZNUm5SckpJYVRaaDVZSUxwZUhya1VGeUd1czgxZl9jUjl1czNhM1FBd0d3?oc=5) 西日本新聞me
+
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案 (毎日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2N4aG5rRG8tNFM3TmhYaXVNYXRXT0J2NnkySXlFU09VVzlwdmJVOEdScERNc2treE81U1FGZUxZLUJoMXpmWDk3Zm5ad1BJd3k2VFQxbFc0aEtkRmc2aFF2ZWZXMV82M0xER2V6RlR3MGd0Um5VbEtfSjJiVVRRNVNabzZVSHlCSEtrWm5B?oc=5) Yahoo!ニュース
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル「国庫納付拡大を」 消費減税で自民の財源PTが提言 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRHU0bERub1NqN1BZVm94TDJfUHBBVEs4dkFUVm1YRHl2NFNqLXZ0blVjOW9wWktRYnZDTW9uUm5ReUxxeExGdGpZdE9MamtROHlvYm9iekpsV2l3SVBDY0pvRXkxQkE?oc=5) 朝日新聞
@@ -76,13 +74,13 @@
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDZiTXdfUlpkRS1OX25rbDRCWDBVVGh2ZTNwYURqdHJqc25mNGhqQk1tS21CeV92SV9fVzN5cUFiRE44MmVBeUVDdTBUU3prM04xSE41UG1fTkN5bndwWXJHQjNWS2dU?oc=5) 毎日新聞
 
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZl83Z2xEYlpRTFJPNTBvQ0IweUJRT2Y1N1haOENJOFA0cVZfZ2tLYUhTRy11b1ZaLTBaTDBXdEdrSS1aVmhsWS1Wd2RKNk9oZ3BrbGJwRFh5OWZqVlNHbkZacC1mMXJvSFNKY1VoQU11TlRacVFqNUJ3YWktRXB5N3V3?oc=5) 時事ドットコム
+
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル、国庫納付制度の拡大検討を 自民党の歳出改革提言案](https://news.google.com/rss/articles/CBMibEFVX3lxTE9haWM2M1BSdzhBOGdhbDRsNnFkYlZSd084STdEYVktLWpXdlRoUVJFdUxzZnUyX2JOaVIxYy1aSTdGaG5pUWJXTU4xOFBOQWN5UEpzR01Wa3JnWFk1aUZJazJhRGFDSmpXZ2lzbQ?oc=5) 日本経済新聞
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言 (時事通信)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTZQZm5UOEQ5dFp5RmFBajM1Y2ZIUm5wLWRoSVlsN21ELXc5cUFLLUxaWTdhN3VJenR3TzJ5VlEzSG5TSEd5R2xWYjBhU2tNQV95aGJEZFNTX2lmTkJmTWRtLU1UUXUyZDJsVjNtS0RKWkVmTGgwSVFPUTZ3VFd4Y2I1QVI3SVJiSzhTYXRB?oc=5) Yahoo!ニュース
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言：時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tZURCSkdrcTZWbWJoeVN3dzQxdHFENUlDb29pZkYtaURrUEZNeXpoUkVtNDVyVG1lYmtFSk5wLTgxaENWWlRXYTFZQXhsU2psbjJnN285bFZwdVNKVnpTVjJoTQ?oc=5) 時事ドットコム
-
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHpYUkE3WGE5MGlvYTRuVEFrX0xHLTdYUXZsYXBfUlRiazFsSEZ3SFo3ZkhXYnFMRXAtdzJYVEFCVkJVQ0Y4cEpUaHJwOURUTDRyMG4zU2NTVTVNVTc4Rkdnazg4SjRkNl84NGFDY2QybEttT01SUnJMSFpHMWMwZ0Jn?oc=5) 時事ドットコム
 
 ○11月27日 [Osaka IR project part of city’s growth strategy in bid to be a secondary capital: governor](https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3N4R2lxQ2xCVURqenJ3UXlOU3BkdFNFdGQyRGtONHNsMWJDV1ZmMmt5cV9LM1FjMm5BenBLb2FZaEU1dDQ2ZEtUQUJ4bUJuWnZQV2RjbFU0ejVwZ0s3Q2lVOS1kejBVUU1veklGaTFBQkxCWnAtMzV0NjRDTHcxOHplZnJ6SjNBNFVrUWVSNTgwVk9FRk9wMmI5dFoya1djQmZVbFp3SDJfbGp2U2NjcWhn?oc=5) GGRAsia
 
@@ -94,6 +92,8 @@
 
 ○11月28日 [ＩＲ理解促進目指す 苫小牧で官民協議会設立](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mbkRwVDlESTF1cUVoZy1iWkhtelU1MjZvVWRCeTN1ZzE5dVBUMmNIdDFuMDJ1ZWhMS2lsUmxxTXN5b05XMVlFb1RScmpoQTNTR01tRXpoQVZ6Zw?oc=5) 北海道新聞デジタル
 
+○11月28日 [苫小牧市がIR推進協 総会に500人 機運醸成図り発足 ／北海道](https://news.google.com/rss/articles/CBMiaEFVX3lxTE54bXJYTXFBQkdQRHI3ajhUYTNJTXV0Ym9qN0pWR2RzRUhwMHo1UXBDRFF4NWhiZDQwM3RzdnhONzF0N1FabmI2eEhFU25RM1FVSFRRcmswQ0ladlZoYWZVaGRSbWRJaFJm?oc=5) 毎日新聞
+
 ○11月28日 [「駅はガラガラ」「人がまったくいない」大阪･関西万博の跡地《夢洲》の現在…1.5兆円の巨大カジノ計画に感じた違和感](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta3VKWnFfQmJWZEdfQWNzaVZDdWZsQWE4LWRnd2pUcGJFcmpudG40OEhtaUdYLXdrYWMtMjJVUWpEVDNvdE9maDFfSjBxQ1dncU9oc09PSFJkX3ZnSzZxLXlkM0xOVmtQQ2FndTdZN21CUDdTaEtQdjM0Q3VPWW8?oc=5) Yahoo!ニュース
 
 ○11月28日 [北海道ＩＲ推進協設立、道民理解促進と機運醸成へ 市内外１２０社・団体で発足（苫小牧民報）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PUExHZTIwTTVpaU9BemF1NmpCUm1sNHhFcUNzYVpNUmwtRmpZeWQ3dTMyVjB4LTI1Zml5ajV3T05PaGRIRy1PVElfcXdtQ250MHIwLWkzQU9oTjlDS0tEX2JRYmxLaEpjVjB6ZU5GYVNZQmQxYWRyX3hjdnNaUjg?oc=5) Yahoo!ニュース
@@ -102,13 +102,15 @@
 
 ○11月30日 [New IR promotion body launches in Hokkaido, days after governor rules out applying in 2027 round](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWF3X1dJUkVuLVRUUXlrWm9DVGF0Q3hzTjgwUzJJU29DazY4dDlXemRxSEJ6MTAwMzd1TGREVFRqc0N0cGRyTlR1ZFlIblBMYzVSblNZRU9Yc3Z0QXp4R0dTZWVZd3ZROGx5ZlVyU0xReE5lcE1tbDA3ZUF2cTFFY3NCZ3daaUlENFBtalJpMFU4RVdxYmhkbF9FZGdaNnZzSE5FRHE3c2pLTTBYWEw1aDNGYk94TU1VREFJ?oc=5) GGRAsia
 
+○11月30日 [大任町、IR誘致「一定の賛同得られた」 田川市郡8首長らが共同会見](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByUTJOZTFrdjgtTkdjcHNnektFenJfblNxdW5aWHpKcHFSQXg3ZFpXOXdhaTNEYU5MYk9sLXZJZmxaWTB4amJaSjh5SjBnZnJkMmpTWXNB?oc=5) 西日本新聞me
+
 ○11月30日 [「ＩＲ誘致は重要」苫小牧市長、成長戦略を語る 市政報告会](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56R0F4Q1BDNGJ1X1pOQ0FqXzhQM1lRMmxYLXMzZjZ1MGRoT200MFRCOHBjUnFOb185NktFdjdjd3JqblljRFFTcGtHRQ?oc=5) 47NEWS
 
 ○12月2日 [関西同友会、代表幹事に道岡俊浩氏内定 「IRやMICEで成長探る」](https://news.google.com/rss/articles/CBMibEFVX3lxTE52U01QV2J5ZkFWbC1VTHJWVHVGWWZhN1E3OW5vY2hFQkw1NHR1R3BHRnRCX0VuaGNacTJCTERLRzVWLUJrQklJNnNmcUgwYjdDcVJRcndEZXdUUFJNZGlaMWN2dV93NDZkUTJDMQ?oc=5) 日本経済新聞
 
 ○12月3日 [Osaka governor links MGM Osaka IR to bid to become Japan’s secondary capital](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzFCUlI0c2xhNjVmeVBGSWRWbktLUmpaakNKZlRhazdEaHJGbnpRcVo0QXNBZTRZenlKaVM2VGlveUxiUHZXanZuSGltMmp4SFdFR093SDdRY0syVnI2MW5kVEgxRTdBLVRMMjQ0RnNhYzVXVkJJNGMtUFRMMkpmczhKdXg2TDZULW5UeXVXdGVuX2wzR21LRTV4T3hBZ290SkZvM2p0NEVjejhFRmhDTkJTWDdiQmo3amc?oc=5) Asia Gaming Brief
 
-○12月3日 [大阪IRの開業見据え…ギャンブル依存症対策の実証実験 4日～開始 働く人が気軽に相談できる窓口をオフィス街に設置](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mWXZCbllNVGNOTV85UDlmTXVUbFFnSkN1TDhvUnZnT0tWdDhCSHBtTzdwSzVBVVZPcndITjg4b2ZXdFloZUdkRHZpbmtHSDllNzVlU2ZkdVlFUQ?oc=5) TBS NEWS DIG
+○12月3日 [大阪IRの開業見据え…ギャンブル依存症対策の実証実験 4日～開始 働く人が気軽に相談できる窓口をオフィス街に設置](https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkVoYXVieTZhLVBadV9yb1BzZjl2LUdXU1hpeGNmT1JScmxLaktIbnJHUnNUR29URFU0b3kyek16QnZtX1d0aEppU2kybW85RU9URUwtWTB5OVRIUEgzRVYzTzZNaW1pXzROa3lKTG9RREQ4bHR0c0FxbXBfVlFJTHhR0gGCAUFVX3lxTE5iRWhhdWJ5NmEtUFp1X3JvUHNmOXYtR1dTWGl4Y2ZPUlJybEtqS0huckdSc1RHb1REVTRveTJ6TXpCdm1fV3RoSmlTaTJtbzlFT1RFTC1ZMHk5VEhQSDNFVjNPNk1pbWlfNE5reUpMb1FERDhsdHRzQXFtcF9WUUlMeFE?oc=5) ｄメニューニュース
 
 ○12月3日 [Final casino floor design nodded for MGM Osaka, says MGM Resorts CEO](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUtCLXJmeE1PRXEteVU4THZweldPaUVmb19nbG54eHp5cTFKblpVRXhYN2lQVmNIQ0NPNUxXcHViTFAzQncyZ0lfUWNuUHlsSk84Qk1HRFJXdzFSY1ZlZnFRbW1HM01GTGhKclNVTmsyUzhQN2c1bkZLdzdudi1sbG0yWFpoY25sVjJaNG5WYm5Pd0NPUGc?oc=5) GGRAsia
 
