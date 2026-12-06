@@ -1,4 +1,4 @@
-更新日時: 2026年12月7日（月）03:24 JST
+更新日時: 2026年12月7日（月）03:45 JST
 
 【ニュース】
 
@@ -16,6 +16,8 @@
 
 ○12月4日 [小池都知事、全国知事会は「自治省OB会」 税収の偏在是正巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBES1FpTU81Y0ZXQ2RkM191amZEbWdvRzMzb3ZpRjRWdWRQY0UxNVR4c0RnYWliaEk3NlQ0QnhyMk51NG5adE95eC01cjgyT2lMR09Pd191ZXMzRXk2cGZKYk5zdi1tc3M5?oc=5) 毎日新聞
 
+○12月4日 [「地方の成長につながらず」 税収偏在是正策巡り都知事](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNGtoYmdmZWdPM0pUMWdZOEJEdHNSTHNWbmpYdmI4Qkk1MElSajUtTDY1NHItMEtmOGttNk1ieUtyYjNONWhTOVNpUjRBNUNIRUZJMXZSblVRUUVSMU9rT2ExMXB3RjQ?oc=5) 南日本新聞
+
 ○12月4日 [アラサー女性が闘う小池百合子を支持する理由 （2ページ目）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMHpyZ09vYVBDUTV3UDNhLWtCbjJOY2lsLTRyZ3M3TEVzRGUxTjFsM2NUalZuU04zSjRhTkdoZHhQeC1BUUszS0ZpMnNRS2wzRW9oOGVaNDlleWk0YzNIb3J4LUhOeTFsNzlMX2RPclJZc2xRcWRHQ3VWQllGcFk?oc=5) 日本経済新聞
 
 ○12月4日 [小池都知事、23区大学定員規制は「亡国の規制」 知事会に対抗姿勢](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUFNZTEVvX2o1ZHQwT216QlcyUnNtLWU3NUlaZGpTckV6b196UjU4bXRxZ1FyVG5GU2dQa1VuUGl5N2tFaXFQUkpjdG9NRkwyVEoyTTVnMWZJNXlsNDRnNWtyc2lvVEN1c1FDQw?oc=5) 日本経済新聞
@@ -32,15 +34,11 @@
 
 ○12月4日 [小池百合子知事「100年こんなのを続けていたら、死んじゃいますよね、国が」 23区の大学定員規制](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xR1BOSGU5RXp1cWlQWnZKT3RxdFZoSzA2RUZEVi0yOFZETUFJdkt6cnFBNy1QcTV5S0FqVGhWaEd5c25XTWVvV1M2OEFlaG1VQ29J?oc=5) 東京新聞
 
-○12月4日 [小池百合子知事インタビュー詳報…税収「是正すべき偏在はない」、２３区の大学定員規制「国家の衰亡につながる」](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5eHZVYTRHbjh6YlBFYXRMZVV0N3lnX0ZLOW54UVNoNDE4d1c2NDJYb1cxSm9BQnpmUTR6a1ZJNHFJTXJYT0VycmcxTmdoTG5uQmZuU0REOTBlWlF5SGc3YmxyTnF6Zw?oc=5) 読売新聞
-
 ○12月4日 [「かの国は朝から晩まで抗日映画」小池都知事、突き落とし事件で言及 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYWRDUHZ2SHUza3NGTVp4dlZPaldGc21BWEc4djhic1hCc2hLSTlEY2VMdDlCcEJ2RjlocGdNekxDYmpmNkNJMjB1VUNqY1VEREtKRm5TTk1NOGIxT3E3b1A1ZldzYWM?oc=5) 朝日新聞
 
 ○12月5日 [税収 是正すべき偏在ない 小池都知事に聞く](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BN1VYczliTHpyN0xUMHpXNG5iaW1xSFVlb2xwbTk1UDd2b05iVXJ2dzZZNDFSQk83THVCX1pZX3pmT1RESk5oZ19IOHRDVENtSVVwd3ZTc3R0WTNBdG9XcGdZOA?oc=5) 読売新聞
 
 ○12月5日 [地方交付税「見直し必要」 小池都知事インタビュー](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1waWljQm4yTUYtT1pfYnIyanhVNDZ5eGVUYy1JbS1yaXpleHhLcllLWGdYNTV5WnhVMldsUVo5MlJfQUVTRndDRkdrSzZfS2U5U1AzT3JsdndkNFdGcVpKeUNsQQ?oc=5) 読売新聞
-
-○12月5日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
 
 ○12月5日 [成績 台東学童都知事杯（12月5日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZURQRXNONUVQMEhGY3dHSWxyc0EweEFLa3ZTTm9iLWdGclo0Y1RlZktscEcwLS11SDN3Y3RoaFQ5bGRuUWNQU19fWktDdnZIbFFr?oc=5) 東京新聞
 
@@ -74,13 +72,15 @@
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル「国庫納付拡大を」 消費減税で自民の財源PTが提言 (朝日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNElZX3ZNQ0E2SVlFZXhnYkU5UktRLTFvRUI3RHJJXzBCTWJLbDB5Z1lrN3hOeUlTamlnbi1XWWxIQ1Vjc1BVZlZNalVINGpuZzVTQzdqeUFlak9aTkZPR0ROM0F6akhBdW5kc3J1YVdJanFieUNGN2ItRTBxN2lvQ0E3eXhSd0k3YU43WHlB?oc=5) Yahoo!ニュース
 
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言（時事通信）](https://news.google.com/rss/articles/CBMif0FVX3lxTE4ydWZRQk5HajE4c2JWbXJDeUlvMEx0SzBMX2tUbEpaNGVfZGhWSElRQ0FxcnZEMzdEQk5fNlNjaUp2OUdHekJyZGlLM1R6ejdvQ3E2Q2pvdHVhYlYtQldCMDVKOTkzR3FKMzZrM0ZjYzBXNlBOTDRSR1lLSjFDb2M?oc=5) Yahoo!ニュース
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDZiTXdfUlpkRS1OX25rbDRCWDBVVGh2ZTNwYURqdHJqc25mNGhqQk1tS21CeV92SV9fVzN5cUFiRE44MmVBeUVDdTBUU3prM04xSE41UG1fTkN5bndwWXJHQjNWS2dU?oc=5) 毎日新聞
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZl83Z2xEYlpRTFJPNTBvQ0IweUJRT2Y1N1haOENJOFA0cVZfZ2tLYUhTRy11b1ZaLTBaTDBXdEdrSS1aVmhsWS1Wd2RKNk9oZ3BrbGJwRFh5OWZqVlNHbkZacC1mMXJvSFNKY1VoQU11TlRacVFqNUJ3YWktRXB5N3V3?oc=5) 時事ドットコム
 
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDZiTXdfUlpkRS1OX25rbDRCWDBVVGh2ZTNwYURqdHJqc25mNGhqQk1tS21CeV92SV9fVzN5cUFiRE44MmVBeUVDdTBUU3prM04xSE41UG1fTkN5bndwWXJHQjNWS2dU?oc=5) 毎日新聞
-
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル、国庫納付制度の拡大検討を 自民党の歳出改革提言案](https://news.google.com/rss/articles/CBMibEFVX3lxTE9haWM2M1BSdzhBOGdhbDRsNnFkYlZSd084STdEYVktLWpXdlRoUVJFdUxzZnUyX2JOaVIxYy1aSTdGaG5pUWJXTU4xOFBOQWN5UEpzR01Wa3JnWFk1aUZJazJhRGFDSmpXZ2lzbQ?oc=5) 日本経済新聞
+
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言 (時事通信)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTZQZm5UOEQ5dFp5RmFBajM1Y2ZIUm5wLWRoSVlsN21ELXc5cUFLLUxaWTdhN3VJenR3TzJ5VlEzSG5TSEd5R2xWYjBhU2tNQV95aGJEZFNTX2lmTkJmTWRtLU1UUXUyZDJsVjNtS0RKWkVmTGgwSVFPUTZ3VFd4Y2I1QVI3SVJiSzhTYXRB?oc=5) Yahoo!ニュース
+
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言：時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tZURCSkdrcTZWbWJoeVN3dzQxdHFENUlDb29pZkYtaURrUEZNeXpoUkVtNDVyVG1lYmtFSk5wLTgxaENWWlRXYTFZQXhsU2psbjJnN285bFZwdVNKVnpTVjJoTQ?oc=5) 時事ドットコム
 
 ○11月27日 [Osaka IR project part of city’s growth strategy in bid to be a secondary capital: governor](https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3N4R2lxQ2xCVURqenJ3UXlOU3BkdFNFdGQyRGtONHNsMWJDV1ZmMmt5cV9LM1FjMm5BenBLb2FZaEU1dDQ2ZEtUQUJ4bUJuWnZQV2RjbFU0ejVwZ0s3Q2lVOS1kejBVUU1veklGaTFBQkxCWnAtMzV0NjRDTHcxOHplZnJ6SjNBNFVrUWVSNTgwVk9FRk9wMmI5dFoya1djQmZVbFp3SDJfbGp2U2NjcWhn?oc=5) GGRAsia
 
