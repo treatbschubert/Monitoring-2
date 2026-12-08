@@ -1,12 +1,12 @@
-更新日時: 2026年12月8日（火）16:22 JST
+更新日時: 2026年12月8日（火）16:46 JST
 
 【ニュース】
-
-○12月4日 [小池都知事、全国知事会は「自治省OB会」 税収の偏在是正巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBES1FpTU81Y0ZXQ2RkM191amZEbWdvRzMzb3ZpRjRWdWRQY0UxNVR4c0RnYWliaEk3NlQ0QnhyMk51NG5adE95eC01cjgyT2lMR09Pd191ZXMzRXk2cGZKYk5zdi1tc3M5?oc=5) 毎日新聞
 
 ○12月4日 [アラサー女性が闘う小池百合子を支持する理由 （2ページ目）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMHpyZ09vYVBDUTV3UDNhLWtCbjJOY2lsLTRyZ3M3TEVzRGUxTjFsM2NUalZuU04zSjRhTkdoZHhQeC1BUUszS0ZpMnNRS2wzRW9oOGVaNDlleWk0YzNIb3J4LUhOeTFsNzlMX2RPclJZc2xRcWRHQ3VWQllGcFk?oc=5) 日本経済新聞
 
 ○12月4日 [小池都知事、23区大学定員規制は「亡国の規制」 知事会に対抗姿勢](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUFNZTEVvX2o1ZHQwT216QlcyUnNtLWU3NUlaZGpTckV6b196UjU4bXRxZ1FyVG5GU2dQa1VuUGl5N2tFaXFQUkpjdG9NRkwyVEoyTTVnMWZJNXlsNDRnNWtyc2lvVEN1c1FDQw?oc=5) 日本経済新聞
+
+○12月4日 [都知事「朝から晩まで抗日映画」 突き落とし事件で](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRN1lIMjhvVkl1Y2VGbHZKNUMwV3JSTFhtSWRMcWNsZ3BRblNYS3ZuUTl4dk5KckpYU0lPQ3FyR0V5U0U5cTlWcWhhVUdqbWZN?oc=5) 日本海新聞
 
 ○12月4日 [小池百合子知事「朝から晩まで抗日映画」「かつて子どもがあやめられ…」突き落とし事件に中国を結びつけ言及](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCbmRwN2FKamRUZzVhdlNXWDhRdURGY2lBaW5PdjZmcFRTekVTS3FiR3VlT0ZBVEo3SW9QMmRtNGdMOEFmemx3c0NWSmVnV3BDb21F?oc=5) 東京新聞
 
@@ -29,6 +29,8 @@
 ○12月5日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
 
 ○12月6日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wclFDU0ZaRGtxNlZnMFRFWmFfSUt5aHBrd0JPTlRGbkNlOHE1XzhCdXRpbjRvNThTaVJnOUxGclZHa3prVGk0NkdKVmp2MDc1NG5vOFlFTXE5eC1RSndtLTdzYWUyTWlP?oc=5) 山陽新聞
+
+○12月6日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYVV2NzJxRWtER053WkR1UEV1bU53V0JIQ3ZvNFo3N2NIUkdyZi1TRnVSVjFJSjcwUzVPcHpPNmQyZllybWlMUjlGX0otOTVUWHA0OVluMzAySjAzSENIa3c0UG9EaF9oaFNOUnZNejZXdlRiTERhb196U2JBMnJVNlNvMA?oc=5) 山陽新聞
 
 ○12月6日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1hkOTlrVG1kTDE2aE9SMUk0M3oxaEtGQUc1RTBaeFgtT0x2YTFRYnBTQWZXdzNEVVN1RGxnd0VnYUVwd0lyOGt6Nkp2Qks1RElYbFI5ZE13RTA3SzRfZDd5UXY2aUk2bTJ1ZTJaQklMZXVhMmtzTmk4ZlVPUE9nYnBQRTB5UQ?oc=5) 山陽新聞
 
@@ -119,6 +121,8 @@
 ○12月7日 [大阪市商店会総連盟とAirbnb Japan、IR開業を見据え勉強会](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IV2RGSjBBeGZRZVVxYVlaNXFpTDZCME54VFBQU2k1dmRUa1Zoc2F6M2lvbkR4eWh6a2FCX0phcEhvSFpOcDU4?oc=5) Dellows News
 
 ○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMie0FVX3lxTE02S3VxV1cxcDVJUkZVM2FMWVhvTHFRWUVfYjN1cTU2bG1VX2VjWnJhY09ZQmwwZWNqMml6VWxUZVVLVmFHc29KaDdHbUF5R0J0b2NFc3RKV0U0NWRrTHlhWm5jSktyYVFIT0lMMXVLZ3FnSG1TVUpDclFmWQ?oc=5) ニコニコニュース
+
+○12月7日 [IRいしかわ鉄道の踏切で車が立ち往生、上下線で運休や遅れ 石川県小松市の小松―明峰間](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pN3AwR1JJNXJHVElnY2ZMdWNaeWJtaG9oMUw4RkpMdWdWNWtJYkRiLWtkaGV6OGFiVC1vY0ljbnJoTlhsY2dzQzBiUmpHUGdDR0ZueA?oc=5) 中日新聞Web
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fei1uNVRiLXFSdTVVMzJmbGpCSlVTTXNST3pRNXptd2RObTFoT1d2amlTNjNhUXk4bHE3d1lIRldaOHJFbnplMFJWZXlGMTh1UTBCVkVuYw?oc=5) 埼玉新聞
 
