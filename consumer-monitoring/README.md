@@ -1,20 +1,14 @@
-更新日時: 2026年12月9日（水）06:58 JST
+更新日時: 2026年12月9日（水）15:19 JST
 
 【ニュース】
 
 ○12月5日 [成績 台東学童都知事杯（12月5日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZURQRXNONUVQMEhGY3dHSWxyc0EweEFLa3ZTTm9iLWdGclo0Y1RlZktscEcwLS11SDN3Y3RoaFQ5bGRuUWNQU19fWktDdnZIbFFr?oc=5) 東京新聞
 
-○12月5日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
-
-○12月6日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wclFDU0ZaRGtxNlZnMFRFWmFfSUt5aHBrd0JPTlRGbkNlOHE1XzhCdXRpbjRvNThTaVJnOUxGclZHa3prVGk0NkdKVmp2MDc1NG5vOFlFTXE5eC1RSndtLTdzYWUyTWlP?oc=5) 山陽新聞
-
-○12月6日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1hkOTlrVG1kTDE2aE9SMUk0M3oxaEtGQUc1RTBaeFgtT0x2YTFRYnBTQWZXdzNEVVN1RGxnd0VnYUVwd0lyOGt6Nkp2Qks1RElYbFI5ZE13RTA3SzRfZDd5UXY2aUk2bTJ1ZTJaQklMZXVhMmtzTmk4ZlVPUE9nYnBQRTB5UQ?oc=5) 山陽新聞
+○12月5日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQMGpreThHYldVQndrWHF4TTN6bjJaTVdEOEhxS0E2V3ZReDZaejBWbXlUdTg5dnREZk5OdzhUNWpuME1pNnhJdndVNFMyT2hnU2hndzA5bURRTUdJRnRwZVUtTnNzOVhqWjhBREZDSQ?oc=5) 山陽新聞
 
 ○12月6日 [成績 台東学童都知事杯（12月6日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsTEg0UVowclUyeFNtVVNHcEhuaFotcGozMUxoOXlFaEoyWkg4X2FBOXFUb0hfYTFRS3lRcjFCXzV2ZHEzWGYyYkIxejFzRmVEOFU4?oc=5) 東京新聞
 
 ○12月6日 [成績 台東学童都知事杯（12月6日）](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibmh5RzlfZzE5VDBHdFdYMmN2MTVHN3E5MVNoc2ExLWRQRGxtWjRkSG1ZNlN6Y3VpOVRlZVBUT081R04xNWoxZjU4TG1HY3dKNTFINUNsV2tqVF92bjJITkwtZmY?oc=5) 東京新聞
-
-○12月7日 [アラサー女性が闘う小池百合子を支持する理由](https://news.google.com/rss/articles/CBMiekFVX3lxTE9SbmJ6TzlOa285dnBjeG9vOWd3bVZIYVNMaXF5aDRnVjZFMXdyNUJjakU5VURURFowSnR3Umw5X0tIMWZyQlNDY0lWa3NQV0dDcktseGU5LUxlRWs1VDlJNkVzTDMxYng4QXlOSVFqdHJGWHZ6RXJpOHBR?oc=5) 日本経済新聞
 
 ○12月7日 [「地方の成長につながらず」 税収偏在是正策巡り都知事](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LMWRRN3gwbHlaVFN4T1hMd0dtTmlXc25YaWFjdGtNa2FjN19zeDdwTDhGOGtBSjNaZEIydW1NMkE0Tkc5M21RUjNtYnQzT0t2SUdQbUp3dlQ0cG9TY19GTTdBM25LRzVa?oc=5) 山陽新聞
 
@@ -28,11 +22,11 @@
 
 ○12月7日 [日中友好協会が抗議声明 都知事発言「差別的」 - - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBha0ROeUEySVdsZGRoZEIwcXZ2T1A0UU5XcU01Y3RmTTEwQUFRelNYQnZvZEN6TUhIblhYLUR3T2U5TEhOUHd6bVpzYlRqVXU3a1ExeFh3?oc=5) 佐賀新聞
 
-○12月7日 [小池百合子 若いころから人と違う道を選んできた](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaFdGR2dNNUE5azY5OXlwR0hHNE1CUWZyNXdnU0JjZzhOYnlGUTY0YzQzWGJvb0xtZnRIUUVCV3NBUTNCblh1QllWSmE0T205OFozcVI2MkQxdw?oc=5) 日本経済新聞
-
 ○12月8日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
 
 ○12月8日 [「東京に本社、税収偏在」 神奈川・埼玉・千葉知事](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qMk9mUW9pazltdEZHOWVkRUZuSW91Sm4zTk1xRXJIb2FLbVd5WVE3SkdOYmNBYVl6TVhobUJERnJuR1ljR2hCZUgtVXF3WHA3cDE3WWwyUFlSd3pRZUdoMmhzTQ?oc=5) 読売新聞
+
+○12月8日 [校内に防犯カメラ設置へ／性犯罪防止目的、都教委 - 東京都庁舎（左）と都議会議事堂＝東京都新宿区](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWpqcm5LU3djc3NFamsyd0hjcUNuZkhpV3JUNXpnd3ZwOWx3ZHpERFFHQjRUWUozdkt2YmxBTFNZQnZ6eDJMekRsbHhWa1BIaFRrNk5LckZNSUprZFNLVVRXWnlVZXdVMW1sRTY3eEZhRmI0WGdNZkUtS05lMzhPWQ?oc=5) 四国新聞
 
 ○12月8日 [JR馬喰町駅の突き落とし事件「朝から晩まで抗日映画」小池都知事が中国について発言しました](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80RllIZmNZWkl5MlIyN25CbG9INE9wcU55Qk1SWEJDVlpsLVlNb0d3NHlLZG5PMnRTVkhaNmxOWVlQUEZHQ2RzaXEyQk93eXhrSDdvZDd1a1FsZk1IZi01MlQzTUZMbjg?oc=5) やさしい朝日新聞
 
@@ -42,11 +36,11 @@
 
 ○12月8日 [小池百合子知事「かの国では」発言の撤回応じず 都議会で質問されても答弁回避 「差別的言動」批判高まる](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VQ1NHRjc2VTF2V3JlRzhreExYM2tOZWU3ZU1hNWYxWTkzNF9ZcWRjRDhYMEhhYVRtVXN0X2NfaFBxSWg1eldjVHZXbU1Fc2RvaklB?oc=5) 東京新聞
 
+○12月9日 [〈論戦 都議会〉代表質問 投機的取引抑制を民間に要請へ 都、マンション価格高騰受け方針 ホームドア「補助制度活用で加速」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wc2xNOFpPUGxXN0ZuTV9UMGtJVUtqUFFLcXMwR2tZT2c3TWw0Ny01ODYxX0F4VUQzcGx0NjV3Qm9hWnhLVkVhVm9yZHhiVE1Wejhv?oc=5) 東京新聞
+
 【日本国内のIR（統合型リゾート）関連ニュース】
 
 ○11月25日 [北海道・鈴木知事記者会見（2026年11月25日）：北海道IR推進協議会への見解](https://www.pref.hokkaido.lg.jp/ss/tkk/hodo/pressconference/r8/275613.html) 北海道庁・知事記者会見（公式）
-
-○11月25日 [Japan’s Fukuoka not able to start ‘immediately’ on an IR implemention policy: governor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWtwZWMxMGJteVRmR3JQb2RlNGUxQ0VTdTF2VjVuM1dicnhwRWJITGhUSWluaEVaSmVvTEt5d1Q1NDlUQWExaXFMM2pocXZnSHRUYjFZVHNVQjBEbmJjcWtwSU9BMkFJamJ1VGhpTDNZOTh0bmNYUzMwZTJKN3NTdGFUemx2SHdDMEhJSkRQX1dCMHRjcExRSmRtWXMyVU5MaVljRW1TVmxiQQ?oc=5) GGRAsia
 
 ○11月25日 [北海道苫小牧市長、IR誘致を目指し協議会設置へ 依存症対策など含めて市民の理解を促す狙い](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LLURjQ3J6Q3VVbjhlSVRmQTdGcTVoQ0hvWUJ5TTA3MEZMcUZ6NmxhanMtUVg3LU5yMFRsZ0ZpWjF1SXNvdFQ1UUg0LVkzZEoybHFoZXZUMEUydw?oc=5) HTB 北海道テレビ
 
@@ -62,11 +56,13 @@
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDZiTXdfUlpkRS1OX25rbDRCWDBVVGh2ZTNwYURqdHJqc25mNGhqQk1tS21CeV92SV9fVzN5cUFiRE44MmVBeUVDdTBUU3prM04xSE41UG1fTkN5bndwWXJHQjNWS2dU?oc=5) 毎日新聞
 
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxON3M4elpBZHpPdUVnODhhVlg0ckxqbVJhQ0JYS0dCZHZJZjdXSjNFQ21WWk1xaGdEMEN0c0JjU1pISkFoTU5iQmY4R2xtOWhjUVdfZGU4eE5peHJXaTU1MjkwTFhzRmpGY2taMEhPa1lsZ0dDcEFGaTFTTE12WnNIWVVn?oc=5) 時事ドットコム
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル「国庫納付拡大を」 消費減税で自民の財源PTが提言 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRHU0bERub1NqN1BZVm94TDJfUHBBVEs4dkFUVm1YRHl2NFNqLXZ0blVjOW9wWktRYnZDTW9uUm5ReUxxeExGdGpZdE9MamtROHlvYm9iekpsV2l3SVBDY0pvRXkxQkE?oc=5) 朝日新聞
+
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZl83Z2xEYlpRTFJPNTBvQ0IweUJRT2Y1N1haOENJOFA0cVZfZ2tLYUhTRy11b1ZaLTBaTDBXdEdrSS1aVmhsWS1Wd2RKNk9oZ3BrbGJwRFh5OWZqVlNHbkZacC1mMXJvSFNKY1VoQU11TlRacVFqNUJ3YWktRXB5N3V3?oc=5) 時事ドットコム
+
+○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案 (毎日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2N4aG5rRG8tNFM3TmhYaXVNYXRXT0J2NnkySXlFU09VVzlwdmJVOEdScERNc2treE81U1FGZUxZLUJoMXpmWDk3Zm5ad1BJd3k2VFQxbFc0aEtkRmc2aFF2ZWZXMV82M0xER2V6RlR3MGd0Um5VbEtfSjJiVVRRNVNabzZVSHlCSEtrWm5B?oc=5) Yahoo!ニュース
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル、国庫納付制度の拡大検討を 自民党の歳出改革提言案](https://news.google.com/rss/articles/CBMibEFVX3lxTE9haWM2M1BSdzhBOGdhbDRsNnFkYlZSd084STdEYVktLWpXdlRoUVJFdUxzZnUyX2JOaVIxYy1aSTdGaG5pUWJXTU4xOFBOQWN5UEpzR01Wa3JnWFk1aUZJazJhRGFDSmpXZ2lzbQ?oc=5) 日本経済新聞
-
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル「国庫納付拡大を」 消費減税で自民の財源PTが提言 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRHU0bERub1NqN1BZVm94TDJfUHBBVEs4dkFUVm1YRHl2NFNqLXZ0blVjOW9wWktRYnZDTW9uUm5ReUxxeExGdGpZdE9MamtROHlvYm9iekpsV2l3SVBDY0pvRXkxQkE?oc=5) 朝日新聞
 
 ○11月27日 [Osaka IR project part of city’s growth strategy in bid to be a secondary capital: governor](https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3N4R2lxQ2xCVURqenJ3UXlOU3BkdFNFdGQyRGtONHNsMWJDV1ZmMmt5cV9LM1FjMm5BenBLb2FZaEU1dDQ2ZEtUQUJ4bUJuWnZQV2RjbFU0ejVwZ0s3Q2lVOS1kejBVUU1veklGaTFBQkxCWnAtMzV0NjRDTHcxOHplZnJ6SjNBNFVrUWVSNTgwVk9FRk9wMmI5dFoya1djQmZVbFp3SDJfbGp2U2NjcWhn?oc=5) GGRAsia
 
@@ -78,11 +74,11 @@
 
 ○11月28日 [ＩＲ理解促進目指す 苫小牧で官民協議会設立](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mbkRwVDlESTF1cUVoZy1iWkhtelU1MjZvVWRCeTN1ZzE5dVBUMmNIdDFuMDJ1ZWhMS2lsUmxxTXN5b05XMVlFb1RScmpoQTNTR01tRXpoQVZ6Zw?oc=5) 北海道新聞デジタル
 
-○11月28日 [苫小牧市がIR推進協 総会に500人 機運醸成図り発足 ／北海道](https://news.google.com/rss/articles/CBMiaEFVX3lxTE54bXJYTXFBQkdQRHI3ajhUYTNJTXV0Ym9qN0pWR2RzRUhwMHo1UXBDRFF4NWhiZDQwM3RzdnhONzF0N1FabmI2eEhFU25RM1FVSFRRcmswQ0ladlZoYWZVaGRSbWRJaFJm?oc=5) 毎日新聞
-
 ○11月28日 [「駅はガラガラ」「人がまったくいない」大阪･関西万博の跡地《夢洲》の現在…1.5兆円の巨大カジノ計画に感じた違和感](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGllSDR5X09JZVZEUFhKa2IwbWptQ2xQNWk2ekl1MkN6WEVCNU1VNlFGc2RRZXBhcVQxU1VPY3c1LUlxS3dKUW9wX1FtRmxndDl4T3ZueDRYQm9laFdkRmExVmJ1VUxsUV9OVlNlc3RYbDFONFY3LW5WdjJzYUVWYTlrVHlNRHNO?oc=5) Yahoo!ニュース
 
 ○11月28日 [北海道ＩＲ推進協設立、道民理解促進と機運醸成へ 市内外１２０社・団体で発足（苫小牧民報）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PUExHZTIwTTVpaU9BemF1NmpCUm1sNHhFcUNzYVpNUmwtRmpZeWQ3dTMyVjB4LTI1Zml5ajV3T05PaGRIRy1PVElfcXdtQ250MHIwLWkzQU9oTjlDS0tEX2JRYmxLaEpjVjB6ZU5GYVNZQmQxYWRyX3hjdnNaUjg?oc=5) Yahoo!ニュース
+
+○11月28日 [苫小牧市がIR推進協 総会に500人 機運醸成図り発足 ／北海道](https://news.google.com/rss/articles/CBMiaEFVX3lxTE54bXJYTXFBQkdQRHI3ajhUYTNJTXV0Ym9qN0pWR2RzRUhwMHo1UXBDRFF4NWhiZDQwM3RzdnhONzF0N1FabmI2eEhFU25RM1FVSFRRcmswQ0ladlZoYWZVaGRSbWRJaFJm?oc=5) 毎日新聞
 
 ○11月30日 [ＩＲ誘致へ推進協設立 会長に苫小牧・金澤市長就任 １３団体、１０７社が参画](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RUTQxa0RUVmZ6RGt4cWdHNlFHU3RiUFhFTl9yY2pzM28zTUlRTzBUSWEydHdwRmRIQ2RYRThMOUNJdXluRUR2amkxaw?oc=5) 47NEWS
 
@@ -101,8 +97,6 @@
 ○12月4日 [焦って投資「カジノになった」韓国株式市場 日本市場「巻き添え」も](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xa0Y5S3lZV01NSnloU2ZUeEpoXzFydjN1VjA1UjloSXNjQlJKZG1hODBLNDNGT3VkN1ctdDVQOGNHV0FsSllzZG9zbFpYV0h6emd3RmhENUJLWTVJYkxaN2F4eE1xdTA?oc=5) 朝日新聞
 
 ○12月7日 [大阪市商店会総連盟とAirbnb Japan、IR開業を見据え勉強会](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IV2RGSjBBeGZRZVVxYVlaNXFpTDZCME54VFBQU2k1dmRUa1Zoc2F6M2lvbkR4eWh6a2FCX0phcEhvSFpOcDU4?oc=5) Dellows News
-
-○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMie0FVX3lxTFB3LTJvTlNDOXFLZXUxNDlldlVESGN2cDE0MXR3TjVTNE13QXlXdmV5UlRyczJOXzZhbWtDc3UwaGljMFV0Qzl0cjhuZU1yQVhkVVdyUHA5d3ZXUEtHRVZFbkpQNWlSZnNhN2J6SEFZbU5SU3puTUZYVHhHNA?oc=5) ニコニコニュース
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fei1uNVRiLXFSdTVVMzJmbGpCSlVTTXNST3pRNXptd2RObTFoT1d2amlTNjNhUXk4bHE3d1lIRldaOHJFbnplMFJWZXlGMTh1UTBCVkVuYw?oc=5) 埼玉新聞
 
@@ -134,7 +128,11 @@
 
 ○12月9日 [愛知IR誘致巡り反対派が公開質問状 事業者名の公表や依存症対策の調査求める（中京テレビＮＥＷＳ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE02UmdDallYOElLVF9xVC1YTkpyU0szQzRBMUNYaFVZa3NzZDVpWE80SGNULXZVaXE4RVdvaDdTQ1ZnZE9zWlB3VHBEMmtiOThveFBpMDJqYXM0c1NxWThqMmJ6b1pQeW56UnpJeEN3ajhweDBTOFRhTlhyWGJyMGs?oc=5) Yahoo!ニュース
 
-○12月9日 [愛知：ＩＲ誘致知事に公開質問状 弁護士ら団体 「情報公開など不十分」 ：地域ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUlpPWDJrS1M4d1BDaHNQWnN5eF9aS2FEY29uVDhTU2RPbVF3NWFRVjVrcm80bkRKUEdVSlRUYVhWbWJJdGx0ekdJQ2hwNDNTb2xvSnE1bllQaWFtdjZmRmFpOXZYOFRZV2h2UU56RV8?oc=5) 読売新聞
+○12月9日 [ＩＲ誘致、愛知県知事に公開質問状…弁護士ら団体 「情報公開など不十分」：地域ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBMMDMtUlBfOXQ0V1VMWXRSSFVfY1o5eGZhU3hKOTV1OU1GRWoxRk9rWGlJTFY5bjVLQk5YQUV3NW1WVVFDS0xFY2F0N1Z3OEk4QWV4bGFHWHFnbFBVU0FISnI2ZWtOQUVZVnZJX2pDaHo?oc=5) 読売新聞
+
+○12月9日 [Anti-IR group in Japan’s Aichi seeks referendum, wants views of candidates for February’s governorship poll](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0Z1dGFRREc4bzNoMHRGejhJMnpoS2RjaWNNSlo4M1RyRG1VdGdTQWdfdG1Mck5Ua3kxUjVkbXVDaGxZLXNCck5JdzdoQmM1Y2ZrMmhmTnBhV0RlNmxPTTV2MTlQX3FqbVBCclIyZ2tXQlByajB6Z3BIY0FvVy1NZWxRU2lycWVvZVNCbHJjWjB5QkNtVU9pcEw1eVRrNGlZeE44TVNoYlZsRElvTlpJUTE2cjlOUVV1d2tEakNtd3dGY2tmaHY0?oc=5) GGRAsia
+
+○12月9日 [IR誘致、愛知県知事に公開質問状…弁護士ら団体 「情報公開など不十分」（読売新聞オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE82VW5MQ2RaRjlYQ250ZzNHRTlmRDJYTURCcmY4TG1Tckp4OWZGcFNXVkE4NV95bjVzdkdTb1FQWm5nSkZ5THI3ck9XUnlTTG5FMG1SbDI2aHY2R0s3eUVnajNzZWNZVHdERU8xNkpmbXRVU1lrVjFQbmprd0d5UFE?oc=5) Yahoo!ニュース
 
 【東京都知事（小池百合子）】
 
@@ -148,7 +146,7 @@
 
 【自民党東京都連（TOKYO自民党）】
 
-○12月7日　[〔公募情報〕北区議選（R9統一選）](https://www.tokyo-jimin.jp/2026/12/07/1-2/)
+該当データなし
 
 【都議会自民党】
 
