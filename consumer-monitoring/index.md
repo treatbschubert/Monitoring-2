@@ -1,4 +1,4 @@
-更新日時: 2026年12月10日（木）19:06 JST
+更新日時: 2026年12月10日（木）19:30 JST
 
 【ニュース】
 
@@ -50,13 +50,13 @@
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を＝消費減税財源確保へ自民提言](https://news.mixi.jp/view_news.pl?from=recent_list&id=9043956&media_id=4) 時事通信社（mixiニュース掲載）
 
+○11月27日 [Osaka IR project part of city’s growth strategy in bid to be a secondary capital: governor](https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3N4R2lxQ2xCVURqenJ3UXlOU3BkdFNFdGQyRGtONHNsMWJDV1ZmMmt5cV9LM1FjMm5BenBLb2FZaEU1dDQ2ZEtUQUJ4bUJuWnZQV2RjbFU0ejVwZ0s3Q2lVOS1kejBVUU1veklGaTFBQkxCWnAtMzV0NjRDTHcxOHplZnJ6SjNBNFVrUWVSNTgwVk9FRk9wMmI5dFoya1djQmZVbFp3SDJfbGp2U2NjcWhn?oc=5) GGRAsia
+
 ○11月27日 [苫小牧で「北海道IR推進協議会」が設立 カジノを含む統合型リゾートの誘致へ向け活動本格化](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ubkNaSzdSSzd0dEdJOFRSR050a1FDS01uaUp0OXBSOXBjNDBqeWNBNHY3WVllRlM5NDlJcHlZWGkwZHJNVDdRSjY1U05lMzRZYUltbGczdmJ4QQ?oc=5) HTB 北海道テレビ
 
 ○11月27日 [IR誘致へ理解促進に力 苫小牧で官民推進協設立 市内外120団体参加](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3TmktSkxvVG94SmJOdlhyVTQzZlV1UUdZTldCWXNlVmNxRjlmcEEwR0lfdEQ3aWVZN3dUNFFVTWdPUW51MmJ1ZlQwaw?oc=5) 47NEWS
 
 ○11月27日 [北海道IR推進協議会設立 理解促すとともに依存症対策も](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3V08wRU1tV2F1US13enMyZVYzZ0lJOVpmOGpEOHhWMmNMcmN5WmZHQTJDV0RGVERRUHJ5NDNWZ292U05kN2NDLXlTOVppM29zcmZmRVZiM0RpRnQwQ0pN?oc=5) NHKニュース
-
-○11月27日 [Osaka IR project part of city’s growth strategy in bid to be a secondary capital: governor](https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3N4R2lxQ2xCVURqenJ3UXlOU3BkdFNFdGQyRGtONHNsMWJDV1ZmMmt5cV9LM1FjMm5BenBLb2FZaEU1dDQ2ZEtUQUJ4bUJuWnZQV2RjbFU0ejVwZ0s3Q2lVOS1kejBVUU1veklGaTFBQkxCWnAtMzV0NjRDTHcxOHplZnJ6SjNBNFVrUWVSNTgwVk9FRk9wMmI5dFoya1djQmZVbFp3SDJfbGp2U2NjcWhn?oc=5) GGRAsia
 
 ○11月28日 [｢駅はガラガラ｣｢人がまったくいない｣大阪･関西万博の跡地《夢洲》の現在…1.5兆円の巨大カジノ計画に感じた違和感](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjVxV2hHLWFBb1M3LXNtSksyQ1Yzb0l4cHg2NzcwRF9kaUZUeWRLS19mNlhhUkhORlpKZkV1djJseXhGTUlZWW0yQ3plaGJxTTJoNlowSDVSTWxGdlJRX0FTeGRIRVBZWEpBRkZGMzZMVVR2YzBrZFRBd1o4M2Y0X1pTNjdDbWs?oc=5) ｄメニューニュース
 
