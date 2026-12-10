@@ -1,8 +1,6 @@
-更新日時: 2026年12月10日（木）08:47 JST
+更新日時: 2026年12月10日（木）09:28 JST
 
 【ニュース】
-
-○12月6日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1hkOTlrVG1kTDE2aE9SMUk0M3oxaEtGQUc1RTBaeFgtT0x2YTFRYnBTQWZXdzNEVVN1RGxnd0VnYUVwd0lyOGt6Nkp2Qks1RElYbFI5ZE13RTA3SzRfZDd5UXY2aUk2bTJ1ZTJaQklMZXVhMmtzTmk4ZlVPUE9nYnBQRTB5UQ?oc=5) 山陽新聞
 
 ○12月6日 [成績 台東学童都知事杯（12月6日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsTEg0UVowclUyeFNtVVNHcEhuaFotcGozMUxoOXlFaEoyWkg4X2FBOXFUb0hfYTFRS3lRcjFCXzV2ZHEzWGYyYkIxejFzRmVEOFU4?oc=5) 東京新聞
 
@@ -38,7 +36,9 @@
 
 ○12月9日 [【社説】突き落とし事件での小池都知事の発言 排他意識、助長に懸念](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QnZPMHBFS3ZFYWh2cWM3dkU3TkxRVEs1dGhoT0NHTjk4UURzZGhHQTQ5VVBfYWZiczR5MWR0am5kZnBfbG44czRGZHVsQ01WWExVMm5POVVEamJPUXd0ZjYydXRxaTg?oc=5) 朝日新聞
 
-○12月10日 [〈論戦 都議会〉一般質問 防災キットを全小学生に 小池知事「29年度末までに配布」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JU2Y2eHdqRUxYVW15WWFNWXdxQnFiTlFVNXVFV2l4c280VUlBU0MxM3FVdXZhVUNSTFZmRWcwN0I1dmIxWVpVSThPOEY3dDdjdmN5dXN5cE5JOWpsa0FxMjFB?oc=5) 東京新聞
+○12月10日 [〈論戦 都議会〉一般質問 全都立高と特別支援学校 隠しカメラ探知機配布 都教育庁 盗撮被害防止に活用](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpbDVMYkp0a1lUTVBhWGQtajh3WU1VMVJLbWl1MnNnREwyRm5tdDBwQm42X1lRZG1MeHlLNmMzU0IzSFFWa3cxaVktWExNaEh6VnJ3?oc=5) 東京新聞
+
+○12月10日 [〈論戦 都議会〉一般質問 防災キットを全小学生に 小池知事「29年度末までに配布」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nQ1lRQ1NZU0VBUko4MHZrUGVnYWJ6d3dqWjh5SElpVkhEV1I3b01KTFBKaWhrWDl3STdIRGxJY2tYbFNPQmRwMWJ5ZUlHVnAtQlZr?oc=5) 東京新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
@@ -47,8 +47,6 @@
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 競輪・宝くじの収益活用を 消費減税財源確保へ自民提言](https://news.google.com/rss/articles/CBMiggFBVV95cUxON3M4elpBZHpPdUVnODhhVlg0ckxqbVJhQ0JYS0dCZHZJZjdXSjNFQ21WWk1xaGdEMEN0c0JjU1pISkFoTU5iQmY4R2xtOWhjUVdfZGU4eE5peHJXaTU1MjkwTFhzRmpGY2taMEhPa1lsZ0dDcEFGaTFTTE12WnNIWVVn?oc=5) 時事ドットコム
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDZiTXdfUlpkRS1OX25rbDRCWDBVVGh2ZTNwYURqdHJqc25mNGhqQk1tS21CeV92SV9fVzN5cUFiRE44MmVBeUVDdTBUU3prM04xSE41UG1fTkN5bndwWXJHQjNWS2dU?oc=5) 毎日新聞
-
-○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 宝くじ、競輪などの一部収益も国庫に 自民行革本部が提言案 (毎日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2N4aG5rRG8tNFM3TmhYaXVNYXRXT0J2NnkySXlFU09VVzlwdmJVOEdScERNc2treE81U1FGZUxZLUJoMXpmWDk3Zm5ad1BJd3k2VFQxbFc0aEtkRmc2aFF2ZWZXMV82M0xER2V6RlR3MGd0Um5VbEtfSjJiVVRRNVNabzZVSHlCSEtrWm5B?oc=5) Yahoo!ニュース
 
 ○11月26日 [【関連政策：公営ギャンブル財政（IRへの直接言及なし）】 公営ギャンブル、国庫納付制度の拡大検討を 自民党の歳出改革提言案](https://news.google.com/rss/articles/CBMibEFVX3lxTE9haWM2M1BSdzhBOGdhbDRsNnFkYlZSd084STdEYVktLWpXdlRoUVJFdUxzZnUyX2JOaVIxYy1aSTdGaG5pUWJXTU4xOFBOQWN5UEpzR01Wa3JnWFk1aUZJazJhRGFDSmpXZ2lzbQ?oc=5) 日本経済新聞
 
@@ -82,15 +80,17 @@
 
 ○12月3日 [大阪府・市、依存症対策にバーチャル相談 IR開業見据え2度目実証](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LZFJNRlJLdEVjZVBfekZ1OFFvajFoREt5WFR1YmFfOEVVTnNxc2xHVEdSWEY2OGViUkdNTEJoRFJqS0tLUlRrR3d2RG53MTdTR05KTHg1SUVJbEJvaFkxbm1TT1lUYXFCeTREUA?oc=5) 日本経済新聞
 
-○12月7日 [大阪市商店会総連盟とAirbnb Japan、IR開業を見据え勉強会](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IV2RGSjBBeGZRZVVxYVlaNXFpTDZCME54VFBQU2k1dmRUa1Zoc2F6M2lvbkR4eWh6a2FCX0phcEhvSFpOcDU4?oc=5) Dellows News
+○12月4日 [焦って投資「カジノになった」韓国株式市場 日本市場「巻き添え」も](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xa0Y5S3lZV01NSnloU2ZUeEpoXzFydjN1VjA1UjloSXNjQlJKZG1hODBLNDNGT3VkN1ctdDVQOGNHV0FsSllzZG9zbFpYV0h6emd3RmhENUJLWTVJYkxaN2F4eE1xdTA?oc=5) 朝日新聞
 
-○12月8日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44NWozaVFLc1lzdUYzM1kwckE2c19MZDRXaVYtUlZuV1JldnA0eFRsanV1OEhtM2JjV01QY0wwQnN6X1dKQnFlWkw5clI4TDVVNW9nZnhPUG1LZS1qRkE?oc=5) 新潟日報
+○12月7日 [大阪市商店会総連盟とAirbnb Japan、IR開業を見据え勉強会](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IV2RGSjBBeGZRZVVxYVlaNXFpTDZCME54VFBQU2k1dmRUa1Zoc2F6M2lvbkR4eWh6a2FCX0phcEhvSFpOcDU4?oc=5) Dellows News
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSXBhS0hEQWxYS2EtM2lNYmoyUTBfNldsX3BWR01Qa1llQ2VMcFR5d1l2aTJGQ0RHcE5NaUZ6TW1BR2tkdWhoMWdjVDNacFNlWF9TYmoyUkFUUQ?oc=5) 中国新聞デジタル
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (共同通信)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYi1pTVBzZXlUQUkxRVhPd2VGX2d6UWRKa0hsSnVBRGY1MG1wdFRUNm5RUDlhQ0FuRExiV1RvZ0VRalVHTGhDME1xMnE3Qk01V1RXWGo4Nk1tRl9hZ0lwMGN6SXlaWHJDYXZkNTZRY3AwSHV5Y2V5Y0hjX0xSeEppYWRLb1VPNW9QMmdLQU13?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
+
+○12月8日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMifkFVX3lxTE52dHp0bmdlZ1lIQW1POWhKZFRydkVHeXFXQWFVRkF2OWMzeHJ1SFY5Z3dHS2p1a2ptaG0zV1ExdEtvVHJKSHB6RTRaLU9RcDhuVEp5MTZRWFFHMmctM2FHSzNzTjNubjJzcXRKU096SmY4dGhFRW1jVEVlNnlVZw?oc=5) 山陽新聞
 
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLXJYdUkzalo1UFVvMnBJS3RTX3hVN0ZvcWNUTVg2Rk5Sa0hiejJHdGMxRXI4aVJDTGRfeFpmQklxdEtLVDJrRGJGQ3RLUUUtZWZlZWxPZ0RTT3dIMkQ0THJyMWtCOWd2TnQ3LWdqWXFJLXppMDdmaDhzMNIBgAFBVV95cUxQWlNlSnRhVkhvNXZvU21XQjZ5MThFQkdCSzRGMEtBT2xQSldfMkUwV1BvbHNSN0JXTTNVZUJEb1FMbjhESGxsbXItN1BKTG9yTUUzNUNMWERWVWNpVzdJbEJhMzZCa0xuVzRMRVFSZ0Y4U3c1d3d5dGRleHdCT3lPVA?oc=5) ｄメニューニュース
 
