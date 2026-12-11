@@ -1,4 +1,4 @@
-更新日時: 2026年12月11日（金）20:37 JST
+更新日時: 2026年12月11日（金）20:48 JST
 
 【ニュース】
 
@@ -27,8 +27,6 @@
 ○12月10日 [〈論戦 都議会〉一般質問 全都立高と特別支援学校 隠しカメラ探知機配布 都教育庁 盗撮被害防止に活用](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpbDVMYkp0a1lUTVBhWGQtajh3WU1VMVJLbWl1MnNnREwyRm5tdDBwQm42X1lRZG1MeHlLNmMzU0IzSFFWa3cxaVktWExNaEh6VnJ3?oc=5) 東京新聞
 
 ○12月10日 [〈論戦 都議会〉一般質問 防災キットを全小学生に 小池知事「29年度末までに配布」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nQ1lRQ1NZU0VBUko4MHZrUGVnYWJ6d3dqWjh5SElpVkhEV1I3b01KTFBKaWhrWDl3STdIRGxJY2tYbFNPQmRwMWJ5ZUlHVnAtQlZr?oc=5) 東京新聞
-
-○12月11日 [小池知事「ファクトお伝えした」](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2tWQ252bmZiODZJM2dYUjF3Q3g1dEZGbzhCallRaW1GN0trWUg4a21UUkxtQ1B6dHYyT3oxcm5yck90REl0VTJJU1JDd2ZCTlhhZXdIRmQ2WldrMUVnY3ZOMUJMcEdlcl9CWl9Lc2d6aUs1ejZxWkQ1Z0pDZWs4YXIwRmfSAYQBQVVfeXFMUDdrVkNudm5mYjg2STNnWFIxd0N4NXRGRm84QmpZUWltRjdLa1lIOGttVFJMbUNQenR2Mk96MXJucnJPdERJdFUySVNSQ3dmQk5YYWV3SEZkNlpXazFFZ2N2TjFCTHBHZXJfQlpfS3NnemlLNXo2cVpENWdKQ2VrOGFyMEZn?oc=5) 大分合同新聞
 
 ○12月11日 [「地方交付税の見直し必要」という小池都知事の主張、税源の偏在是正へ「論点すり替えだ」と埼玉県知事が反論](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DRTNsOWNQd2xQTzRxQmNRQWo5dGFIZEU2VGwwa2dQcFhsQWF5WnJHNHI3cGN0OWNDNVplcUs5T0d5STRmM3hoMkUtdWFNZ2pldXZ1bzcxMllFUENTSm1xQTFqT2NOdw?oc=5) 読売新聞
 
@@ -64,6 +62,8 @@
 
 ○12月3日 [大阪府・市、依存症対策にバーチャル相談 IR開業見据え2度目実証](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LZFJNRlJLdEVjZVBfekZ1OFFvajFoREt5WFR1YmFfOEVVTnNxc2xHVEdSWEY2OGViUkdNTEJoRFJqS0tLUlRrR3d2RG53MTdTR05KTHg1SUVJbEJvaFkxbm1TT1lUYXFCeTREUA?oc=5) 日本経済新聞
 
+○12月3日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkY3eDg3MXk1ekRYTkUzekdDeTRIeU0tU0tnUXNqWVN2aGpGZGR3TU1nN0xjWVh0YW9OMkZwZnhJU1R1YS01cWxmYkpYQ1BNdUJmVGp0QjlMa0JsY3FlcDM3cFV0anBVZUpETjVjTE9NNUNOeDdTVldiYjQwczgxQzRYTnpSNlR4d3RlejBB?oc=5) Yahoo!ニュース
+
 ○12月7日 [IRいしかわ鉄道の踏切で車が立ち往生、上下線で運休や遅れ 石川県小松市の小松―明峰間](https://news.google.com/rss/articles/CBMiS0FVX3lxTE40NzhiaVFkNi1pOXZPdHlHMk9MTU5FdHpzVVNlUVFhOXAtTURFNklEc3oyWHdLeDJFUE95VlRTZDF6cDF2WG5FaGlNdw?oc=5) 47NEWS
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fei1uNVRiLXFSdTVVMzJmbGpCSlVTTXNST3pRNXptd2RObTFoT1d2amlTNjNhUXk4bHE3d1lIRldaOHJFbnplMFJWZXlGMTh1UTBCVkVuYw?oc=5) 埼玉新聞
@@ -79,8 +79,6 @@
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状 (2026年12月8日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GR2EwN1dtZzhfYmNKSFYtQkRTLWt2NEFEazBKenp4ai1mOWNqR29qcTcwWW94b1cxYktYQldCMFlxZU9tTUJTcnZOZzdlSWVCbU1aTHozSUQ4WE5sUEE?oc=5) ライブドアニュース
 
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状（メ〜テレ（名古屋テレビ））](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHMWtuOWNxanY1ekNoTFA2UVFRVElBS0xsMFhGVW9qMVhVaUV0LUY3LUJQRUNRQ0FpZDh6QVM3VUtfSk1BUXpnaDdTSmNfbzhCWGhvai1uTUtDajA4bDlXTmloSzcwUEl0WmtTRjN1WE8wX2s1T3RWdmZlNnhiRDg?oc=5) Yahoo!ニュース
-
-○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知県が検討するIR誘致 「県民意志を直接確認する機会を」反対する市民団体が大村知事に質問状](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlB4UWV6V0tGeF8tdVhfcDhuVERkQVEtUk05LUVhQXlNRHNxS2lMd0E1ZWJBekNoWGlXblotSVJQSm1BUjJiR1hxSFNEeUxpS2hmN0hpbWw2Yy1WUUhXUDg5eEV2Nno4MjZ6WkpCZDlxU3dhN21jX1BGY0tEckwzWVh6dWdoUTBVNFE?oc=5) ｄメニューニュース
 
@@ -134,7 +132,7 @@
 
 ○12月11日 [福岡県議3人、韓国視察でカジノ訪問 2人は飲酒で入場できず](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWElqeXhYRFdRb2czQUZHandBbDRrbW9UVGVtS3J1QkY4UGU4M0stYzFzbWhodjVNai1mUUVHbVZucWFSb2pIVGxrVzVEUlJJNmQzVEtKRGtraUM5REVxUmFqTU1VLURvTnp0Q3hMYmxMajlDS0pGUVdqc0lRWDItZVQ1V2pmd0pPbmJad3ZQelQ4UFJIZ3Robm5oM3p0c0xXLWpETG530gGYAUFVX3lxTE9Jbm1SVDRTYW43amUxNS1Ia1FtMEdCWS11NmIyRS0takluOC1NOUVtaXZHSjU5U3ZiXy04c203VFc4bjBVaEZmTk5mcGMwdm1VQ0xQM0JBRHNlMGRHMTJ5YjhtU2JjSTNWNnBSdTJoTnd2TGFQRDRGbHhGZWVYQlZfNUNQdnp5RjB1c0tpY0lhWWFCc00yNVBF?oc=5) ｄメニューニュース
 
-○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PZW9tQ0I0XzZPdFNiYXFjTWdnWHF6VzJIQjFBQUY3ZDFJYkEtOGUyQ01zejllWjd1NHg1SDZSVDREZlVXUk9CT0NEOXBtVHVKaUJURzFRaw?oc=5) TBS NEWS DIG
+○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBySHpNU2NsYld2cmd6T19Zc1hfNy1CYTFBczF1NFhiTmFUWU5jMFJZaWtzVUs5czlqeXFvVThKNlpPNVl1X3dab0VfZkJDWHNJdXVxMnBucVhxbml3MW9ycnBhcWM?oc=5) TBS NEWS DIG
 
 ○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RY2x4STByd2w2empyRXdPaWY0STB6UVJWR1pUUFNCWHR2NGE1MTNxLVFsYnZBamNXOE9zVXN3VHpMTnRXajNhdEROU0FNUmhvc25hSXI1U3ItbmVqcWJ4Y1d0em5ORWRFdXUxelZOaUxldW5OcXJRTE5yRzNQdHM?oc=5) Yahoo!ニュース
 
