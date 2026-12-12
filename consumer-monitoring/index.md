@@ -1,4 +1,4 @@
-更新日時: 2026年12月12日（土）12:27 JST
+更新日時: 2026年12月12日（土）12:41 JST
 
 【ニュース】
 
@@ -99,8 +99,6 @@
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
 
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLXJYdUkzalo1UFVvMnBJS3RTX3hVN0ZvcWNUTVg2Rk5Sa0hiejJHdGMxRXI4aVJDTGRfeFpmQklxdEtLVDJrRGJGQ3RLUUUtZWZlZWxPZ0RTT3dIMkQ0THJyMWtCOWd2TnQ3LWdqWXFJLXppMDdmaDhzMNIBgAFBVV95cUxQWlNlSnRhVkhvNXZvU21XQjZ5MThFQkdCSzRGMEtBT2xQSldfMkUwV1BvbHNSN0JXTTNVZUJEb1FMbjhESGxsbXItN1BKTG9yTUUzNUNMWERWVWNpVzdJbEJhMzZCa0xuVzRMRVFSZ0Y4U3c1d3d5dGRleHdCT3lPVA?oc=5) ｄメニューニュース
-
-○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状（メ〜テレ（名古屋テレビ））](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHMWtuOWNxanY1ekNoTFA2UVFRVElBS0xsMFhGVW9qMVhVaUV0LUY3LUJQRUNRQ0FpZDh6QVM3VUtfSk1BUXpnaDdTSmNfbzhCWGhvai1uTUtDajA4bDlXTmloSzcwUEl0WmtTRjN1WE8wX2s1T3RWdmZlNnhiRDg?oc=5) Yahoo!ニュース
 
 ○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
