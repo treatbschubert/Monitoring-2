@@ -1,4 +1,4 @@
-更新日時: 2026年12月13日（日）18:24 JST
+更新日時: 2026年12月13日（日）18:42 JST
 
 【ニュース】
 
@@ -41,6 +41,8 @@
 ○12月12日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iT1d4Y2k1MEFUM1NvVjl2dWFQVlZsQjNtM2NJZzhGanMzR002TVdaV2VOVmpnQTdjRjA4UTgwRTBVWnJydlVNQi0yOV96UTJ1UmJCejRyMGo?oc=5) 山陽新聞
 
 ○12月12日 [東京に集まる税収「死守したい」 再分配反対、都議会の超党派議連が自民・小野寺五典会長に申し入れ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOVR1YWRFcUprOFB2bDdsek5WbE01WDQ0YXYxTTQwbVd2c1dJUV9PTkxOWXhucXVSdTlfR3MxbGNNZXZyTTc4a19MamtLV3JBX1FN?oc=5) 東京新聞
+
+○12月12日 [小池百合子 飛び込んでリスクとるのが私の生き方](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZVBNdE1rMkdFMUtTRDhwZWhFSjkwMHNmcW1XclZWVzlhajV4dDlFOEtadENfRHFPSDlaNFRpUjJ5Njdhb3ZzeTg4MTk1YkhteUNyaE93Um4ydw?oc=5) 日本経済新聞
 
 ○12月13日 [金も人も集まる東京は「ブラックホール」？ 偏在是正の要求に小池百合子知事は「断固反対」とバチバチ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DMk5adk8tazJFWHZMNmhJNzQtYlBfRlcyVzRHdXVnQnc2dVRpLXZYQW1pTWpKYXo3VGlwNUJERlBxdkVtS01ESkJKRjVwaXBod1E4?oc=5) 東京新聞
 
@@ -101,6 +103,8 @@
 ○12月10日 [神戸 アミューズメントカジノに警察が立ち入り検査](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JMEJOLS10WWUtSEZ6WkhIdTNaajdiQk52WGpVSV9JdzFzWEZiREoyR0hxWjRDSDcwUUtqaFg2clc0azJfczRnWmY2NVppa0pibFBPdnR2R09ndXh6Smg4?oc=5) NHKニュース
 
 ○12月11日 [【速報】福岡県議、韓国視察でカジノ訪問](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGUldpZmZVVnJRVlcwNUVLcUc1cUtUWGtBZ3oxeGZLZTlkdE1pd3A4MkZyMXJLM0hfYU1sOXlDdGtSTVg1YUFiVXlQbw?oc=5) 47NEWS
+
+○12月11日 [福岡県議、韓国視察でカジノ訪問（共同通信）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHUUoyYXBPRlZYTTFrQWgwWW04ZGl6TlZGOGN5alRmdVNOOU16cWpoZVdDeDFnSVR5RkExVldxNkhlbkI4clNuMDNPR245QWRJNWxlZll1R0pWSUdpNzBZU3k5bGtUR3ZScWl1UndLcVdzUlA0X200VkhwZ2NxN0k?oc=5) Yahoo!ニュース
 
 ○12月11日 [韓国視察の福岡県議がカジノ訪問、飲酒で入場できず IR誘致向け「見てみようと…」](https://news.google.com/rss/articles/CBMidkFVX3lxTFB2NzhkNHc5RmxVWmF5YkRESzQ2OEJaWUUwV0ptZ05ETkJ2QV9aWFJvVGxxa3NNT2JVVFM1c3l2UTRMUEphclVKMzlhOEdEekRKU1Z3MkJzUjBTRG95czJ0SXpOYnJQUkw0YWpuNEE5SjhfNG5MOGc?oc=5) 産経ニュース
 
