@@ -1,4 +1,4 @@
-更新日時: 2026年12月14日（月）19:02 JST
+更新日時: 2026年12月14日（月）19:14 JST
 
 【ニュース】
 
@@ -31,6 +31,8 @@
 ○12月13日 [金も人も集まる東京は「ブラックホール」？ 偏在是正の要求に小池百合子知事は「断固反対」とバチバチ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DMk5adk8tazJFWHZMNmhJNzQtYlBfRlcyVzRHdXVnQnc2dVRpLXZYQW1pTWpKYXo3VGlwNUJERlBxdkVtS01ESkJKRjVwaXBod1E4?oc=5) 東京新聞
 
 ○12月14日 [静岡知事「論点ずれている」 小池都知事の偏在是正巡る発言に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOHlOZW9fWXZkLW5OMHJGaG95V1E0NGszdGhBeEVfa1hMNDdYYlV2NlhRNEpaWEpqZzlKZVpoc2lzR053YUQwZVEtVHlFM3FGblVfc3VVVmFYb0JsM2ZxckhKMEswTWVq?oc=5) 毎日新聞
+
+○12月14日 [小池都知事と細野防災相が面会 首都直下地震への備えで連携](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkR2eDlNMVp2RjFlMW5GU0FKT1ZOWGsyaFpFQVVOQ2N1aUlkcmN6R05ZVVEyaTAtd1BpU1pqOWxZY0R6ZzJDTlU4M19OaXllU19mYnRSLWstY3RsbjZVYjN1cFV1NkxBOF9lNThZNkFzcU1WUUo0WmpkYU9CSmRDeQ?oc=5) 建通新聞
 
 ○12月14日 [プレスリリース：［田村淳のキキタイ！］都議会主要5会派議員討論会 巨大噴水整備で賛否・お台場にカジノ誘致は？"都の臨海部開発”を考える（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GbFJEV01kTTZBNjNMcWIwVkUyU2o5WHV2enZ1NnVYekE0X3ZraFVlTmltM0pWVGhXOXB2YnN0blg0ZkRmZjFuZjZWRXFDbndIQWlWZVpLd1RQcUVGUXhRTS1CZjQ3clV1?oc=5) 毎日新聞
 
@@ -129,8 +131,6 @@
 ○12月12日 [遊びと視察「両方です」…福岡県議3人が韓国視察中にカジノ訪問 2人は飲酒後で入場できず「行ったことは適切」との説明も](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWlBWTGFHU2hMa3NQX2EtQWJzc1h1OGlkb0RLVm96VEo5azI0SUdWMVdEQzQtMWhoVHZnTlIyUUhCNVQxc3VVVFYtOFFkZFgxTDNpb25SRDVIdi11WWE5TmR0aw?oc=5) 福岡TNCニュース
 
 ○12月13日 [カジノとライブ、夜景とシャンパンで迎える2027年の幕開け！ウェスティンホテル東京「カジノ・カウントダウン2026-2027」「エスカリエ・カウントダウン 2026-2027」 (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBRHB6b0ZpbjFWY3J5VTVsMHZFNzM3VUphS2hRckZybWwwV251aTFfSzdieXlLOUtoYUJ5V2lpbDM2anZWcGJsalJEdjlTcTRSaUdoLWViTUZtR1dkb0E?oc=5) ライブドアニュース
-
-○12月13日 [カジノとライブ、夜景とシャンパンで迎える2027年の幕開け！ウェスティンホテル東京「カジノ・カウントダウン2026-2027」「エスカリエ・カウントダウン 2026-2027」](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5abkNVN2pCSUVMd1F2V19xT0NadTlwYWp0Z3FoZWpCLVZrQ2Qwa01JX2RmRTUyOTY5dWZ5RW94RjlQZE1CNG42N05tZUhuWURhVGpROHBJanQyd1Y3eWU0?oc=5) ライブドアニュース
 
 ○12月13日 [福岡県議会の韓国視察、川端耕一議員がカジノ「少しだけした」…訪問目的は遊興と視察「両方だ」：地域ニュース](https://news.google.com/rss/articles/CBMickFVX3lxTE9iVnFLTHVJeUNld0N1V0dEalhFX3RCdVM0YzdxZmc5UmVaYWs0aGloLW5yc0U2aUhBWEMyVWZJN0REdzlJSHZkT1JiXzVMbVlWYThoUTVKNUluUkJBZTlhRkx0XzVlVmhfc0FWUnpUYldwUQ?oc=5) 読売新聞
 
