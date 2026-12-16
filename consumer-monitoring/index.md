@@ -1,20 +1,12 @@
-更新日時: 2026年12月17日（木）04:57 JST
+更新日時: 2026年12月17日（木）05:01 JST
 
 【ニュース】
-
-○12月13日 [金も人も集まる東京は「ブラックホール」？ 偏在是正の要求に小池百合子知事は「断固反対」とバチバチ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DMk5adk8tazJFWHZMNmhJNzQtYlBfRlcyVzRHdXVnQnc2dVRpLXZYQW1pTWpKYXo3VGlwNUJERlBxdkVtS01ESkJKRjVwaXBod1E4?oc=5) 東京新聞
-
-○12月14日 [静岡知事「論点ずれている」 小池都知事の偏在是正巡る発言に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOHlOZW9fWXZkLW5OMHJGaG95V1E0NGszdGhBeEVfa1hMNDdYYlV2NlhRNEpaWEpqZzlKZVpoc2lzR053YUQwZVEtVHlFM3FGblVfc3VVVmFYb0JsM2ZxckhKMEswTWVq?oc=5) 毎日新聞
 
 ○12月15日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNVZsazNiWnVHOWRfQkNueDZkVFEybmtkR2lTNjc5MmZZclZiYkg5TU1DUU9nU1J2VlN4NkRXM1lWVUlaN2lTeUNWamRDcjhLUVNuTjdLUDNValdRMlNZYWxPNkc?oc=5) 佐賀新聞
 
 ○12月15日 [ルート、事業費など質疑 多摩モノ町田・八王子延伸 都議会都市整備委](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1FsVzBpeE1KaGplNHdhRzk0d1FqNXl2T0NDOXpFOTgydzZqYzA1MkwyQmdvUlJnNmdfb0wyeVVGenoxd0RBMEtXNmt3Q19xTEQxaTIwR1NQeDRZWkJMNlJqRXA3NFlCNU1BUEQ3c05sU3V4cTk2Y1pWS2dwdlA4Zg?oc=5) 建通新聞
 
-○12月15日 [世界都市総合力で東京2位 竹中平蔵氏、偏在是正「誤っている」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dzRnMVBqTWc2UmVhWVhMY2VvT2g3eWY1WkJUV0xUTHNnbm8xUjdibUtIZ0wxd3ZHNXE3a3pkdTBBemx6ZEFSLXNSdzU4NjR4OEY2TUlIeGpkZktaTElGQzNkVm0tVHBi?oc=5) 毎日新聞
-
 ○12月15日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5hRXlES1FKcFREZ0FJcG5Eb3NyWm91bk1kbkNYRmdMdDRldGxmT3oxZjNHNGNpZzVfMmVNcTZIeFg0aGFiRHdCd1hzcUZTWEIzWktERDhnc1VFVjhJX1R3cHBneEt0RVdXdEdZMGFlTnVKRzJIbEFr?oc=5) 山陽新聞
-
-○12月15日 [青島都知事 東京・台場で臨海副都心…：青島幸男 元祖タレント政治家 写真特集：時事ドットコム](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ubU9tcFZSNko4TXBNWGtGbHhLOVRWUS10M0hFc3MwT1gtR1pudGkwaVhBQ2M3WVp2bkRhRjBGSFRRTzVQSm4tbVVrYjdsWldHNXlESE9EM2FZWDlvVXE1U1RhNHV2dFdN?oc=5) 時事ドットコム
 
 ○12月15日 [施政方針演説 東京都議会本会議場で…：青島幸男 元祖タレント政治家 写真特集：時事ドットコム](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUGhoNW9VLXJMekJBQUg5WU5tUmdDeEMzX3NGNEhkTnRkVklWbS1uakJ6aThxcHpJYkJyYVY3MVVSbzg4cmNFU2oyWi1kSWxoTTltMktPMGppcUs3dDBrZGcyX3RNX09v?oc=5) 時事ドットコム
 
@@ -22,13 +14,9 @@
 
 ○12月15日 [再配分、５割台に引き上げ 法人事業税、都と地方の格差是正―政府・与党](https://news.google.com/rss/articles/CBMiY0FVX3lxTE95S0dCcENfeDFHYWd5aEg5YUJuenk4QktWaC1wbnJQVHJLTEI2Y3cybERub2FfblE2ZGktMEYydTVYVWlnX0ZWQlV3SVVPQlpqc1VLTlRMXzhUekZ1UjhaeFA3bw?oc=5) 時事ドットコム
 
-○12月16日 [社説：税の偏在是正と東京 地方と共に栄えなければ](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBncjJvV3hEb2FtdW9fLUpHYi1tekdIS085T2Q3d2RYekM4ZkREcTFQaFMzMGJSdm52Sk13bmg2ZE1ENXA3UDFENkpzRGJuN2pjOFYwcWItMU04YXZFUzNKZFBkX0F2MjFj?oc=5) 毎日新聞
-
-○12月16日 [小渕首相に退任あいさつ 都知事退任…：青島幸男 元祖タレント政治家 写真特集：時事ドットコム](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPUXc5V0JHRmtBYTlBcTljODRUTjg3V2dER0l1Q1E2dXZpeTdSbklaN2Vfc0hLSV9iaUVXVDRFQUtOdVdESUlxb3FmUl9fS3piQURTa21ucllreFlqUjJlalU2OGZmbk1X?oc=5) 時事ドットコム
-
 ○12月16日 [法人事業税、地方に５割 東京と格差是正 ３割から引き上げ案｜政治｜全国のニュース](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tcm9Fd3M1SzZPM2w0X1JlVktDdFF0NG1hNzlHX0pTOEpGZ3dSRjk0S25TU2NtVmg4ZkM5YzdLVExTM013WE5LblFfb0VhU3JCQ3M1VHQxTQ?oc=5) 北國新聞
 
-○12月16日 [25年度の請求は２６１件 都知事部局のインフレスライド](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYk1sbVJUOFliQm5aQVZoZmhEVXBJdW84eGFUcF9xSklnMXZGamdxZUhtRzJJZHhiU0Z0dHY2Z01neWVvckRIU2lET2tqaHpYZlRBdmo1UUEzYXlaWV9xZDl2VndBQW5YS0RhaVpCVGRYSTZiUmdCQVFGN2dlOWhsSA?oc=5) 建通新聞
+○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pakhRd2NxaGxLcHlaZmUzSmI2VlZTaGd3VHg4dVY0SEVJbTZOcmZXLW4zQks3aE5JM0VubEh1MXM3U25kSFpjbjNFd0dxYno0c0dxdjFDQnNvcGtTcHI1VG1uS1Y3QQ?oc=5) 埼玉新聞
 
 ○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
 
@@ -36,7 +24,7 @@
 
 ○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBzLVlpYklHeUtMZjlqS3BPancwMWl0eUJQZW95MHRYNWNTdHljMnE3cmw1bnFiV0FBek1MM2MtTF9YeVpXdV9VUGt0RUpnb3JjRlFWWnVESndoTDMydDR2aVY2R2c3NExZVDF3dHR2cDN0UFdLVGFNTUQwWURMbk53?oc=5) 時事ドットコム
 
-○12月16日 [税収の偏在是正巡り、高市首相と小池都知事が17日にも会談へ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE51WnZsTWkzM2VVYk91dDNvU0xSMWotYjRmcEpIVzFEVFpsQi1Halp2bS1SRU1jNnVqT2JxS2xuRWZhbFJSMlc3eGhqZllSZi1OWWdqc1lZaFl0TWZPRlo1QnFoS1NLVXVM?oc=5) 毎日新聞
+○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlZpbHh1NS1FelNDaXczVWYwSHRaTVI0NkdxQkpsRUE5QTRuRTN6RUZuRkNmOEJUU2FVZHBlc3pHMTZTNWp1RXFwdDlCdEFubmFTSDRTWjRrMkE1SEpWZk92SEwtWGlQR1BWcjRVa3BhRzk0Y2tnUVN4alV4SlQxS0Zn?oc=5) 時事ドットコム
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
@@ -130,9 +118,11 @@
 
 ○12月15日 [Kangwon Land Eyes Wellness and Culture to Rival Osaka IR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJaZHJ5Z0Y4NEtzNXRaUkQyS3RaSzFOMFNKaWppWm16cEVpLU5rS3FnZG9RZ0I2bElEU1NoWFlpXzVUXzNOZ3RabnY5T1J5SU5yNDNtcWtBYWhOX0ZEa0VYcEJlYktSbG9ZcnhYejNUTlVqT0hSQnBGME43SUZ3Wnk4cFR0UEV4UTM2REp6RFRXbjRTS2cyNUYzcjN0WVV3RmdjcnVUWGF5c2M?oc=5) World Casino News
 
+○12月15日 [記者会見で長崎IRの審査継続に関する質問に応じる大石賢吾知事＝14 ...](https://www.nishinippon.co.jp/image/656275/) 西日本新聞
+
 ○12月16日 [福岡・大任、旧産炭地が唐突なカジノ誘致 ドンなき県議会にくせ球か](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdC1wU3ptTnhWNmRmX2IyM0haLXVJSEN4LXBsSjJwY3V3VmxLUGRHZ2dPSHZnUllkT2Q0QjlzWVI3a2hxdGZ1OEpzZ1AxYXRLaExaVU1XNlpZaGxGcHBhREJodl9kTlp0U0U4eg?oc=5) 日本経済新聞
 
-○12月16日 [「家族全世帯で楽しめるリゾート地であることを強調したい」大村湾IR誘致検討協議会が中間報告会、2030年前半の開業を目標に](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT3ByS0xWMzRGYVRaRVcyMHl6S0FObDJPTzlfbC1VV1NXdFVxVDNaczhvRWlLTkNPandoRjA0Rl9JS3J5RFBsaGwyQWtHRVN0TWNNaHR3REl3WFpEUmY0UERrSklwT2NQMG4tY2NaTGNfUEp6SWtIbVg2R0tfSTVmdjhmQTVSZFVVRnRFX3gtZ2FRV1hKX1JlRUR6YXJkdnZnNmVEenNieWZHNXRYVkVGQmtvUHNjTmpYZTFYZEFINE9udTh2TWt2VnozVmdvaGl2M0ZzRWNndl9uR2ZQaUktWlY1NV9XOWZuMUsxcTdJaHVqQjYyWGc?oc=5) TBS NEWS DIG
+○12月16日 [7年前断念した北海道IR誘致再燃 苫小牧市中心に推進協議会発足も ...](https://www.msn.com/ja-jp/news/other/7%E5%B9%B4%E5%89%8D%E6%96%AD%E5%BF%B5%E3%81%97%E3%81%9F%E5%8C%97%E6%B5%B7%E9%81%93ir%E8%AA%98%E8%87%B4%E5%86%8D%E7%87%83-%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82%E4%B8%AD%E5%BF%83%E3%81%AB%E6%8E%A8%E9%80%B2%E5%8D%94%E8%AD%B0%E4%BC%9A%E7%99%BA%E8%B6%B3%E3%82%82%E5%B8%82%E6%B0%91%E5%9B%A3%E4%BD%93%E3%81%AF%E6%92%A4%E5%9B%9E%E6%B1%BA%E8%AD%B0-2027%E5%B9%B45%E6%9C%88%E3%81%8B%E3%82%89%E3%81%AE%E5%9B%BD%E7%94%B3%E8%AB%8B%E3%81%B8%E8%B3%9B%E5%90%A6%E4%BA%A4%E9%8C%AF/ar-AA2jG5C1) TBS NEWS DIG on MSN
 
 ○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Zckx0R1B1TVFYdm5aTUVYQVY4YUlSampKWFdud19aVUotNExOSXhkdmR6OEh2cS1ZWS1sSmJaX0h2NUJROHVzb0xOOUU0QTRfb3d4Ri1PNERScmNPaUhvaU1PYTBMa2JMdFVNTDViWdIBdEFVX3lxTE1RczNhV3F0ek94bjMyR2hvVkRCVU5ORTc3SzE4eUxNaFNwQ2x0OG00SzVwY0Y0ZE5vakl3aEEyOS1zeFpneWVFRENsV1pkSXdYeER0V2p6U2hhZlFoSEgzNXlrQTAzd3p0cjhlZ3RoWFpsQ3Zr?oc=5) ｄメニューニュース
 
