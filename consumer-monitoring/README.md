@@ -1,4 +1,4 @@
-更新日時: 2026年12月16日（水）18:53 JST
+更新日時: 2026年12月16日（水）18:57 JST
 
 【ニュース】
 
@@ -7,6 +7,8 @@
 ○12月14日 [静岡知事「論点ずれている」 小池都知事の偏在是正巡る発言に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOHlOZW9fWXZkLW5OMHJGaG95V1E0NGszdGhBeEVfa1hMNDdYYlV2NlhRNEpaWEpqZzlKZVpoc2lzR053YUQwZVEtVHlFM3FGblVfc3VVVmFYb0JsM2ZxckhKMEswTWVq?oc=5) 毎日新聞
 
 ○12月15日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNVZsazNiWnVHOWRfQkNueDZkVFEybmtkR2lTNjc5MmZZclZiYkg5TU1DUU9nU1J2VlN4NkRXM1lWVUlaN2lTeUNWamRDcjhLUVNuTjdLUDNValdRMlNZYWxPNkc?oc=5) 佐賀新聞
+
+○12月15日 [ルート、事業費など質疑 多摩モノ町田・八王子延伸 都議会都市整備委](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1FsVzBpeE1KaGplNHdhRzk0d1FqNXl2T0NDOXpFOTgydzZqYzA1MkwyQmdvUlJnNmdfb0wyeVVGenoxd0RBMEtXNmt3Q19xTEQxaTIwR1NQeDRZWkJMNlJqRXA3NFlCNU1BUEQ3c05sU3V4cTk2Y1pWS2dwdlA4Zg?oc=5) 建通新聞
 
 ○12月15日 [世界都市総合力で東京2位 竹中平蔵氏、偏在是正「誤っている」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dzRnMVBqTWc2UmVhWVhMY2VvT2g3eWY1WkJUV0xUTHNnbm8xUjdibUtIZ0wxd3ZHNXE3a3pkdTBBemx6ZEFSLXNSdzU4NjR4OEY2TUlIeGpkZktaTElGQzNkVm0tVHBi?oc=5) 毎日新聞
 
@@ -26,7 +28,13 @@
 
 ○12月16日 [小渕首相に退任あいさつ 都知事退任…：青島幸男 元祖タレント政治家 写真特集：時事ドットコム](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPUXc5V0JHRmtBYTlBcTljODRUTjg3V2dER0l1Q1E2dXZpeTdSbklaN2Vfc0hLSV9iaUVXVDRFQUtOdVdESUlxb3FmUl9fS3piQURTa21ucllreFlqUjJlalU2OGZmbk1X?oc=5) 時事ドットコム
 
+○12月16日 [法人事業税、地方配分５割 東京集中の税収格差是正案 現行３割から引き上げ｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTFAxRG9FUUJOd0l3QlJwU21nWDNEaXgwZ3hLSTVzU2l5TFA4RnFCUk1FbE5GdVE2c0tTWVE2SHBCbXFmd0plaWJUaU1uUXZadlRSNjdTcmhUZGF6QnEzOXVpdEpGMFY3OTZkbFFjWXlCT2RWamUteUNB0gF8QVVfeXFMUElId1hEamM1ckN4NUhJckFOaTl0Tl9jMHMtMjhnazg2bnpSQmNBdW15aFNUbDZJd0doYUxNMDB5WG1rU25VYk94bWxkdDQ1cnFaWFJLLUpxbVlYSldYUmdfXzMydHFlTUZnbXRSQXZhTmRrQlVKTjc3bkNDXw?oc=5) 四国新聞
+
 ○12月16日 [法人事業税、地方に５割 東京と格差是正 ３割から引き上げ案｜政治｜全国のニュース](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tcm9Fd3M1SzZPM2w0X1JlVktDdFF0NG1hNzlHX0pTOEpGZ3dSRjk0S25TU2NtVmg4ZkM5YzdLVExTM013WE5LblFfb0VhU3JCQ3M1VHQxTQ?oc=5) 北國新聞
+
+○12月16日 [25年度の請求は２６１件 都知事部局のインフレスライド](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYk1sbVJUOFliQm5aQVZoZmhEVXBJdW84eGFUcF9xSklnMXZGamdxZUhtRzJJZHhiU0Z0dHY2Z01neWVvckRIU2lET2tqaHpYZlRBdmo1UUEzYXlaWV9xZDl2VndBQW5YS0RhaVpCVGRYSTZiUmdCQVFGN2dlOWhsSA?oc=5) 建通新聞
+
+○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiV0FVX3lxTE91bTMxS0tSOWZFUkZmLVBYb2JjTHJIRUhNYTktelhTUjNNc0dScTNjMDFGT2FKa0h1RS1fZkxqZG5wbnk3WGQwV1BxVWFEckZtMXZiRHBIZw?oc=5) 埼玉新聞
 
 ○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
 
