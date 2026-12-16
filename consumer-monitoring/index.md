@@ -1,4 +1,4 @@
-更新日時: 2026年12月16日（水）13:36 JST
+更新日時: 2026年12月16日（水）13:46 JST
 
 【ニュース】
 
@@ -18,8 +18,6 @@
 
 ○12月15日 [施政方針演説 東京都議会本会議場で…：青島幸男 元祖タレント政治家 写真特集：時事ドットコム](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUGhoNW9VLXJMekJBQUg5WU5tUmdDeEMzX3NGNEhkTnRkVklWbS1uakJ6aThxcHpJYkJyYVY3MVVSbzg4cmNFU2oyWi1kSWxoTTltMktPMGppcUs3dDBrZGcyX3RNX09v?oc=5) 時事ドットコム
 
-○12月15日 [行政のＡＩ改革、都がけん引役に 小池百合子知事、在任１０年](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaT1kzd0Rfc1VtX1lkdWVja0JwbUcwUWdaNnV2V1I4a19uaV9jSy1hc0M2SUFDQnBuUUVUXzhuSVgtQzdnTHB6NXJuc01mN2hFc1JIZ2hxLVpZVDNndlhnS0I1cUpPdUU?oc=5) 山陽新聞
-
 ○12月15日 [再配分、５割台に引き上げ 法人事業税、都と地方の格差是正―政府・与党](https://news.google.com/rss/articles/CBMiY0FVX3lxTE95S0dCcENfeDFHYWd5aEg5YUJuenk4QktWaC1wbnJQVHJLTEI2Y3cybERub2FfblE2ZGktMEYydTVYVWlnX0ZWQlV3SVVPQlpqc1VLTlRMXzhUekZ1UjhaeFA3bw?oc=5) 時事ドットコム
 
 ○12月15日 [再配分、５割台に引き上げ 法人事業税、都と地方の格差是正―政府・与党](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTF9IMjRuRUdLRVFvZmUtUXFRcThscUdoZUdKMENGX3FaZ0d6WU9HRmY5a2NBeWNnSktNbHZheDBBQmMwOXhtLVMtX1RDWXBwNnNkeWFRa0xGUktLV1NCcFlLM3E2LWttemJEU2JFLUpES2kwOFpVaWRIeGwtTUUxYg?oc=5) 時事ドットコム
@@ -32,13 +30,11 @@
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
-○12月2日 [関西同友会、代表幹事に道岡俊浩氏内定 「IRやMICEで成長探る」](https://news.google.com/rss/articles/CBMibEFVX3lxTE52U01QV2J5ZkFWbC1VTHJWVHVGWWZhN1E3OW5vY2hFQkw1NHR1R3BHRnRCX0VuaGNacTJCTERLRzVWLUJrQklJNnNmcUgwYjdDcVJRcndEZXdUUFJNZGlaMWN2dV93NDZkUTJDMQ?oc=5) 日本経済新聞
-
-○12月3日 [大阪府・市、依存症対策にバーチャル相談 IR開業見据え2度目実証](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LZFJNRlJLdEVjZVBfekZ1OFFvajFoREt5WFR1YmFfOEVVTnNxc2xHVEdSWEY2OGViUkdNTEJoRFJqS0tLUlRrR3d2RG53MTdTR05KTHg1SUVJbEJvaFkxbm1TT1lUYXFCeTREUA?oc=5) 日本経済新聞
-
 ○12月3日 [Final casino floor design nodded for MGM Osaka, says MGM Resorts CEO](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUtCLXJmeE1PRXEteVU4THZweldPaUVmb19nbG54eHp5cTFKblpVRXhYN2lQVmNIQ0NPNUxXcHViTFAzQncyZ0lfUWNuUHlsSk84Qk1HRFJXdzFSY1ZlZnFRbW1HM01GTGhKclNVTmsyUzhQN2c1bkZLdzdudi1sbG0yWFpoY25sVjJaNG5WYm5Pd0NPUGc?oc=5) GGRAsia
 
-○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44eG5ITDF4NDB3OEkyTkdvOEpXU1FmNkV0SGRLT1FHc1FWYlNRRXM4QUd4RUZ1QjVKQnBlSWVuYzdzcUN2RVFweGh3ZEFWampVTGtRV0FHcWpxUjh5?oc=5) 愛媛新聞
+○12月3日 [大阪府・市、依存症対策にバーチャル相談 IR開業見据え2度目実証](https://www.nikkei.com/article/DGXZQOUF015QG0R01C26A2000000/) 日本経済新聞
+
+○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MeXlyWjNsd1dlYTk5Z3VuRVZEM2xhN1lsVmlIMUF5aHdsQU1nM1FBN0xxekRscExXMzJGb1NqX2FVRHNCLXZUM1oxTHM2dFRJMlpUVXd3MGhzbzF5X19fUGZWcG5QaGNrZi1F?oc=5) 時事ドットコム
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JN21nSmhDODk3M2NUNFR5TVVsLUNLWExCM3pwZHFHb1ZFaTh2ZVo5SzNlS1RXNVNYUlpjdVVwMTF2WTNtVDNfQTRCaVd6QQ?oc=5) 静岡新聞DIGITAL
 
@@ -51,8 +47,6 @@
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (2026年12月8日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE41c0dUdHR3Y2d2WUJsMzVVamppblowaTJXZnlEcUhhZUFTcHNFRm43THYtYVN0THhpWUNSdmRzUi1ncXNBNmpCejBPZk1yOHNfUC0zV1cyNWpTNE03dFE?oc=5) ライブドアニュース
 
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLXJYdUkzalo1UFVvMnBJS3RTX3hVN0ZvcWNUTVg2Rk5Sa0hiejJHdGMxRXI4aVJDTGRfeFpmQklxdEtLVDJrRGJGQ3RLUUUtZWZlZWxPZ0RTT3dIMkQ0THJyMWtCOWd2TnQ3LWdqWXFJLXppMDdmaDhzMNIBgAFBVV95cUxQWlNlSnRhVkhvNXZvU21XQjZ5MThFQkdCSzRGMEtBT2xQSldfMkUwV1BvbHNSN0JXTTNVZUJEb1FMbjhESGxsbXItN1BKTG9yTUUzNUNMWERWVWNpVzdJbEJhMzZCa0xuVzRMRVFSZ0Y4U3c1d3d5dGRleHdCT3lPVA?oc=5) ｄメニューニュース
-
-○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知県が検討するIR誘致 「県民意志を直接確認する機会を」反対する市民団体が大村知事に質問状](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlB4UWV6V0tGeF8tdVhfcDhuVERkQVEtUk05LUVhQXlNRHNxS2lMd0E1ZWJBekNoWGlXblotSVJQSm1BUjJiR1hxSFNEeUxpS2hmN0hpbWw2Yy1WUUhXUDg5eEV2Nno4MjZ6WkpCZDlxU3dhN21jX1BGY0tEckwzWVh6dWdoUTBVNFE?oc=5) ｄメニューニュース
 
@@ -76,9 +70,15 @@
 
 ○12月10日 [福岡県議3人、韓国視察中にカジノへ 飲酒後で制止されたか](https://news.google.com/rss/articles/CBMibkFVX3lxTE9EZkE1T3JHa1Jid1I3MUYwamNHZVZQbkhSblRaYzFyTU5jaERZZF9vcFZILWxiZDFYVFc5cmcwX3lVaG0yMXA4T29sc2s1c3FibGF3Q3BFTEpVR0xvaU1oZTBLU0NDRHh2QldmOC1B?oc=5) 朝日新聞
 
+○12月10日 [福岡県議3人、韓国視察中にカジノへ 飲酒後で制止されたか（朝日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5YVHNvN25xNV9pR3Z4aXExM3RMc09vaXktYjdmdU9BQTE1WWVYU3JFcGo3Z0hvTE9yTGpJal91N2VMMDFwUDdBNDVqV0lwNVhRczU4Q1pxS210Mi1GYnhIV2xYcTlYeHdseFByamZIWWxEQ3VwTnZsOHV0SWptam8?oc=5) Yahoo!ニュース
+
 ○12月10日 [神戸 アミューズメントカジノに警察が立ち入り検査](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JMEJOLS10WWUtSEZ6WkhIdTNaajdiQk52WGpVSV9JdzFzWEZiREoyR0hxWjRDSDcwUUtqaFg2clc0azJfczRnWmY2NVppa0pibFBPdnR2R09ndXh6Smg4?oc=5) NHKニュース
 
 ○12月11日 [福岡県議、韓国視察でカジノ訪問](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PQUhPUXdmSmJ2UDBPNG5IVW5xY192QlppdmU2c3BzSjJfMDB4Mk5IYzhMNWhGN0M3OVJRWEtHYVIzQVJvLUdOLVY0bmE0Z3hMbE5NZnd0WkhzdENNWjhR?oc=5) ライブドアニュース
+
+○12月11日 [【速報】福岡県議、韓国視察でカジノ訪問](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGUldpZmZVVnJRVlcwNUVLcUc1cUtUWGtBZ3oxeGZLZTlkdE1pd3A4MkZyMXJLM0hfYU1sOXlDdGtSTVg1YUFiVXlQbw?oc=5) 47NEWS
+
+○12月11日 [福岡県議、韓国視察でカジノ訪問（共同通信）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHUUoyYXBPRlZYTTFrQWgwWW04ZGl6TlZGOGN5alRmdVNOOU16cWpoZVdDeDFnSVR5RkExVldxNkhlbkI4clNuMDNPR245QWRJNWxlZll1R0pWSUdpNzBZU3k5bGtUR3ZScWl1UndLcVdzUlA0X200VkhwZ2NxN0k?oc=5) Yahoo!ニュース
 
 ○12月11日 [韓国視察の福岡県議がカジノ訪問、飲酒で入場できず IR誘致向け「見てみようと…」](https://news.google.com/rss/articles/CBMidkFVX3lxTFB2NzhkNHc5RmxVWmF5YkRESzQ2OEJaWUUwV0ptZ05ETkJ2QV9aWFJvVGxxa3NNT2JVVFM1c3l2UTRMUEphclVKMzlhOEdEekRKU1Z3MkJzUjBTRG95czJ0SXpOYnJQUkw0YWpuNEE5SjhfNG5MOGc?oc=5) 産経ニュース
 
@@ -88,11 +88,21 @@
 
 ○12月11日 [Tipsy Fukuoka assemblymen denied entry at S. Korean casino](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42aVhCaEd6TmpPVktIdm9oMTZ5c3g5U2p6RDF5b0lSUUI3SmxZNmxLWTkzMm8yWXhPc3MxczF3SHd0elAyNk80YUtRczZZcnNwRnAzUnZ3?oc=5) 朝日新聞
 
+○12月11日 [超党派の福岡県日韓議連が訪韓中、中牟田議会運営委員長らがカジノへ｜NetIB-News](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5T1hDZXpHMm9aeVJsNWNaenRjcWdlNHZ3MzA1TE1XRmZYUjRVQkdjcDF2eTA3b3hSS21VSHRleHB5ZEpXQVUwV0tLcGlIcGpkWXc?oc=5) NET-IB NEWS
+
+○12月11日 [韓国視察でカジノ 県議3人のうち2人は飲酒していて入れず「IR見に行きましょう」福岡県議会](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFppS3R0LUs5QmVNdEw5Q0YxNjY3YnpacHN2UjBVS3ZvV1ZKVWM4VDBqQU00REJGaWZhQUIyYmFNWkFtQTh2V2dTSFp4dzgxaVlZMnY4MkRETFpnZUg4b2l6TFNvODRSRnM1dUVXSlZTYzRzQTdacnFlVF84ZUdvOWpfS0lJdUN3?oc=5) 日テレNEWS NNN
+
+○12月11日 [韓国視察でカジノ 県議3人のうち2人は飲酒していて入れず「IR見に行きましょう」福岡県議会 (FBS福岡放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWld0bjZ4R3djWHZMT2JqZlFWQTFqUU1wdXB3M3RTR3VaQndiZFF3bmdmWTU5OWN5TXhMUXBjS3QtRGRkb1dfalFEaEtBYVF0clJRcEU0X2xJbTVVR205X0dXM0hTRGRUYnVmUi1pT3BlODhTUFAzaEFuWTNoOWRRMjgtT2JqMFFDWU9YcGtB?oc=5) Yahoo!ニュース
+
 ○12月11日 [福岡県議3人、韓国視察でカジノ訪問 2人は飲酒で入場できず](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSW5tUlQ0U2FuN2plMTUtSGtRbTBHQlktdTZiMkUtLWpJbjgtTTlFbWl2R0o1OVN2Yl8tOHNtN1RXOG4wVWhGZk5OZnBjMHZtVUNMUDNCQURzZTBkRzEyeWI4bVNiY0kzVjZwUnUyaE53dkxhUEQ0Rmx4RmVlWEJWXzVDUHZ6eUYwdXNLaWNJYVlhQnNNMjVQRdIBmAFBVV95cUxPSW5tUlQ0U2FuN2plMTUtSGtRbTBHQlktdTZiMkUtLWpJbjgtTTlFbWl2R0o1OVN2Yl8tOHNtN1RXOG4wVWhGZk5OZnBjMHZtVUNMUDNCQURzZTBkRzEyeWI4bVNiY0kzVjZwUnUyaE53dkxhUEQ0Rmx4RmVlWEJWXzVDUHZ6eUYwdXNLaWNJYVlhQnNNMjVQRQ?oc=5) ｄメニューニュース
+
+○12月11日 [福岡県議3人、韓国視察でカジノ訪問 2人は飲酒で入場できず (毎日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3FiaFowTm0zZlcyU09ZUVVzRUFBVTJsUTR4MURzb29WNUpwUDNkU0ZXU29sak1GMVlkSm1Hc1JlNmRSdExOTHBVOXNIVS1yc3Bzem92Y2NBeU5fRE05bFVvRWlfLThZSnhfZFkwM3V5c0NVZzNCMFhNTGFEa0dKVXZ1N1F1dDhyckVuUDVn?oc=5) Yahoo!ニュース
 
 ○12月11日 [福岡県議、韓国視察でカジノ訪問 １人はギャンブル](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NbTF6dzNOb3ltR0J0QlprUmo1MUZzQnRYODZHelVKcEQtNDVBVEFvc1NrajY4MWlWOFc3dV9JcnBNQU1OTWtvX25zRTUtUmhHWTg1Nw?oc=5) 中日新聞Web
 
 ○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PZW9tQ0I0XzZPdFNiYXFjTWdnWHF6VzJIQjFBQUY3ZDFJYkEtOGUyQ01zejllWjd1NHg1SDZSVDREZlVXUk9CT0NEOXBtVHVKaUJURzFRaw?oc=5) TBS NEWS DIG
+
+○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RY2x4STByd2w2empyRXdPaWY0STB6UVJWR1pUUFNCWHR2NGE1MTNxLVFsYnZBamNXOE9zVXN3VHpMTnRXajNhdEROU0FNUmhvc25hSXI1U3ItbmVqcWJ4Y1d0em5ORWRFdXUxelZOaUxldW5OcXJRTE5yRzNQdHM?oc=5) Yahoo!ニュース
 
 ○12月11日 [ゴルフ・喫煙・カジノ…次々と発覚する県議会の海外視察の実態 県でも不適切な事務処理 宿泊代などを航空券代に付け替え 福岡](https://news.google.com/rss/articles/CBMib0FVX3lxTE96Uk9FRDJ5OUhLTW5qZm9MckJ0Y256OVNSRkZhVUt2V05zM0lHMHNQakJLbEJ5ZWYyZHNCejFxVnd5bWlLSjcyR1pPb2N5RGJma3VScHpwcUQ4Q25KZzZXZW5TX0dfZld6bm8wcWNGZ9IBdEFVX3lxTE96RV9VZGtCb2RNNzlodjFoR2NDU0U5cTJlN2VkVFdiT2RlTXo1VWdfNU9JaFpTNEFMY0ozN040V2ZXTGpJb2tRQVF4a0lad09rWnlBNjY4WTdwa3R3RHhSUnpsN2pMXzRnQnhieXBXZ2tieEdv?oc=5) ｄメニューニュース
 
@@ -100,9 +110,15 @@
 
 ○12月12日 [福岡 韓国への視察 県議がカジノ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DTFVMajVIbV9La0xrTEpMUDhicXBmM0lxbVRjU0ktTmhHaDFwMUlCMUIzWE5Vc3lSZ3RibGtGVHFFQjhaalM2YmxKTm90UWZ0OE84U2x0dlVMZw?oc=5) 北海道新聞デジタル
 
+○12月12日 [遊びと視察「両方です」…福岡県議3人が韓国視察中にカジノ訪問 2人は飲酒後で入場できず「行ったことは適切」との説明も](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WTU5kV0VGWFMtYkhnT3A2MFhVUExUOGprSGpPVml4Mi1EOVZERjZ6RU9zMHlmTlJEZXBDQ2cxZkt2dzBUa2J3S0p4WE9KQQ?oc=5) FNNプライムオンライン
+
 ○12月13日 [カジノとライブ、夜景とシャンパンで迎える2027年の幕開け！ウェスティンホテル東京「カジノ・カウントダウン2026-2027」「エスカリエ・カウントダウン 2026-2027」 (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBRHB6b0ZpbjFWY3J5VTVsMHZFNzM3VUphS2hRckZybWwwV251aTFfSzdieXlLOUtoYUJ5V2lpbDM2anZWcGJsalJEdjlTcTRSaUdoLWViTUZtR1dkb0E?oc=5) ライブドアニュース
 
+○12月13日 [福岡県議会の韓国視察、川端耕一議員がカジノ「少しだけした」…訪問目的は遊興と視察「両方だ」：地域ニュース](https://news.google.com/rss/articles/CBMickFVX3lxTE9iVnFLTHVJeUNld0N1V0dEalhFX3RCdVM0YzdxZmc5UmVaYWs0aGloLW5yc0U2aUhBWEMyVWZJN0REdzlJSHZkT1JiXzVMbVlWYThoUTVKNUluUkJBZTlhRkx0XzVlVmhfc0FWUnpUYldwUQ?oc=5) 読売新聞
+
 ○12月14日 [「底無し沼ですね」「反省もしない」視察中にカジノへ…福岡県議の海外視察問題に新事実 玉川徹さん「遊びに行くために視察使ってる」](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jazNvYU5GVlIxNi15QmtyU0k0T1JrV000dGJ2aWpCYXlLR2hmN0hBbkE0eVlPRUhWdFJKb1QySm9qczZ5eXVGbGpzakV5MHM0M3h6ag?oc=5) 中日新聞Web
+
+○12月14日 [「底無し沼ですね」「反省もしない」視察中にカジノへ…福岡県議の海外視察問題に新事実 玉川徹さん「遊びに行くために視察使ってる」（中日スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5fVFlvVlRLSjRtdEx3MjZxRVBoa0Y0UTJGZVZaWENQaUF6VWIzWjNHV2ZJVDBXcGZ5ZjE5M002RlJfUm9BdHgzalEwV0VxeEtYZTdwdXd6WG9YeUZSc0RfQXFwRkNUeFJsRGFCVlNWY1ZuQzBaZUtrVXBEZmhpUkE?oc=5) Yahoo!ニュース
 
 ○12月15日 [Kangwon Land Eyes Wellness and Culture to Rival Osaka IR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJaZHJ5Z0Y4NEtzNXRaUkQyS3RaSzFOMFNKaWppWm16cEVpLU5rS3FnZG9RZ0I2bElEU1NoWFlpXzVUXzNOZ3RabnY5T1J5SU5yNDNtcWtBYWhOX0ZEa0VYcEJlYktSbG9ZcnhYejNUTlVqT0hSQnBGME43SUZ3Wnk4cFR0UEV4UTM2REp6RFRXbjRTS2cyNUYzcjN0WVV3RmdjcnVUWGF5c2M?oc=5) World Casino News
 
