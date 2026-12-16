@@ -1,4 +1,4 @@
-更新日時: 2026年12月16日（水）13:46 JST
+更新日時: 2026年12月16日（水）13:51 JST
 
 【ニュース】
 
@@ -30,11 +30,13 @@
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
+○12月2日 [関西同友会、代表幹事に道岡俊浩氏内定 「IRやMICEで成長探る」](https://news.google.com/rss/articles/CBMibEFVX3lxTE52U01QV2J5ZkFWbC1VTHJWVHVGWWZhN1E3OW5vY2hFQkw1NHR1R3BHRnRCX0VuaGNacTJCTERLRzVWLUJrQklJNnNmcUgwYjdDcVJRcndEZXdUUFJNZGlaMWN2dV93NDZkUTJDMQ?oc=5) 日本経済新聞
+
+○12月3日 [大阪府・市、依存症対策にバーチャル相談 IR開業見据え2度目実証](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LZFJNRlJLdEVjZVBfekZ1OFFvajFoREt5WFR1YmFfOEVVTnNxc2xHVEdSWEY2OGViUkdNTEJoRFJqS0tLUlRrR3d2RG53MTdTR05KTHg1SUVJbEJvaFkxbm1TT1lUYXFCeTREUA?oc=5) 日本経済新聞
+
 ○12月3日 [Final casino floor design nodded for MGM Osaka, says MGM Resorts CEO](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUtCLXJmeE1PRXEteVU4THZweldPaUVmb19nbG54eHp5cTFKblpVRXhYN2lQVmNIQ0NPNUxXcHViTFAzQncyZ0lfUWNuUHlsSk84Qk1HRFJXdzFSY1ZlZnFRbW1HM01GTGhKclNVTmsyUzhQN2c1bkZLdzdudi1sbG0yWFpoY25sVjJaNG5WYm5Pd0NPUGc?oc=5) GGRAsia
 
-○12月3日 [大阪府・市、依存症対策にバーチャル相談 IR開業見据え2度目実証](https://www.nikkei.com/article/DGXZQOUF015QG0R01C26A2000000/) 日本経済新聞
-
-○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MeXlyWjNsd1dlYTk5Z3VuRVZEM2xhN1lsVmlIMUF5aHdsQU1nM1FBN0xxekRscExXMzJGb1NqX2FVRHNCLXZUM1oxTHM2dFRJMlpUVXd3MGhzbzF5X19fUGZWcG5QaGNrZi1F?oc=5) 時事ドットコム
+○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44eG5ITDF4NDB3OEkyTkdvOEpXU1FmNkV0SGRLT1FHc1FWYlNRRXM4QUd4RUZ1QjVKQnBlSWVuYzdzcUN2RVFweGh3ZEFWampVTGtRV0FHcWpxUjh5?oc=5) 愛媛新聞
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JN21nSmhDODk3M2NUNFR5TVVsLUNLWExCM3pwZHFHb1ZFaTh2ZVo5SzNlS1RXNVNYUlpjdVVwMTF2WTNtVDNfQTRCaVd6QQ?oc=5) 静岡新聞DIGITAL
 
@@ -47,6 +49,8 @@
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (2026年12月8日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE41c0dUdHR3Y2d2WUJsMzVVamppblowaTJXZnlEcUhhZUFTcHNFRm43THYtYVN0THhpWUNSdmRzUi1ncXNBNmpCejBPZk1yOHNfUC0zV1cyNWpTNE03dFE?oc=5) ライブドアニュース
 
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLXJYdUkzalo1UFVvMnBJS3RTX3hVN0ZvcWNUTVg2Rk5Sa0hiejJHdGMxRXI4aVJDTGRfeFpmQklxdEtLVDJrRGJGQ3RLUUUtZWZlZWxPZ0RTT3dIMkQ0THJyMWtCOWd2TnQ3LWdqWXFJLXppMDdmaDhzMNIBgAFBVV95cUxQWlNlSnRhVkhvNXZvU21XQjZ5MThFQkdCSzRGMEtBT2xQSldfMkUwV1BvbHNSN0JXTTNVZUJEb1FMbjhESGxsbXItN1BKTG9yTUUzNUNMWERWVWNpVzdJbEJhMzZCa0xuVzRMRVFSZ0Y4U3c1d3d5dGRleHdCT3lPVA?oc=5) ｄメニューニュース
+
+○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知県が検討するIR誘致 「県民意志を直接確認する機会を」反対する市民団体が大村知事に質問状](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlB4UWV6V0tGeF8tdVhfcDhuVERkQVEtUk05LUVhQXlNRHNxS2lMd0E1ZWJBekNoWGlXblotSVJQSm1BUjJiR1hxSFNEeUxpS2hmN0hpbWw2Yy1WUUhXUDg5eEV2Nno4MjZ6WkpCZDlxU3dhN21jX1BGY0tEckwzWVh6dWdoUTBVNFE?oc=5) ｄメニューニュース
 
@@ -100,7 +104,7 @@
 
 ○12月11日 [福岡県議、韓国視察でカジノ訪問 １人はギャンブル](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NbTF6dzNOb3ltR0J0QlprUmo1MUZzQnRYODZHelVKcEQtNDVBVEFvc1NrajY4MWlWOFc3dV9JcnBNQU1OTWtvX25zRTUtUmhHWTg1Nw?oc=5) 中日新聞Web
 
-○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PZW9tQ0I0XzZPdFNiYXFjTWdnWHF6VzJIQjFBQUY3ZDFJYkEtOGUyQ01zejllWjd1NHg1SDZSVDREZlVXUk9CT0NEOXBtVHVKaUJURzFRaw?oc=5) TBS NEWS DIG
+○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1cGh2NVFORS02UmR4WW1wS2RRVFp0c3RzUXZyZXlqakZTNEJ0SlV5RlA3WUhoaC1ERk5UVlVRbGhfVWNlcmRoT3Z4YjZNOXprc0Y0X3M1ejNodWhkQkdzNg?oc=5) TBS NEWS DIG
 
 ○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RY2x4STByd2w2empyRXdPaWY0STB6UVJWR1pUUFNCWHR2NGE1MTNxLVFsYnZBamNXOE9zVXN3VHpMTnRXajNhdEROU0FNUmhvc25hSXI1U3ItbmVqcWJ4Y1d0em5ORWRFdXUxelZOaUxldW5OcXJRTE5yRzNQdHM?oc=5) Yahoo!ニュース
 
