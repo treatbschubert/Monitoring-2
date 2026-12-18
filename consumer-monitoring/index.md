@@ -1,8 +1,8 @@
-更新日時: 2026年12月18日（金）10:08 JST
+更新日時: 2026年12月18日（金）10:33 JST
 
 【ニュース】
 
-○12月14日 [静岡知事「論点ずれている」 小池都知事の偏在是正巡る発言に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOHlOZW9fWXZkLW5OMHJGaG95V1E0NGszdGhBeEVfa1hMNDdYYlV2NlhRNEpaWEpqZzlKZVpoc2lzR053YUQwZVEtVHlFM3FGblVfc3VVVmFYb0JsM2ZxckhKMEswTWVq?oc=5) 毎日新聞
+○12月15日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNVZsazNiWnVHOWRfQkNueDZkVFEybmtkR2lTNjc5MmZZclZiYkg5TU1DUU9nU1J2VlN4NkRXM1lWVUlaN2lTeUNWamRDcjhLUVNuTjdLUDNValdRMlNZYWxPNkc?oc=5) 佐賀新聞
 
 ○12月15日 [ルート、事業費など質疑 多摩モノ町田・八王子延伸 都議会都市整備委](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1FsVzBpeE1KaGplNHdhRzk0d1FqNXl2T0NDOXpFOTgydzZqYzA1MkwyQmdvUlJnNmdfb0wyeVVGenoxd0RBMEtXNmt3Q19xTEQxaTIwR1NQeDRZWkJMNlJqRXA3NFlCNU1BUEQ3c05sU3V4cTk2Y1pWS2dwdlA4Zg?oc=5) 建通新聞
 
@@ -50,8 +50,6 @@
 
 ○12月17日 [都の税収4800億円を地方に配分 偏在是正で政府・与党最終調整 「東京都」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CR0NCcFJoU0p2VU9LRkNDcXMteERwSkhMZWV2MkJXR2RlUkdiOFdPeXI0dElEbFhpNFlBNjJKMVg3RnczaWl1YnNmSExVWjlyRE4xWXdvRHNuMjh2OWRMSmx2ZkpjZjA?oc=5) 朝日新聞
 
-○12月17日 [都の税収、４８００億円を再配分 偏在是正、高市首相・小池知事が合意―与党税制大綱、１８日決定](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjRlZVdOMVhuZUVXdWdoaTB1WHFqTzM0Z181cWIxT2R1Wjh3U1A4YjRXZG81M1hKX19jMVJTYmhkOHYxVWVNQWU1UDNabkctMnRvcENqc005MTgtV3A0a2ZFMTNQeDFpNmszZ3A0Q080VEZtSi1lakZaS0ZmOGE4SU5B?oc=5) 時事ドットコム
-
 ○12月17日 [画像・写真：偏在是正、高市首相・小池知事が合意：時事ドットコム](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kVG1sUWtjQWg2OGE5cVFINldLdVdQQldhbzdOS3N5U3NyNnhXWEh0c0FsSXB1YWh1S1dfX1JEQ3UtRHYyTzF4cWpncmx2WFhiNnJxSHl4NldDVXR3WGlZdExGS2Q?oc=5) 時事ドットコム
 
 ○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OVHVSbWlzOXBrOEVFbVFKUDdyQWgtUTdJVGVJMjRZTUFJQk5rWmVFMEtGX1hBQUhJLVBDWWhKV0FWdGFfMWNndlo2YTYzMFVFYjF1ZTVhSUJtOW54eHRZ?oc=5) シブヤ経済新聞
@@ -66,7 +64,7 @@
 
 ○12月17日 [法人事業税の地方再配分、４８００億円追加で合意…高市首相と小池都知事が会談](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OaXZ4Um9KOFR2NDBBdF9pWUxqY01YMml6X19hLUVqQjdORTN3MllHVnJWdXJuOVM2SUpTQUhLVVNBWWtjUFQ4b2I3TVlBMDJYenQyeVdnV3VpSldOcEs4aXlLcDc3UQ?oc=5) 読売新聞
 
-○12月18日 [税の偏在是正が決着、法人事業税の割合変更 地方交付税見直し着手に小池百合子都知事「一定の評価」](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qVmk1QVRmMlQ1U0EwYVpRU3JNV0NEdjRfWUNobHB3ckRKLXp5NkNva2JSUE5KaXFFYnBqV2hPTHFKMTJvYkIzRFlqMWRTRThrWmlzQmdtMV9pTkVqV3FvUXpXaEdGc2FldWNLaA?oc=5) 日本経済新聞
+○12月18日 [東京都の法人事業税、国税化率52%で決着 地方交付税は見直し着手に合意](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qVmk1QVRmMlQ1U0EwYVpRU3JNV0NEdjRfWUNobHB3ckRKLXp5NkNva2JSUE5KaXFFYnBqV2hPTHFKMTJvYkIzRFlqMWRTRThrWmlzQmdtMV9pTkVqV3FvUXpXaEdGc2FldWNLaA?oc=5) 日本経済新聞
 
 ○12月18日 [交付税見直し、首相「手付ける」 都知事に伝達｜社会｜全国のニュース](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrTU1velg2SE1pZGotTDF6NkdCa1MwME9MS3c0bnQ5ZzA3WVNDOENrQ1RxTWtEaVpSLXdxa0ZwRV85TFJjMHJsMldqVENMQ1J6aDRERjNqbw?oc=5) 北國新聞
 
