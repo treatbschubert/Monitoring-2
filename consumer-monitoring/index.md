@@ -1,4 +1,4 @@
-更新日時: 2026年12月18日（金）10:33 JST
+更新日時: 2026年12月18日（金）10:46 JST
 
 【ニュース】
 
@@ -50,6 +50,8 @@
 
 ○12月17日 [都の税収4800億円を地方に配分 偏在是正で政府・与党最終調整 「東京都」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CR0NCcFJoU0p2VU9LRkNDcXMteERwSkhMZWV2MkJXR2RlUkdiOFdPeXI0dElEbFhpNFlBNjJKMVg3RnczaWl1YnNmSExVWjlyRE4xWXdvRHNuMjh2OWRMSmx2ZkpjZjA?oc=5) 朝日新聞
 
+○12月17日 [都の税収、４８００億円を再配分 偏在是正、高市首相・小池知事が合意―与党税制大綱、１８日決定](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjRlZVdOMVhuZUVXdWdoaTB1WHFqTzM0Z181cWIxT2R1Wjh3U1A4YjRXZG81M1hKX19jMVJTYmhkOHYxVWVNQWU1UDNabkctMnRvcENqc005MTgtV3A0a2ZFMTNQeDFpNmszZ3A0Q080VEZtSi1lakZaS0ZmOGE4SU5B?oc=5) 時事ドットコム
+
 ○12月17日 [画像・写真：偏在是正、高市首相・小池知事が合意：時事ドットコム](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kVG1sUWtjQWg2OGE5cVFINldLdVdQQldhbzdOS3N5U3NyNnhXWEh0c0FsSXB1YWh1S1dfX1JEQ3UtRHYyTzF4cWpncmx2WFhiNnJxSHl4NldDVXR3WGlZdExGS2Q?oc=5) 時事ドットコム
 
 ○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OVHVSbWlzOXBrOEVFbVFKUDdyQWgtUTdJVGVJMjRZTUFJQk5rWmVFMEtGX1hBQUhJLVBDWWhKV0FWdGFfMWNndlo2YTYzMFVFYjF1ZTVhSUJtOW54eHRZ?oc=5) シブヤ経済新聞
@@ -57,6 +59,8 @@
 ○12月17日 [小池都知事、自民都連「参与」に就任へ 「まちづくりを担当」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tRUw4YjlCc3F5QWJEci1USjBTMVh2c1pydV96WjI1bFUyMS1uQkQ1M1JxNFhYSk5DcUJwTkNOMVBDdTUzZE1NQ1dOejhtZ0QxY1FQMlREVnNGckdBbWhuVFJmTQ?oc=5) 時事ドットコム
 
 ○12月17日 [小池都知事、自民都連「参与」に就任へ 「まちづくりを担当」](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMV9WbWVMa3RfZll0bW9PWmIyUnRYLUhwaGl5cXNEOHJ5Q3pmRXpkT0tfY3l2c3puUXVnOUVwa2FqbkFReUJieTdCMXFraGJZalpzM3BtSW1WcDRiRmQtWjREY0lQMWVTVzFOZTUtV0pEV1ZGZTJLQ1k5aUFaY0NudA?oc=5) 時事ドットコム
+
+○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiVkFVX3lxTE90dUZFT2t4X19FREpXUGxWZVJLNHdhVmgzQl9PcDlPZjBUTXotVXMzaWtENTl2a0lxOWFvSUVHZDRzM0lSaEJlT0p6MVh2S0syY29HRkR3?oc=5) 伊勢志摩経済新聞
 
 ○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83Q0hBX1FUTEI4bEl4MmlIRVNTdUxTLS10N3VMZlpoODExOE9VWkJ6WEdiNDRCZW5odldCenp6NUdFOGUwbzc5QkItWGViMWlJ?oc=5) 佐賀経済新聞
 
