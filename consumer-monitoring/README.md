@@ -1,4 +1,4 @@
-更新日時: 2026年12月19日（土）10:24 JST
+更新日時: 2026年12月19日（土）10:41 JST
 
 【ニュース】
 
@@ -120,6 +120,8 @@
 
 ○12月8日 [愛知IR誘致巡り反対派が公開質問状 事業者名の公表や依存症対策の調査求める（2026年12月8日掲載）](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTZwNEtGR3BYSnhESUtvY1hVVXJXdHZVbXlLbEluQWh4dlF1SEpOWmFaaFdUTnJ3c2J1alRCY0c4X1p5SkZJR3hfTE44UnA2SkFhRURQM0R4R1kxbXlOa09jem5rb1VqS3BzVko1bFRhVWxwTVNsUTJDMm9sdnZJc0V1RnRBZVU?oc=5) 日テレNEWS NNN
 
+○12月8日 [愛知県が検討するIR誘致 「県民意志を直接確認する機会を」反対する市民団体が大村知事に質問状（テレビ愛知）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hUWdvMDRKa1NNOWN2dG1vZkdZbW41T0Fja01CQW9GaEdmUV90WWlqWDJCb0M4dmdxdFA5WktlbnVqTVREdTFkdThXNldLY1NKVzVzemlhSVQ5eTlTN3VPQS1zV1VkSjE1TTAxVjVOMW54NHZSUmZrUXdMdUYwS1k?oc=5) Yahoo!ニュース
+
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状（メ〜テレ（名古屋テレビ））](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHMWtuOWNxanY1ekNoTFA2UVFRVElBS0xsMFhGVW9qMVhVaUV0LUY3LUJQRUNRQ0FpZDh6QVM3VUtfSk1BUXpnaDdTSmNfbzhCWGhvai1uTUtDajA4bDlXTmloSzcwUEl0WmtTRjN1WE8wX2s1T3RWdmZlNnhiRDg?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (共同通信)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYi1pTVBzZXlUQUkxRVhPd2VGX2d6UWRKa0hsSnVBRGY1MG1wdFRUNm5RUDlhQ0FuRExiV1RvZ0VRalVHTGhDME1xMnE3Qk01V1RXWGo4Nk1tRl9hZ0lwMGN6SXlaWHJDYXZkNTZRY3AwSHV5Y2V5Y0hjX0xSeEppYWRLb1VPNW9QMmdLQU13?oc=5) Yahoo!ニュース
@@ -194,8 +196,6 @@
 
 ○12月16日 [大任町のカジノIR構想 福岡県が見解「極めて困難」 文書で伝達へ（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRWW5rbC11QTVhcGlRd2ZNcDl3ejBkTXp3a18zQjQxa1dMZlcxMFpSMVdJTzRSOWdfUG93dGdqRVBtMTlWMGFHRE9nYm1OcVRTZzl3Nl9PVlRzdUFzWVd1d3A4SFNqZGtWTXFnazZyRTJ1Sldpc3B5SThKSklidVU?oc=5) Yahoo!ニュース
 
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xbzc4dVdJNjJlR25BM3l1Zm9xcU16XzNHZ3ZHS2JKckNmYTF0NFR2VXAwVldSdFZ3Q01BYUdXTzluUEE4bzdGUVBQZFJGRUZ0TWllbGhWZDZoZw?oc=5) TBS NEWS DIG
-
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWTNVRVh0WWVRRXJmZGZ6VGRsb1VGNDZGV0JqMHJNSTNpd2YtQUhLVnB6b05WZ3htX0V6V2RxNEFyNWgySFd2VHhERVVRWFdmUVVtbGoyaTEzT1NUbXp6Szk3VEtGRnM?oc=5) TBS NEWS DIG
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMidEFVX3lxTE41N3RoZkdjSzFmdGstajl4TXdJLUlnQi03T2xQb3VhUDgxcF9LeTVVUzFJbkNXZkMzLVBUWVlfcVM1OFNjSmktbFZqOC1yNmtjLXZxVEh1d3RjVjY0dUQzVVlNWXZyOFdxVnlTWDRYN0FUNmZx0gF6QVVfeXFMTWJhTjhuSUFZMHhnY19icVhtTlMzNEtWUktySXlFeVFCdXNUYnVHUHJ0c0U2YXpKRkJqMlBnMDN2RDZYTF9UYVdFYlM3MTNrVVE1U2JGNmU5VllPQW1hWjRnWC1SbVEwRVdzTnR5OW9HQlRqUER2aXdCUHc?oc=5) ｄメニューニュース
@@ -217,8 +217,6 @@
 ○12月17日 [Fukuoka Calls Ōtō IR Deadline Extremely Difficult to Meet](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0FFYms1cjR5Um42aGdSbUJib2gtUVA0OFp3NjRTTFNlbGoxUzI3ci1QVnNEMVROcV92SUxnYU0yd1Y2bTlqR0Z5aU5TUWw5d011a3lHRFU3WGdOenRNNGRWUHpnVzFxM0RvN0VJeHBvNDNaYXc4RnJlSXRhMy1hOXlSalNGb1hfaVlaZF9DZWtMQnZkQVN0d3plb3RHWlQtX3c?oc=5) World Casino News
 
 ○12月17日 [Fukuoka casts doubt on Ōtō’s 2027 casino resort bid](https://news.google.com/rss/articles/CBMib0FVX3lxTE83WU16UGlWektzNkt4b0VNU2dGNm5jUWZIVTBENW9OTk93TVFMUDFOWFRVWU9lTHhNMHRoakFBdklHLXhkcUl4SE5RQ19wRDIzaU13V2pRdU9KZHpySVNzOElGWFNIT2pCNFppamp5Yw?oc=5) Focus Gaming News
-
-○12月18日 [【参加無料】「新しい観光」を共創し、促進する勉強会「2030年IR開業を見据えた観光の変化とAI活用の可能性～"次の大阪”から考える地域のこれから～」を開催](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GN0ZVLW0tX3VhbmNqRGVLamE5ZnRTLXRPYjJxVUVoTHFyWWZVaWV2WFBNOTFlVXBxTHV6LXQtb29JR0h0eXBCOFBXVWZsT2tUNmFCdTdReWVTOUU?oc=5) 朝日新聞
 
 【東京都知事（小池百合子）】
 
