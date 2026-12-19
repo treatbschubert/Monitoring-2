@@ -1,4 +1,4 @@
-更新日時: 2026年12月20日（日）00:15 JST
+更新日時: 2026年12月20日（日）00:29 JST
 
 【ニュース】
 
@@ -62,6 +62,8 @@
 
 ○12月17日 [東京都の小池百合子知事、自民都連参与に 会長「緊密な連携」強調](https://news.google.com/rss/articles/CBMibEFVX3lxTFBETm5QNUR6VFZnQjlRYmJhejV1ZTVQd2xXVEpnQ1VZNW5NdjY4TGNpMC1UNmhEd05kaWZvdUFJWndEaERfWXltcDRPd05CRU15R1M4d0JWQXdRZEY5S3BSalNRa01qY2Iwby1tWQ?oc=5) 日本経済新聞
 
+○12月17日 [小池百合子知事「お互いにギリギリとやり合うのは打ち止め」…「税収再配分拡大」巡る対立は一段落](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnaGZCRElwclhudzZPd0tnX2tlT1lKRVpjWFdaa3BqSkNmX1c4RHhGc3d6eE85M1pMQVRueHdWVmwwd3VLcTk5czZLNlV6ZGNRNDRZ?oc=5) 東京新聞
+
 ○12月17日 [法人事業税の地方再配分、４８００億円追加で合意…高市首相と小池都知事が会談](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OaXZ4Um9KOFR2NDBBdF9pWUxqY01YMml6X19hLUVqQjdORTN3MllHVnJWdXJuOVM2SUpTQUhLVVNBWWtjUFQ4b2I3TVlBMDJYenQyeVdnV3VpSldOcEs4aXlLcDc3UQ?oc=5) 読売新聞
 
 ○12月18日 [東京都の法人事業税、国税化率52%で決着 地方交付税は見直し着手に合意](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qVmk1QVRmMlQ1U0EwYVpRU3JNV0NEdjRfWUNobHB3ckRKLXp5NkNva2JSUE5KaXFFYnBqV2hPTHFKMTJvYkIzRFlqMWRTRThrWmlzQmdtMV9pTkVqV3FvUXpXaEdGc2FldWNLaA?oc=5) 日本経済新聞
@@ -111,6 +113,8 @@
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (2026年12月8日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE41c0dUdHR3Y2d2WUJsMzVVamppblowaTJXZnlEcUhhZUFTcHNFRm43THYtYVN0THhpWUNSdmRzUi1ncXNBNmpCejBPZk1yOHNfUC0zV1cyNWpTNE03dFE?oc=5) ライブドアニュース
+
+○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知IR誘致巡り反対派が公開質問状 事業者名の公表や依存症対策の調査求める（2026年12月8日掲載）](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTZwNEtGR3BYSnhESUtvY1hVVXJXdHZVbXlLbEluQWh4dlF1SEpOWmFaaFdUTnJ3c2J1alRCY0c4X1p5SkZJR3hfTE44UnA2SkFhRURQM0R4R1kxbXlOa09jem5rb1VqS3BzVko1bFRhVWxwTVNsUTJDMm9sdnZJc0V1RnRBZVU?oc=5) 日テレNEWS NNN
 
@@ -181,8 +185,6 @@
 ○12月15日 [Kangwon Land Eyes Wellness and Culture to Rival Osaka IR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJaZHJ5Z0Y4NEtzNXRaUkQyS3RaSzFOMFNKaWppWm16cEVpLU5rS3FnZG9RZ0I2bElEU1NoWFlpXzVUXzNOZ3RabnY5T1J5SU5yNDNtcWtBYWhOX0ZEa0VYcEJlYktSbG9ZcnhYejNUTlVqT0hSQnBGME43SUZ3Wnk4cFR0UEV4UTM2REp6RFRXbjRTS2cyNUYzcjN0WVV3RmdjcnVUWGF5c2M?oc=5) World Casino News
 
 ○12月16日 [福岡・大任、旧産炭地が唐突なカジノ誘致 ドンなき県議会にくせ球か](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdC1wU3ptTnhWNmRmX2IyM0haLXVJSEN4LXBsSjJwY3V3VmxLUGRHZ2dPSHZnUllkT2Q0QjlzWVI3a2hxdGZ1OEpzZ1AxYXRLaExaVU1XNlpZaGxGcHBhREJodl9kTlp0U0U4eg?oc=5) 日本経済新聞
-
-○12月16日 [7年前断念した北海道IR誘致再燃 苫小牧市中心に推進協議会発足も ...](https://news.yahoo.co.jp/articles/c09d19142808ca2de37e18fa25db75c94de92b88) Yahoo!ニュース
 
 ○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Zckx0R1B1TVFYdm5aTUVYQVY4YUlSampKWFdud19aVUotNExOSXhkdmR6OEh2cS1ZWS1sSmJaX0h2NUJROHVzb0xOOUU0QTRfb3d4Ri1PNERScmNPaUhvaU1PYTBMa2JMdFVNTDViWdIBdEFVX3lxTE1RczNhV3F0ek94bjMyR2hvVkRCVU5ORTc3SzE4eUxNaFNwQ2x0OG00SzVwY0Y0ZE5vakl3aEEyOS1zeFpneWVFRENsV1pkSXdYeER0V2p6U2hhZlFoSEgzNXlrQTAzd3p0cjhlZ3RoWFpsQ3Zr?oc=5) ｄメニューニュース
 
