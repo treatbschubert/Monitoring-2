@@ -1,4 +1,4 @@
-更新日時: 2026年12月21日（月）00:42 JST
+更新日時: 2026年12月21日（月）00:48 JST
 
 【ニュース】
 
@@ -90,8 +90,6 @@
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
 
-○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (2026年12月8日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE41c0dUdHR3Y2d2WUJsMzVVamppblowaTJXZnlEcUhhZUFTcHNFRm43THYtYVN0THhpWUNSdmRzUi1ncXNBNmpCejBPZk1yOHNfUC0zV1cyNWpTNE03dFE?oc=5) ライブドアニュース
-
 ○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知県が検討するIR誘致 「県民意志を直接確認する機会を」反対する市民団体が大村知事に質問状（テレビ愛知）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hUWdvMDRKa1NNOWN2dG1vZkdZbW41T0Fja01CQW9GaEdmUV90WWlqWDJCb0M4dmdxdFA5WktlbnVqTVREdTFkdThXNldLY1NKVzVzemlhSVQ5eTlTN3VPQS1zV1VkSjE1TTAxVjVOMW54NHZSUmZrUXdMdUYwS1k?oc=5) Yahoo!ニュース
@@ -101,6 +99,8 @@
 ○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状（メ〜テレ（名古屋テレビ））](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHMWtuOWNxanY1ekNoTFA2UVFRVElBS0xsMFhGVW9qMVhVaUV0LUY3LUJQRUNRQ0FpZDh6QVM3VUtfSk1BUXpnaDdTSmNfbzhCWGhvai1uTUtDajA4bDlXTmloSzcwUEl0WmtTRjN1WE8wX2s1T3RWdmZlNnhiRDg?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (共同通信)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYi1pTVBzZXlUQUkxRVhPd2VGX2d6UWRKa0hsSnVBRGY1MG1wdFRUNm5RUDlhQ0FuRExiV1RvZ0VRalVHTGhDME1xMnE3Qk01V1RXWGo4Nk1tRl9hZ0lwMGN6SXlaWHJDYXZkNTZRY3AwSHV5Y2V5Y0hjX0xSeEppYWRLb1VPNW9QMmdLQU13?oc=5) Yahoo!ニュース
+
+○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (2026年12月8日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE41c0dUdHR3Y2d2WUJsMzVVamppblowaTJXZnlEcUhhZUFTcHNFRm43THYtYVN0THhpWUNSdmRzUi1ncXNBNmpCejBPZk1yOHNfUC0zV1cyNWpTNE03dFE?oc=5) ライブドアニュース
 
 ○12月8日 [カジノを含むIR誘致…反対する団体が大村愛知県知事宛てに公開質問状を提出「利用していく人間を不幸に」](https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRVNJaHBZZF9fMTllWjItekRnY0RoWnowenp1R01vX1RtOFl2UDZEYUpzT3F0Y3JLTHhLVWVERHdtVC1vZTdNWE5TWTNVcFZsS3poVGo0OGFNZkxtbU1lV2ZrS1ZZM3l3b3dsVENtdXhmNjg?oc=5) 東海テレビ放送
 
