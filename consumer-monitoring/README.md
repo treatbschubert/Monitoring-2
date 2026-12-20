@@ -1,4 +1,4 @@
-更新日時: 2026年12月20日（日）10:06 JST
+更新日時: 2026年12月20日（日）10:26 JST
 
 【ニュース】
 
@@ -8,9 +8,9 @@
 
 ○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
 
-○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBzLVlpYklHeUtMZjlqS3BPancwMWl0eUJQZW95MHRYNWNTdHljMnE3cmw1bnFiV0FBek1MM2MtTF9YeVpXdV9VUGt0RUpnb3JjRlFWWnVESndoTDMydDR2aVY2R2c3NExZVDF3dHR2cDN0UFdLVGFNTUQwWURMbk53?oc=5) 時事ドットコム
-
 ○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkV4UEdOX2ZQOXotdDVkbEROQnpfamx4ckFSS1MteWJyaHlsSXhNVUVvX2tENjVIN0FBVVlGWE9FRkN1VXFSS3VJTzgzX3VvRHdNY3pmaEFrdVVWaVBfQTVnSU8xLXdDOVhkZEZ4NmY0QnhjYlcxWDktWURCS2c3Y3FB?oc=5) 時事ドットコム
+
+○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBzLVlpYklHeUtMZjlqS3BPancwMWl0eUJQZW95MHRYNWNTdHljMnE3cmw1bnFiV0FBek1MM2MtTF9YeVpXdV9VUGt0RUpnb3JjRlFWWnVESndoTDMydDR2aVY2R2c3NExZVDF3dHR2cDN0UFdLVGFNTUQwWURMbk53?oc=5) 時事ドットコム
 
 ○12月16日 [高市首相、１７日にも都知事と会談 税収格差是正巡り](https://news.google.com/rss/articles/CBMigAFBVV95cUxQelFNYXVtQV9aekZEdHFnT0E5d2xYRC1LZHZGSjlla0RLeDJWUEpZX0JXOVhlaUFMODZyOElkNzFwMXg3V3hGMC1fQnJkbVRDZll4c2dEcmZuck8yWHJrUEx2RWs4VWZLNDFTLUhyV043cVRoRm1FTEpLUjU0aUUwSw?oc=5) 時事ドットコム
 
