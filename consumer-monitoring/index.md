@@ -1,20 +1,16 @@
-更新日時: 2026年12月20日（日）09:19 JST
+更新日時: 2026年12月20日（日）10:06 JST
 
 【ニュース】
 
-○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pakhRd2NxaGxLcHlaZmUzSmI2VlZTaGd3VHg4dVY0SEVJbTZOcmZXLW4zQks3aE5JM0VubEh1MXM3U25kSFpjbjNFd0dxYno0c0dxdjFDQnNvcGtTcHI1VG1uS1Y3QQ?oc=5) 埼玉新聞
-
 ○12月16日 [【写真・画像】東京都議会、拉致解決へ条例成立 風化させず機運醸成 - - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSDhTVmRtZUx1T0pmMXJ1amFhdk1zQjNhNndvRXc1N2RXVDUyTk5mdjNQbk80Wmg4ckI0NFNMR01DSldhVTZfd3J6TkVjMkZqV2I0TEhOM2hkeWU2MHdEdGlkVFY?oc=5) 佐賀新聞
 
-○12月16日 [東京都議会、拉致解決へ条例成立 風化させず機運醸成](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZ25vNFFWaWx2MzZ6WElBSVlnbHgtS25wMGlJeHpmYjN1aTU0X2tzeTdOdzhERG8ySU5vZHlDdWZDTzR2X0RaZUhwVldydTdEZmVkV2FEQW1tbF9YWVR2QXBGQmFPQUEy?oc=5) 南日本新聞
+○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pakhRd2NxaGxLcHlaZmUzSmI2VlZTaGd3VHg4dVY0SEVJbTZOcmZXLW4zQks3aE5JM0VubEh1MXM3U25kSFpjbjNFd0dxYno0c0dxdjFDQnNvcGtTcHI1VG1uS1Y3QQ?oc=5) 埼玉新聞
 
 ○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
 
-○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xUktPRFB4eFhpTmUtd19CZ2x3STVHTXRTMW5vWjhGbTQ5X2g4dlFUTUZXdjhKMHJyaFRhUWJ5TkI2ajAxdGh6RHZNUmpwRDJKNWZvTGhubG9tRElYS29VNUVfQQ?oc=5) 時事ドットコム
+○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBzLVlpYklHeUtMZjlqS3BPancwMWl0eUJQZW95MHRYNWNTdHljMnE3cmw1bnFiV0FBek1MM2MtTF9YeVpXdV9VUGt0RUpnb3JjRlFWWnVESndoTDMydDR2aVY2R2c3NExZVDF3dHR2cDN0UFdLVGFNTUQwWURMbk53?oc=5) 時事ドットコム
 
 ○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkV4UEdOX2ZQOXotdDVkbEROQnpfamx4ckFSS1MteWJyaHlsSXhNVUVvX2tENjVIN0FBVVlGWE9FRkN1VXFSS3VJTzgzX3VvRHdNY3pmaEFrdVVWaVBfQTVnSU8xLXdDOVhkZEZ4NmY0QnhjYlcxWDktWURCS2c3Y3FB?oc=5) 時事ドットコム
-
-○12月16日 [拉致問題啓発の条例成立 早期解決、風化防止図る―東京都議会](https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBzLVlpYklHeUtMZjlqS3BPancwMWl0eUJQZW95MHRYNWNTdHljMnE3cmw1bnFiV0FBek1MM2MtTF9YeVpXdV9VUGt0RUpnb3JjRlFWWnVESndoTDMydDR2aVY2R2c3NExZVDF3dHR2cDN0UFdLVGFNTUQwWURMbk53?oc=5) 時事ドットコム
 
 ○12月16日 [高市首相、１７日にも都知事と会談 税収格差是正巡り](https://news.google.com/rss/articles/CBMigAFBVV95cUxQelFNYXVtQV9aekZEdHFnT0E5d2xYRC1LZHZGSjlla0RLeDJWUEpZX0JXOVhlaUFMODZyOElkNzFwMXg3V3hGMC1fQnJkbVRDZll4c2dEcmZuck8yWHJrUEx2RWs4VWZLNDFTLUhyV043cVRoRm1FTEpLUjU0aUUwSw?oc=5) 時事ドットコム
 
@@ -76,8 +72,6 @@
 
 ○12月18日 [東京か、東京圏か 「都の法人事業税、地方再配分を拡大」など3本をお届けします](https://news.google.com/rss/articles/CBMifkFVX3lxTFBtRVpLZTg1OFRNSUctaFpwRnczSmlLcUlHeFRTUHM4X3dGLVpMYU5jQ0ZCS1MwV2RiLTNGMU1pV19lR0phSy1Gc2xWV0hGQU4zcFRQZ0p5NEl1QktCVXlJLUppTXVwY3dPdkZqNWY2ZXp5cmFYY1BPa3lvaVpJQQ?oc=5) 日本経済新聞
 
-○12月18日 [小池知事、自民都連参与に｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTFBxOXJDLS1VOXVYLWFmSjRvWW1nWHZXYUlrWjhUU3NMaF8wWmpqR1duNTJRS2dRTW1NSXp5MzhyTkRfTFV1WGxySkdMRXYtcWtmZjVRSEU3c3daQTRiRE5weGY0Nk45ZVNSUVE4aXpYY05IT0h2ZHZN0gF8QVVfeXFMTloxckVSQ1dBdzFmVDRzNVRXLUM0aENJMW9YVWJqQ0FqTzkzcXdaOVhTaGhqNmNkcmFuYWtwSjU1QzBEYXB2MVZodmk2NEJ1OWFyZFdwbDE0eWhJaEJQbWhiTEZYQnByUXZMX0VTNDEtX3pVTlF2NnlXSThnWA?oc=5) 四国新聞
-
 ○12月18日 [与党税制改正大綱を決定…東京との税収格差是正、投資と賃上げ後押しする減税策など](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lQWhqY2lFaEJnMWJwVW9vd0h5elIwME5FRW5pTHJ2QnBHaTdLTGY1QTJMeW01OVQxb0dNMF9CVkhkVnNRaUdHdjUzcWVpQzN0aVNPYWQ1cU5vV180T0FNS0s0dGZIUQ?oc=5) 読売新聞
 
 ○12月18日 [東京と46道府県、税収の「偏在是正」で対立](https://news.google.com/rss/articles/CBMicEFVX3lxTE5LUnU0UUdnNlN2a2lKeUtzVzJ0ZTczbkJTMGVrNmNra3VFWlBDTE4tY2k1cVExVjVXZWg1NExUTGNNSTJaUl9UV2ZjSHFfTXREZDhQZHpwMWZpSjdxRXFIZzNmcDhib1dmNzlKdmhsRkI?oc=5) 毎日新聞
@@ -126,6 +120,8 @@
 
 ○12月9日 [Anti-IR group in Japan’s Aichi seeks referendum, wants views of candidates for February’s governorship poll](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0Z1dGFRREc4bzNoMHRGejhJMnpoS2RjaWNNSlo4M1RyRG1VdGdTQWdfdG1Mck5Ua3kxUjVkbXVDaGxZLXNCck5JdzdoQmM1Y2ZrMmhmTnBhV0RlNmxPTTV2MTlQX3FqbVBCclIyZ2tXQlByajB6Z3BIY0FvVy1NZWxRU2lycWVvZVNCbHJjWjB5QkNtVU9pcEw1eVRrNGlZeE44TVNoYlZsRElvTlpJUTE2cjlOUVV1d2tEakNtd3dGY2tmaHY0?oc=5) GGRAsia
 
+○12月9日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状 (2026年12月8日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GR2EwN1dtZzhfYmNKSFYtQkRTLWt2NEFEazBKenp4ai1mOWNqR29qcTcwWW94b1cxYktYQldCMFlxZU9tTUJTcnZOZzdlSWVCbU1aTHozSUQ4WE5sUEE?oc=5) ライブドアニュース
+
 ○12月9日 [愛知：ＩＲ誘致知事に公開質問状 弁護士ら団体 「情報公開など不十分」 ：地域ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUlpPWDJrS1M4d1BDaHNQWnN5eF9aS2FEY29uVDhTU2RPbVF3NWFRVjVrcm80bkRKUEdVSlRUYVhWbWJJdGx0ekdJQ2hwNDNTb2xvSnE1bllQaWFtdjZmRmFpOXZYOFRZV2h2UU56RV8?oc=5) 読売新聞
 
 ○12月9日 [「大阪都構想」住民投票の中止求める署名提出 府と市に１万筆超 カジノ設置に反対の市民団体](https://news.google.com/rss/articles/CBMif0FVX3lxTE5icUNxNlNhU1V5R05rWjJMNE9oZGZGU3NEMTBCM1Zxd0I2SkRlaFlQNmtoTFpVVy1kR25aQVFfVGlmbE1UZ2hLd3FyNDVfaFZwbDhwS0dkMUJCVENGb0lwWVJ3NU1xU3ZhcTl4cXVRRjk2ZFIzR1JkN0ZfX3VPbDQ?oc=5) Yahoo!ニュース
@@ -140,8 +136,6 @@
 
 ○12月11日 [福岡県議、韓国視察でカジノ訪問 1人はギャンブル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FVTJwUUVPOFVyV1dLZUltcEZRdlA4SFZ5UFhQY0hXeUc3NFc5OXVnYlgzVklVV19aYXdfNnZiZzJyMGZ0VWhGUERESkFkSUNiYl9RbTJEY1VQdw?oc=5) 北海道新聞デジタル
 
-○12月11日 [Tipsy Fukuoka assemblymen denied entry at S. Korean casino](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42aVhCaEd6TmpPVktIdm9oMTZ5c3g5U2p6RDF5b0lSUUI3SmxZNmxLWTkzMm8yWXhPc3MxczF3SHd0elAyNk80YUtRczZZcnNwRnAzUnZ3?oc=5) 朝日新聞
-
 ○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1cGh2NVFORS02UmR4WW1wS2RRVFp0c3RzUXZyZXlqakZTNEJ0SlV5RlA3WUhoaC1ERk5UVlVRbGhfVWNlcmRoT3Z4YjZNOXprc0Y0X3M1ejNodWhkQkdzNg?oc=5) TBS NEWS DIG
 
 ○12月11日 [福岡県議が韓国視察中にカジノへ、飲酒のため入場制止され「入っていない」…ギャンブル目的ではなく「見学」](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoZHE4eVNRRDZMTGRGMjFoVHpMNDJSUWRnZERvYnJZbTlvTnBqVXhVMjhFdXhUX3hoZXFId21qYTkzcTAyeXdMWkU5MGJFcWFhaFBVYldPek9IUEpmTGdjYWgtNlljQQ?oc=5) 読売新聞
@@ -151,6 +145,8 @@
 ○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RY2x4STByd2w2empyRXdPaWY0STB6UVJWR1pUUFNCWHR2NGE1MTNxLVFsYnZBamNXOE9zVXN3VHpMTnRXajNhdEROU0FNUmhvc25hSXI1U3ItbmVqcWJ4Y1d0em5ORWRFdXUxelZOaUxldW5OcXJRTE5yRzNQdHM?oc=5) Yahoo!ニュース
 
 ○12月11日 [超党派の福岡県日韓議連が訪韓中、中牟田議会運営委員長らがカジノへ](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5T1hDZXpHMm9aeVJsNWNaenRjcWdlNHZ3MzA1TE1XRmZYUjRVQkdjcDF2eTA3b3hSS21VSHRleHB5ZEpXQVUwV0tLcGlIcGpkWXc?oc=5) NET-IB NEWS
+
+○12月11日 [Tipsy Fukuoka assemblymen denied entry at S. Korean casino](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42aVhCaEd6TmpPVktIdm9oMTZ5c3g5U2p6RDF5b0lSUUI3SmxZNmxLWTkzMm8yWXhPc3MxczF3SHd0elAyNk80YUtRczZZcnNwRnAzUnZ3?oc=5) 朝日新聞
 
 ○12月11日 [韓国視察でカジノ 県議3人のうち2人は飲酒していて入れず「IR見に行きましょう」福岡県議会](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFppS3R0LUs5QmVNdEw5Q0YxNjY3YnpacHN2UjBVS3ZvV1ZKVWM4VDBqQU00REJGaWZhQUIyYmFNWkFtQTh2V2dTSFp4dzgxaVlZMnY4MkRETFpnZUg4b2l6TFNvODRSRnM1dUVXSlZTYzRzQTdacnFlVF84ZUdvOWpfS0lJdUN3?oc=5) 日テレNEWS NNN
 
