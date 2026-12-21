@@ -1,10 +1,8 @@
-更新日時: 2026年12月21日（月）09:52 JST
+更新日時: 2026年12月21日（月）10:21 JST
 
 【ニュース】
 
 ○12月17日 [拉致問題の解決目指す条例が成立 被害者家族も期待 都議会](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xNnczc0xsSDhEeEFRRHRaZHItbWdCR2tpeWp5NVQ4NVoyQlBBSVZHTG5lM2M2elBaZzBOVXEwSHkxTEpqS2RkVUFYNko0Sm5IbXJ0bWZSMGU0VWF1aHVUVG4xQkhXcjQ?oc=5) 朝日新聞
-
-○12月17日 [拉致問題の解決目指す条例が成立 被害者家族も期待 都議会 「東京都」](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSHhYaF9JZ0hKZzZPNVVjUkh6aUs4OFNBSWtyTTRtVEs3LU9OUmtnNEh6Rk1yRFBKekhOajRGcmlnTWY0N0MxWGN6TDEtNThMOVZMZTgtTkh2YjRZUUpURHlYUTNaZ2xkT1E2NDZB?oc=5) 朝日新聞
 
 ○12月17日 [「税の偏在是正」決着 高市首相が小池都知事に示した「バーター」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xQUg3V2dVb1lhc0RGU0ZldmVaRWNfVEZ3bkV4MFdNZ1h1MER3SjBwOVNZODdtblRBMlA2Mm5NQ3dFUEVjTHhiYmlsbDR2a1FWcDc3TFN6anp0bHBLa0Vlb3R1TWJVNmM?oc=5) 朝日新聞
 
@@ -35,6 +33,8 @@
 ○12月17日 [「多摩川格差」小さくなる？ 法人事業税の地方配分割合を半分超まで引き上げへ 小池都知事が減収容認](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LQktETGpoUkxlZ0xUbldHdDRoRzJOMk4yN19XUTVuTy13NGkyMEpIQXJfMWNKTFNpbC1sdDh3aU14S2l0emNIMTFQNFBhdURKWEZN?oc=5) 東京新聞
 
 ○12月17日 [東京都の小池百合子知事、自民都連参与に 会長「緊密な連携」強調](https://news.google.com/rss/articles/CBMibEFVX3lxTFBETm5QNUR6VFZnQjlRYmJhejV1ZTVQd2xXVEpnQ1VZNW5NdjY4TGNpMC1UNmhEd05kaWZvdUFJWndEaERfWXltcDRPd05CRU15R1M4d0JWQXdRZEY5S3BSalNRa01qY2Iwby1tWQ?oc=5) 日本経済新聞
+
+○12月17日 [小池百合子知事「お互いにギリギリとやり合うのは打ち止め」…「税収再配分拡大」巡る対立は一段落](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnaGZCRElwclhudzZPd0tnX2tlT1lKRVpjWFdaa3BqSkNmX1c4RHhGc3d6eE85M1pMQVRueHdWVmwwd3VLcTk5czZLNlV6ZGNRNDRZ?oc=5) 東京新聞
 
 ○12月17日 [法人事業税の地方再配分、４８００億円追加で合意…高市首相と小池都知事が会談](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OaXZ4Um9KOFR2NDBBdF9pWUxqY01YMml6X19hLUVqQjdORTN3MllHVnJWdXJuOVM2SUpTQUhLVVNBWWtjUFQ4b2I3TVlBMDJYenQyeVdnV3VpSldOcEs4aXlLcDc3UQ?oc=5) 読売新聞
 
@@ -76,17 +76,15 @@
 
 ○12月20日 [社説【税収の偏在是正】東京、地方が共栄する道を](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xUk9XTmQzNWloWExiR2o1WUJxUzZlM2lRTU5FUl90VmFWeS1UMGJpS2U4czZtSURlSklqZ2lqeXlHRzNBRFlwOGhQcExYSUk1V3FieEQ4UQ?oc=5) 北國新聞
 
-○12月20日 [【写真・画像】地方と東京、税収巡り溝 一極集中是正策、都知事は反対 - - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pRkVnZmpRT0xGZUlOU0tGbGowSEtXcnBZZE4zZlBZUUdyMVAydUgwTWx1Z3pBb3NMdmxiQVhYa0xfNmd4X1puTkxvcTVPTW5WMXFMb1ZORWEyTENzOUdhcWJOVkg?oc=5) 佐賀新聞
-
 【日本国内のIR（統合型リゾート）関連ニュース】
 
 ○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44eG5ITDF4NDB3OEkyTkdvOEpXU1FmNkV0SGRLT1FHc1FWYlNRRXM4QUd4RUZ1QjVKQnBlSWVuYzdzcUN2RVFweGh3ZEFWampVTGtRV0FHcWpxUjh5?oc=5) 愛媛新聞
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JN21nSmhDODk3M2NUNFR5TVVsLUNLWExCM3pwZHFHb1ZFaTh2ZVo5SzNlS1RXNVNYUlpjdVVwMTF2WTNtVDNfQTRCaVd6QQ?oc=5) 静岡新聞DIGITAL
 
-○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
-
 ○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
+
+○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DMmxORHJ4WUEySEdGdmVza2NlckxLOTBVaWJxNUNrQ05LOEpsU21MZU9UTXRXclp1ekpKUEhqRUFjSkdadHhVd0RHenJoRmlhNndPYUdRQmRBNV9zYmg1ZXdRd2I?oc=5) 埼玉新聞
 
