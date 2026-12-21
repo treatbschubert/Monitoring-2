@@ -1,48 +1,10 @@
-更新日時: 2026年12月21日（月）10:33 JST
+更新日時: 2026年12月22日（火）04:36 JST
 
 【ニュース】
 
-○12月17日 [拉致問題の解決目指す条例が成立 被害者家族も期待 都議会](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xNnczc0xsSDhEeEFRRHRaZHItbWdCR2tpeWp5NVQ4NVoyQlBBSVZHTG5lM2M2elBaZzBOVXEwSHkxTEpqS2RkVUFYNko0Sm5IbXJ0bWZSMGU0VWF1aHVUVG4xQkhXcjQ?oc=5) 朝日新聞
-
-○12月17日 [拉致問題の解決目指す条例が成立 被害者家族も期待 都議会 「東京都」](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSHhYaF9JZ0hKZzZPNVVjUkh6aUs4OFNBSWtyTTRtVEs3LU9OUmtnNEh6Rk1yRFBKekhOajRGcmlnTWY0N0MxWGN6TDEtNThMOVZMZTgtTkh2YjRZUUpURHlYUTNaZ2xkT1E2NDZB?oc=5) 朝日新聞
-
-○12月17日 [「税の偏在是正」決着 高市首相が小池都知事に示した「バーター」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xQUg3V2dVb1lhc0RGU0ZldmVaRWNfVEZ3bkV4MFdNZ1h1MER3SjBwOVNZODdtblRBMlA2Mm5NQ3dFUEVjTHhiYmlsbDR2a1FWcDc3TFN6anp0bHBLa0Vlb3R1TWJVNmM?oc=5) 朝日新聞
-
-○12月17日 [小池都知事が高市首相と面会へ 「税の偏在是正」に反発、直接訴え 「予算・税制」](https://news.google.com/rss/articles/CBMickFVX3lxTE5LOEZXMGJ2T2N5NHFqNUxKTUJxdl9udHdhZ3kzRFdCYnZWWU84SVpDdjZ3THZxSkUxcTdtbERrblE5eGN5S2hONlJyYUZSWmxUbDdNWWxRV0tmTXN4WEhKU2ZmcUVYV0tDN1lQRnNJYmxSUQ?oc=5) 朝日新聞
-
-○12月17日 [【速報】高市首相と小池都知事は、都に地方税収が偏在する問題の是正策について合意した](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qNlh2blpfUEh1dlV3ZDFFUjlaR001Vk9GdW5MbmJZcy1xRE9ydEFabW44T1l5X0w2bUhZemEzNHZGcS1ORlJtZmxMdk5xeDBQWGNIQkNCelNMNFpSbVhjWTFMUlFOUQ?oc=5) 時事ドットコム
-
-○12月17日 [高市首相と小池都知事が会談、税収「偏在是正」巡り詰めの調整…都の税収５０００億円を再配分する方向](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Xdm1UODN0R2V2Rm5HTFo4bmRsZzVFa1d4SWsybFlGeDM2T2lhYlktYUdIeGIyZ3h1UzZMdkp6X0dMWkZ6bFNEb0V2MGV4a093SUpZc0dyUXlpUUsyQVVTUFdjekNIZw?oc=5) 読売新聞
-
-○12月17日 [高市首相と小池都知事が面会 税収の偏在是正巡り意見交換](https://news.google.com/rss/articles/CBMiaEFVX3lxTE80OVV4TE1kenlLdDZZakh2cUl1OGZNbzllNjAtdTZ1RnRvT2VsMWQ3eDh1TXY2N1BCTm1CMS1ZeC1jNlNDenNlajIzRHNORDZveWw5WkR1Y2pxSmR4NEx3X0Rld1djM09U?oc=5) 毎日新聞
-
-○12月17日 [東京都の法人事業税、4800億円を地方に配分 政府・与党方針](https://news.google.com/rss/articles/CBMibEFVX3lxTE81ekRmS1d1dDVzT0Q1VjhTZnJXYV90NVBfR1FWakdpVXN2el9ieF9YQmNraU9aZHNJOTUxWndpVXliRFVvdkVuSzBuekpId18yMG52Y3ljenlNaVdhR2RKejdjZVZjS3lGUTMzRA?oc=5) 日本経済新聞
-
-○12月17日 [都の税収4800億円を地方に配分 偏在是正で政府・与党最終調整 「東京都」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CR0NCcFJoU0p2VU9LRkNDcXMteERwSkhMZWV2MkJXR2RlUkdiOFdPeXI0dElEbFhpNFlBNjJKMVg3RnczaWl1YnNmSExVWjlyRE4xWXdvRHNuMjh2OWRMSmx2ZkpjZjA?oc=5) 朝日新聞
-
-○12月17日 [都の税収、４８００億円を再配分 偏在是正、高市首相・小池知事が合意―与党税制大綱、１８日決定](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tQXpZNkdlbFZKVEEtOGJZQjh5S3ZxRG10aHFNc3dQV2JuSm0yRV9UcjREd2NQUUdqWlljeHN3VDhSZVRRUUJfWXlCYWdqV3ZJdjVXN05GXzQxZ3hVeTlIYlFsTQ?oc=5) 時事ドットコム
-
-○12月17日 [画像・写真：偏在是正、高市首相・小池知事が合意：時事ドットコム](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kVG1sUWtjQWg2OGE5cVFINldLdVdQQldhbzdOS3N5U3NyNnhXWEh0c0FsSXB1YWh1S1dfX1JEQ3UtRHYyTzF4cWpncmx2WFhiNnJxSHl4NldDVXR3WGlZdExGS2Q?oc=5) 時事ドットコム
-
-○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OVHVSbWlzOXBrOEVFbVFKUDdyQWgtUTdJVGVJMjRZTUFJQk5rWmVFMEtGX1hBQUhJLVBDWWhKV0FWdGFfMWNndlo2YTYzMFVFYjF1ZTVhSUJtOW54eHRZ?oc=5) シブヤ経済新聞
-
-○12月17日 [小池都知事、自民都連「参与」に就任へ 「まちづくりを担当」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tRUw4YjlCc3F5QWJEci1USjBTMVh2c1pydV96WjI1bFUyMS1uQkQ1M1JxNFhYSk5DcUJwTkNOMVBDdTUzZE1NQ1dOejhtZ0QxY1FQMlREVnNGckdBbWhuVFJmTQ?oc=5) 時事ドットコム
-
-○12月17日 [小池都知事、自民都連「参与」に就任へ 「まちづくりを担当」](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMV9WbWVMa3RfZll0bW9PWmIyUnRYLUhwaGl5cXNEOHJ5Q3pmRXpkT0tfY3l2c3puUXVnOUVwa2FqbkFReUJieTdCMXFraGJZalpzM3BtSW1WcDRiRmQtWjREY0lQMWVTVzFOZTUtV0pEV1ZGZTJLQ1k5aUFaY0NudA?oc=5) 時事ドットコム
-
-○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83Q0hBX1FUTEI4bEl4MmlIRVNTdUxTLS10N3VMZlpoODExOE9VWkJ6WEdiNDRCZW5odldCenp6NUdFOGUwbzc5QkItWGViMWlJ?oc=5) 佐賀経済新聞
-
-○12月17日 [「多摩川格差」小さくなる？ 法人事業税の地方配分割合を半分超まで引き上げへ 小池都知事が減収容認](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LQktETGpoUkxlZ0xUbldHdDRoRzJOMk4yN19XUTVuTy13NGkyMEpIQXJfMWNKTFNpbC1sdDh3aU14S2l0emNIMTFQNFBhdURKWEZN?oc=5) 東京新聞
-
-○12月17日 [東京都の小池百合子知事、自民都連参与に 会長「緊密な連携」強調](https://news.google.com/rss/articles/CBMibEFVX3lxTFBETm5QNUR6VFZnQjlRYmJhejV1ZTVQd2xXVEpnQ1VZNW5NdjY4TGNpMC1UNmhEd05kaWZvdUFJWndEaERfWXltcDRPd05CRU15R1M4d0JWQXdRZEY5S3BSalNRa01qY2Iwby1tWQ?oc=5) 日本経済新聞
-
-○12月17日 [小池百合子知事「お互いにギリギリとやり合うのは打ち止め」…「税収再配分拡大」巡る対立は一段落](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnaGZCRElwclhudzZPd0tnX2tlT1lKRVpjWFdaa3BqSkNmX1c4RHhGc3d6eE85M1pMQVRueHdWVmwwd3VLcTk5czZLNlV6ZGNRNDRZ?oc=5) 東京新聞
-
-○12月17日 [法人事業税の地方再配分、４８００億円追加で合意…高市首相と小池都知事が会談](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OaXZ4Um9KOFR2NDBBdF9pWUxqY01YMml6X19hLUVqQjdORTN3MllHVnJWdXJuOVM2SUpTQUhLVVNBWWtjUFQ4b2I3TVlBMDJYenQyeVdnV3VpSldOcEs4aXlLcDc3UQ?oc=5) 読売新聞
-
-○12月18日 [東京都の法人事業税、国税化率52%で決着 地方交付税は見直し着手に合意](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qVmk1QVRmMlQ1U0EwYVpRU3JNV0NEdjRfWUNobHB3ckRKLXp5NkNva2JSUE5KaXFFYnBqV2hPTHFKMTJvYkIzRFlqMWRTRThrWmlzQmdtMV9pTkVqV3FvUXpXaEdGc2FldWNLaA?oc=5) 日本経済新聞
-
 ○12月18日 [税収「偏在是正」、自民都連が小池知事とタッグで首相裁定に…再配分「防衛ライン」５０００億円守る](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ONENhcXlxempNWExRTENqNHBqd0Z4M2hNdlVvRmVUZG1GM21jbFBRNU1vamRHcFZyVURRUkF1QnItX19SSmppSWkwSlY1cXJPQnV5clpyOWc5dFRQX1h2NVdZenM5QQ?oc=5) 読売新聞
+
+○12月18日 [交付税見直し、首相「手付ける」 都知事に伝達｜社会｜全国のニュース｜富山新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91TW1aS1hXVVh2cnRnTkhPYTY2OXlQd3ZZcW5LaDZVNnpuVWhXQVNZS05waVpWRDFROUt6R0RSazVmTjNnbzJQaS10M1dJeko1amF0bjRMcHo2dw?oc=5) 北國新聞
 
 ○12月18日 [自民都連 小池氏とタッグ 偏在是正 防衛ライン５０００億円守る](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JRXBIdjhTTDV6VEtpejhZNXhCaXpzRWVWcVNad05xc0FMMEpmdFpoZkIxa3lyc2RhZWt2NnNaMk5HSHVXRWEzaDlqSEVzcGVoeUdZX0JTUERZeVZZQzNiS2dGYw?oc=5) 読売新聞
 
@@ -54,13 +16,13 @@
 
 ○12月18日 [小池知事、自民都連参与に｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTFBxOXJDLS1VOXVYLWFmSjRvWW1nWHZXYUlrWjhUU3NMaF8wWmpqR1duNTJRS2dRTW1NSXp5MzhyTkRfTFV1WGxySkdMRXYtcWtmZjVRSEU3c3daQTRiRE5weGY0Nk45ZVNSUVE4aXpYY05IT0h2ZHZN0gF8QVVfeXFMTloxckVSQ1dBdzFmVDRzNVRXLUM0aENJMW9YVWJqQ0FqTzkzcXdaOVhTaGhqNmNkcmFuYWtwSjU1QzBEYXB2MVZodmk2NEJ1OWFyZFdwbDE0eWhJaEJQbWhiTEZYQnByUXZMX0VTNDEtX3pVTlF2NnlXSThnWA?oc=5) 四国新聞
 
+○12月18日 [東京ヴェルディeスポーツ所属ゆうき選手が小池百合子東京都知事を表敬訪問](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OM1dnLWh2S2hFTmdIWFMySi11cjk3d0diUGhYMXNYQzRDRXZXNUw2akdhNVFKeHY4Q0xDMjQ1ZkFtczNmZjBfeF9tVWdsZUpISG5MZlptUVFYeUdUblNSa09Nd2hEM2w2REI0?oc=5) 時事ドットコム
+
 ○12月18日 [与党税制改正大綱を決定…東京との税収格差是正、投資と賃上げ後押しする減税策など](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lQWhqY2lFaEJnMWJwVW9vd0h5elIwME5FRW5pTHJ2QnBHaTdLTGY1QTJMeW01OVQxb0dNMF9CVkhkVnNRaUdHdjUzcWVpQzN0aVNPYWQ1cU5vV180T0FNS0s0dGZIUQ?oc=5) 読売新聞
 
 ○12月18日 [東京と46道府県、税収の「偏在是正」で対立](https://news.google.com/rss/articles/CBMicEFVX3lxTE5LUnU0UUdnNlN2a2lKeUtzVzJ0ZTczbkJTMGVrNmNra3VFWlBDTE4tY2k1cVExVjVXZWg1NExUTGNNSTJaUl9UV2ZjSHFfTXREZDhQZHpwMWZpSjdxRXFIZzNmcDhib1dmNzlKdmhsRkI?oc=5) 毎日新聞
 
 ○12月18日 [法人事業税の国税化、約52％へ 東京の税収偏在を是正](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLNXFvR1JQTHF3QV81aENKUG5IWVZ0eTFCb1RvcTZhZm9ZNU5ZdjJ3SU1KQW9ZTnFTQndYYVNxdGI1Um0tNGQzQ2V2aXY2aFlIOFlr?oc=5) 東京報道新聞
-
-○12月18日 [法人事業税の国税化、約52％へ 東京の税収偏在を是正](https://news.google.com/rss/articles/CBMitgRBVV95cUxPUHNJZXdWYUpULWJ1SkFjZ1RMT25Hd1BjZ3JYU0JVS21WSFJFZ2l4di1EWVZWcHNQMmZvaEczN2tsLUJSUHRPNzdjV0dBUENPQ3RQdWI3bENZUEpZMTFYRk05a29JallCRzBIU1hEc0g2bl8zQ1Juc0RwMl9tSjlZSC1aNGloYXFOUnZ6U2RHMjc3WVNDM1JLdmUyQi0zR0tNZmF4SUl4ZHNnWFNZNVlCZDlHOV9hSjdiOVZMNHVTSVdIZVc0OGU5NXYycVFlVzZ4NFBxenBWc3h0ckVZUWhwaUhfQnBqMXVZVzlDZzdra3FvM1NIVVRUTEhKVWVLeVJFQW9LOXUydU5QQmNEdk9Bc2RiYjZncFZhSXNrRENLU3hQX1JvX29UT080WkJWTzhUS18zVVplM1hZaC1mLXpLREFFMlBMbjNwUVBKNlhCU19NUVVpWWtrRm1jd21rc1lfczVILUMybWViZjU4LUhHQlJrYnFjNjRSNjV5Mmdjc2ZIUWw4a2RpWDNqQnU0NUFiTzlyVHhnbUJhRHJYQnVXYVhCU2hxdFc3SmVLc1F4THB1MG9CalJ4cmhjWUhhMklaRng1eWQ5TTdUekdrTEY2aGFabVlwazUzTkQzamJEbHBQRkdmZTBfU2tTUUluSHdCNEZKS1dfR3FVc1R5bzd3SDhyOXRUZFAwRFNtR0VyVUhVR2x6WmYwb0YzN044U3hXc0hzQzBZZEtsdnQwV2VzcWJBLWx2UQ?oc=5) 東京報道新聞
 
 ○12月18日 [税収の偏在是正策の拡大「不合理」 小池都知事](https://news.google.com/rss/articles/CBMigAFBVV95cUxOem1jaC15aWJ5RGVRZ0ZQVWdaQTNrMnI4eklyVWhONUUyTmRNSjN2aXlTQ3B3dktwZkptdnRnc05yX1NURHA5WmpJOTJOTEx5R0xFbk4zb3kyekVuR0lwT2hzRUExek9nbjhyZXl1OXNzSU1VbG55SEdvS0pOTTFMRA?oc=5) 時事ドットコム
 
@@ -80,17 +42,19 @@
 
 ○12月20日 [【写真・画像】地方と東京、税収巡り溝 一極集中是正策、都知事は反対 - - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pRkVnZmpRT0xGZUlOU0tGbGowSEtXcnBZZE4zZlBZUUdyMVAydUgwTWx1Z3pBb3NMdmxiQVhYa0xfNmd4X1puTkxvcTVPTW5WMXFMb1ZORWEyTENzOUdhcWJOVkg?oc=5) 佐賀新聞
 
+○12月21日 [都議会各会派、小池都知事に27年度予算の要望 福祉や住宅政策で](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zR0duZFRZa1BzTjRXOV96VGVwX0ppcWlaWXNEQTNLSFF1aVZQX1VqSDBsSV8zVEh3SVBzdTZRT3FQWXprc1AweGE1YXlQd09hQ1pLcHlRLWVPSzF1Um50blJKV1VKcnJ5elhVdA?oc=5) 日本経済新聞
+
 【日本国内のIR（統合型リゾート）関連ニュース】
 
-○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44eG5ITDF4NDB3OEkyTkdvOEpXU1FmNkV0SGRLT1FHc1FWYlNRRXM4QUd4RUZ1QjVKQnBlSWVuYzdzcUN2RVFweGh3ZEFWampVTGtRV0FHcWpxUjh5?oc=5) 愛媛新聞
-
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JN21nSmhDODk3M2NUNFR5TVVsLUNLWExCM3pwZHFHb1ZFaTh2ZVo5SzNlS1RXNVNYUlpjdVVwMTF2WTNtVDNfQTRCaVd6QQ?oc=5) 静岡新聞DIGITAL
-
-○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSXBhS0hEQWxYS2EtM2lNYmoyUTBfNldsX3BWR01Qa1llQ2VMcFR5d1l2aTJGQ0RHcE5NaUZ6TW1BR2tkdWhoMWdjVDNacFNlWF9TYmoyUkFUUQ?oc=5) 中国新聞デジタル
 
 ○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
+
+○12月8日 [「県民に判断材料を」愛知県の統合型リゾート施設＝IR誘致に反対する団体が県に公開質問状](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLXJYdUkzalo1UFVvMnBJS3RTX3hVN0ZvcWNUTVg2Rk5Sa0hiejJHdGMxRXI4aVJDTGRfeFpmQklxdEtLVDJrRGJGQ3RLUUUtZWZlZWxPZ0RTT3dIMkQ0THJyMWtCOWd2TnQ3LWdqWXFJLXppMDdmaDhzMNIBgAFBVV95cUxQWlNlSnRhVkhvNXZvU21XQjZ5MThFQkdCSzRGMEtBT2xQSldfMkUwV1BvbHNSN0JXTTNVZUJEb1FMbjhESGxsbXItN1BKTG9yTUUzNUNMWERWVWNpVzdJbEJhMzZCa0xuVzRMRVFSZ0Y4U3c1d3d5dGRleHdCT3lPVA?oc=5) ｄメニューニュース
+
+○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DMmxORHJ4WUEySEdGdmVza2NlckxLOTBVaWJxNUNrQ05LOEpsU21MZU9UTXRXclp1ekpKUEhqRUFjSkdadHhVd0RHenJoRmlhNndPYUdRQmRBNV9zYmg1ZXdRd2I?oc=5) 埼玉新聞
 
 ○12月8日 [愛知県が検討するIR誘致 「県民意志を直接確認する機会を」反対する市民団体が大村知事に質問状（テレビ愛知）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hUWdvMDRKa1NNOWN2dG1vZkdZbW41T0Fja01CQW9GaEdmUV90WWlqWDJCb0M4dmdxdFA5WktlbnVqTVREdTFkdThXNldLY1NKVzVzemlhSVQ5eTlTN3VPQS1zV1VkSjE1TTAxVjVOMW54NHZSUmZrUXdMdUYwS1k?oc=5) Yahoo!ニュース
 
@@ -102,11 +66,11 @@
 
 ○12月8日 [カジノを含むIR誘致…反対する団体が大村愛知県知事宛てに公開質問状を提出「利用していく人間を不幸に」](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2TW1GXzhjcHJhR3RmajVnM2VTM1UyMS1fZ0gyQ1lvRTdaTDRQQ25BWWJpbVZnS3FmRm9JY0hkVHhra3JXcVRjQnFsRUo3Zw?oc=5) FNNプライムオンライン
 
-○12月9日 [Anti-IR group in Japan’s Aichi seeks referendum, wants views of candidates for February’s governorship poll](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0Z1dGFRREc4bzNoMHRGejhJMnpoS2RjaWNNSlo4M1RyRG1VdGdTQWdfdG1Mck5Ua3kxUjVkbXVDaGxZLXNCck5JdzdoQmM1Y2ZrMmhmTnBhV0RlNmxPTTV2MTlQX3FqbVBCclIyZ2tXQlByajB6Z3BIY0FvVy1NZWxRU2lycWVvZVNCbHJjWjB5QkNtVU9pcEw1eVRrNGlZeE44TVNoYlZsRElvTlpJUTE2cjlOUVV1d2tEakNtd3dGY2tmaHY0?oc=5) GGRAsia
-
 ○12月9日 [愛知：ＩＲ誘致知事に公開質問状 弁護士ら団体 「情報公開など不十分」 ：地域ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUlpPWDJrS1M4d1BDaHNQWnN5eF9aS2FEY29uVDhTU2RPbVF3NWFRVjVrcm80bkRKUEdVSlRUYVhWbWJJdGx0ekdJQ2hwNDNTb2xvSnE1bllQaWFtdjZmRmFpOXZYOFRZV2h2UU56RV8?oc=5) 読売新聞
 
 ○12月9日 [「大阪都構想」住民投票の中止求める署名提出 府と市に１万筆超 カジノ設置に反対の市民団体](https://news.google.com/rss/articles/CBMif0FVX3lxTE5icUNxNlNhU1V5R05rWjJMNE9oZGZGU3NEMTBCM1Zxd0I2SkRlaFlQNmtoTFpVVy1kR25aQVFfVGlmbE1UZ2hLd3FyNDVfaFZwbDhwS0dkMUJCVENGb0lwWVJ3NU1xU3ZhcTl4cXVRRjk2ZFIzR1JkN0ZfX3VPbDQ?oc=5) Yahoo!ニュース
+
+○12月9日 [Anti-IR group in Japan’s Aichi seeks referendum, wants views of candidates for February’s governorship poll](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0Z1dGFRREc4bzNoMHRGejhJMnpoS2RjaWNNSlo4M1RyRG1VdGdTQWdfdG1Mck5Ua3kxUjVkbXVDaGxZLXNCck5JdzdoQmM1Y2ZrMmhmTnBhV0RlNmxPTTV2MTlQX3FqbVBCclIyZ2tXQlByajB6Z3BIY0FvVy1NZWxRU2lycWVvZVNCbHJjWjB5QkNtVU9pcEw1eVRrNGlZeE44TVNoYlZsRElvTlpJUTE2cjlOUVV1d2tEakNtd3dGY2tmaHY0?oc=5) GGRAsia
 
 ○12月10日 [福岡県議3人、韓国視察中にカジノへ 飲酒後で制止されたか](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNTjJBN0pZUXZuNHpFYnVqX1R6ZElQa21lVDRfN0NpaHBoMUhmZXBnMXVISWhnc2FhazljRFJVaU9fQmhmbUU4Z0s0ZXRjaEZHNDVLSFBJd3FqaTlrWEs1bVhzS0wzMVU?oc=5) 朝日新聞
 
@@ -118,7 +82,7 @@
 
 ○12月11日 [福岡県議、韓国視察でカジノ訪問 1人はギャンブル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FVTJwUUVPOFVyV1dLZUltcEZRdlA4SFZ5UFhQY0hXeUc3NFc5OXVnYlgzVklVV19aYXdfNnZiZzJyMGZ0VWhGUERESkFkSUNiYl9RbTJEY1VQdw?oc=5) 北海道新聞デジタル
 
-○12月11日 [ゴルフ・喫煙・カジノ…次々と発覚する県議会の海外視察の実態 県でも不適切な事務処理 宿泊代などを航空券代に付け替え 福岡](https://news.google.com/rss/articles/CBMieEFVX3lxTE16YzZ0bWR2aWFiQ0NldnJqd2UyZkFuWERnSnVBR1NGUFpPMGtaU04wOGtKZm9LZXI2N3lGNG9jemQ5YjlqZUtYcm80bkVienpGaHBtOTREcExDRjZZRy0zYnVIZDRQNlF4X3lYWFh4VVN3QnFWTm94UdIBdEFVX3lxTE96RV9VZGtCb2RNNzlodjFoR2NDU0U5cTJlN2VkVFdiT2RlTXo1VWdfNU9JaFpTNEFMY0ozN040V2ZXTGpJb2tRQVF4a0lad09rWnlBNjY4WTdwa3R3RHhSUnpsN2pMXzRnQnhieXBXZ2tieEdv?oc=5) ｄメニューニュース
+○12月11日 [ゴルフ・喫煙・カジノ…次々と発覚する県議会の海外視察の実態 県でも不適切な事務処理 宿泊代などを航空券代に付け替え 福岡](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrdnVkdUtQY0lzN2xpVVVJcGVLNTJaWEU2eEtKZVZjQnhDT3cyemdvZFJ2bFVJNFNRTWdCS2dhSUNSQ01sNWp1VmdaVGVyNnZ5SzZrMTRoSnI5MktyTERUSjZVMA?oc=5) 福岡TNCニュース
 
 ○12月11日 [福岡県議3人が海外視察先の韓国でカジノ 1人は「ギャンブルした」「公費使っていない、適切だ」弁明議員も](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1cGh2NVFORS02UmR4WW1wS2RRVFp0c3RzUXZyZXlqakZTNEJ0SlV5RlA3WUhoaC1ERk5UVlVRbGhfVWNlcmRoT3Z4YjZNOXprc0Y0X3M1ejNodWhkQkdzNg?oc=5) TBS NEWS DIG
 
@@ -156,17 +120,17 @@
 
 ○12月15日 [Kangwon Land Eyes Wellness and Culture to Rival Osaka IR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJaZHJ5Z0Y4NEtzNXRaUkQyS3RaSzFOMFNKaWppWm16cEVpLU5rS3FnZG9RZ0I2bElEU1NoWFlpXzVUXzNOZ3RabnY5T1J5SU5yNDNtcWtBYWhOX0ZEa0VYcEJlYktSbG9ZcnhYejNUTlVqT0hSQnBGME43SUZ3Wnk4cFR0UEV4UTM2REp6RFRXbjRTS2cyNUYzcjN0WVV3RmdjcnVUWGF5c2M?oc=5) World Casino News
 
+○12月16日 [愛知IR誘致巡り反対派が公開質問状 事業者名の公表や依存症対策の調査求める（中京テレビＮＥＷＳ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE02UmdDallYOElLVF9xVC1YTkpyU0szQzRBMUNYaFVZa3NzZDVpWE80SGNULXZVaXE4RVdvaDdTQ1ZnZE9zWlB3VHBEMmtiOThveFBpMDJqYXM0c1NxWThqMmJ6b1pQeW56UnpJeEN3ajhweDBTOFRhTlhyWGJyMGs?oc=5) Yahoo!ニュース
+
 ○12月16日 [福岡・大任、旧産炭地が唐突なカジノ誘致 ドンなき県議会にくせ球か](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdC1wU3ptTnhWNmRmX2IyM0haLXVJSEN4LXBsSjJwY3V3VmxLUGRHZ2dPSHZnUllkT2Q0QjlzWVI3a2hxdGZ1OEpzZ1AxYXRLaExaVU1XNlpZaGxGcHBhREJodl9kTlp0U0U4eg?oc=5) 日本経済新聞
 
-○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Zckx0R1B1TVFYdm5aTUVYQVY4YUlSampKWFdud19aVUotNExOSXhkdmR6OEh2cS1ZWS1sSmJaX0h2NUJROHVzb0xOOUU0QTRfb3d4Ri1PNERScmNPaUhvaU1PYTBMa2JMdFVNTDViWdIBdEFVX3lxTE1RczNhV3F0ek94bjMyR2hvVkRCVU5ORTc3SzE4eUxNaFNwQ2x0OG00SzVwY0Y0ZE5vakl3aEEyOS1zeFpneWVFRENsV1pkSXdYeER0V2p6U2hhZlFoSEgzNXlrQTAzd3p0cjhlZ3RoWFpsQ3Zr?oc=5) ｄメニューニュース
+○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5YjFVVlJwNUROaXVLRndkMjRWcHlNbFoxdEhzenhIUFBEVGk5eDdxTWo2Z2ZKZzBpc1ZPQ2FOT3Bhc0NmaGo5Q25US19aNHc5ZXNVc3draw?oc=5) TBS NEWS DIG
 
 ○12月16日 [大任町のカジノIR構想 福岡県が見解「極めて困難」 文書で伝達へ（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRWW5rbC11QTVhcGlRd2ZNcDl3ejBkTXp3a18zQjQxa1dMZlcxMFpSMVdJTzRSOWdfUG93dGdqRVBtMTlWMGFHRE9nYm1OcVRTZzl3Nl9PVlRzdUFzWVd1d3A4SFNqZGtWTXFnazZyRTJ1Sldpc3B5SThKSklidVU?oc=5) Yahoo!ニュース
 
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xbzc4dVdJNjJlR25BM3l1Zm9xcU16XzNHZ3ZHS2JKckNmYTF0NFR2VXAwVldSdFZ3Q01BYUdXTzluUEE4bzdGUVBQZFJGRUZ0TWllbGhWZDZoZw?oc=5) TBS NEWS DIG
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TXVyM294RnZUMFRJa0U5MW95ME50Y3lDSmJVdDN5bmRYMmFQRkRSVkF3dEhTcTJVLUs3Zk1GeUFVTWpJakdXTE1QaGJ3d3k0RXg0U2k1ZE1PeldwUUVZ?oc=5) ライブドアニュース
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWTNVRVh0WWVRRXJmZGZ6VGRsb1VGNDZGV0JqMHJNSTNpd2YtQUhLVnB6b05WZ3htX0V6V2RxNEFyNWgySFd2VHhERVVRWFdmUVVtbGoyaTEzT1NUbXp6Szk3VEtGRnM?oc=5) TBS NEWS DIG
-
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TXVyM294RnZUMFRJa0U5MW95ME50Y3lDSmJVdDN5bmRYMmFQRkRSVkF3dEhTcTJVLUs3Zk1GeUFVTWpJakdXTE1QaGJ3d3k0RXg0U2k1ZE1PeldwUUVZ?oc=5) ライブドアニュース
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏（64）が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる（CBCテレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE50SW0xWXNNMjFETTRnZlZnaS1UdUxOT2szVHRQaDA2T1pib25RNHlXd0pHQ1FVbzROWlBiUnhhbGV6aXV2X2FFY2lUOUp3VjNEZGhwZEdfLXg2UjRNQXkza3ZmZTNPY2o2Q21JMzRBOHpmTERoUTY2dmQ0eHh3MXM?oc=5) Yahoo!ニュース
 
@@ -175,6 +139,8 @@
 ○12月16日 [7年前断念した北海道IR誘致再燃 苫小牧市中心に推進協議会発足も市民団体は撤回決議 2027年5月からの国申請へ賛否交錯](https://news.google.com/rss/articles/CBMif0FVX3lxTE1FMkVMRGV3SHE4WkZCcjV1SDdpamVhSVRET28xS05vb2wtNTZtQ19BMm5CNnNCN19CMmVBN0g4aFI0a2xaRjRaRGU5eWgteDYydTZDRk0tRi1DcWQ0ekZ2TEdVcHhYT0FfMDlPM1pHbDNlYzlHRFB6TVdiLXRYcmc?oc=5) Yahoo!ニュース
 
 ○12月17日 [北海道：申請期限１年切るＩＲ、曖昧路線で募る不満 「可能性追求」の知事に対し、推進派「工程明示を」：地域ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE11YUhZRHRwZzF1c2h4bThGd0FWRi1NZWZBR3I1eVlhakVWYXB0ckNjMDZGNlJ5RDVPeDJPZlpnSUlZWHU4dlFodEJiU0k1OXh3by01SC1KRlpjcllxZVpyV3NGQnFOUzNTN25rUGdhbmdERjY5?oc=5) 読売新聞
+
+○12月17日 [【行政・法人向け拡大】スパトレ、カジノ管理委員会事務局の職員向けに、業務に特化した講師派遣型の英語研修を提供](https://news.google.com/rss/articles/CBMie0FVX3lxTE5JUnRWVHZYMGdCaThLVUdreHZWSGc3UkdlT2M1ZmVrNVZXbkRIenBaQmVJNlJSclQtYTFJcVdEelFmQ0RzLXFtLUhSVkgwTU5GN2c4UGxwU25QZy1FdHRyN2ZxQnVmVjZPQ254MHBwSFpUd1FaOEswYWdzTQ?oc=5) 産経ニュース
 
 ○12月17日 [スパトレ、カジノ管理委員会事務局の英語研修を受託](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Qckg3SXZXdi1RbnV0UmNmcnktOXpUcWp4bWd0dkN6OWh2SUpqZTZkbFM1TWZpRF9RWF92SjFQeTFGZTAyU2Ew?oc=5) Dellows News
 
@@ -188,6 +154,18 @@
 
 ○12月21日 [3000人のカジノホームレスさまよう韓国【江原ランド】に潜入…元中毒者が日本人に訴える「切実な言葉」](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BeXNmVTBDYkxiY2xPNk1ONDBXeEhDeDVoUmQyX1BYS3pqOW10TnY0NWJDNm9QbUx3d29iZmM5ZFExak1mZ0hsLTJyREcweDdhYzRKQVN1S3VTWTNmdGRB?oc=5) ライブドアニュース
 
+○12月21日 [大阪･関西万博跡地に“巨大カジノ”が建築中 愛知でも進む誘致 5年で2億円使ったギャンブル依存症者からは心配の声も](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSUVvSzJzRkktdU5jdExBZXY2MlU0UzhsSkczdW03UTJ5YXNSN3NzRnVZdGFFbVdWeGVkRnh3eFI2aUt0LTVRUjAxd0RXNzd6dGZIYlQtTm9XOWs3MGU4?oc=5) TBS NEWS DIG
+
+○12月21日 [ＪＲ苫小牧駅再整備とＩＲ「実現に向け官民一体」 市と商議所、意見交わす](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RUXljbjVMdTI3NHItdzFROGRvTjRkalh1dmxfSllLdTJ3d1RGZWY2a1NFWDFXQmNtNVQ1dllnZjNNZklOTzhTU0gzNA?oc=5) 47NEWS
+
+○12月21日 [「市民の暮らしへの関心が薄い」万博・IR推進の裏で…大阪市の病院が新築6年で病棟閉鎖、4億円超の公費投入に専門家が苦言（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBNdWpwelYxZzVmMmQ3cnZiMU1kdDg1dk1HNEVoc09oNGhueXFvbDBtUk8zOVlGVTM3X25UcUstTGZNMnZXVEo2VW9FcE9iakFnOXFUYkExOTJwUVFoREpHYV9IUlEyTTM1elFDVTFPbzhtdHZzTlJQdjhpVkt1UXM?oc=5) Yahoo!ニュース
+
+○12月21日 [苫小牧駅前再整備やIR巡り意見交換 市と商議所が「経済会議」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE42N3JqYTQzeWZndWQ5STU5aHZIOHNuNzYyS0tiZjRCeU9oblFDS1UwdlVtQk9UaW9xVDk4SVFDV0hfdGgzc3B1Y3JKbl9QVndrS2p6VTNOdURub1ZkVUxZalRUSXc?oc=5) 北海道新聞デジタル
+
+○12月21日 [アミューズメントカジノ一斉立ち入り 違反107件確認 東京都内で店舗増加（FNNプライムオンライン（フジテレビ系））](https://news.google.com/rss/articles/CBMif0FVX3lxTFBCc1BEX3U3NTdtTUdDX1IxMzZwS2tsTF8zNXIxRGFVVHNnWmJQSnRFMTUyUjlSOGh1Y1JiTHo0Q1g2LW5idHI0SWpSQlQ1TV9PMGs0SUtWajNkWjFCbjFRdUJGOHFOekJVTlBnT05KWjZsNUNWYlJDV2oyUUVHb3c?oc=5) Yahoo!ニュース
+
+○12月22日 [日本語を貼り付けるだけで、IRの英訳がメールで届く「無料AI英訳」の提供を開始](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xVFFfOGV2ZnNyZG1oWmdZM3VFUXRhN21GZS1ScjJkMmJ2NURrdWJ0RjlFYUNZTXhxak51NkFrV0lwY3BNNktxUU8yWnZIcjlMQ0dMdmkwd0JFZ1dUMXR4ZUtVSEpxT0VqLWhJ?oc=5) 時事ドットコム
+
 【東京都知事（小池百合子）】
 
 ○12月18日　[知事の海外出張について](https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121815)
@@ -200,7 +178,7 @@
 
 【自民党東京都連（TOKYO自民党）】
 
-○12月15日　[〔選挙情報〕R9統一選（第3次公認・推薦決定）](https://www.tokyo-jimin.jp/2026/12/15/1-7/)
+該当データなし
 
 【都議会自民党】
 
