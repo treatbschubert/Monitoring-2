@@ -1,8 +1,10 @@
-更新日時: 2026年12月21日（月）10:21 JST
+更新日時: 2026年12月21日（月）10:33 JST
 
 【ニュース】
 
 ○12月17日 [拉致問題の解決目指す条例が成立 被害者家族も期待 都議会](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xNnczc0xsSDhEeEFRRHRaZHItbWdCR2tpeWp5NVQ4NVoyQlBBSVZHTG5lM2M2elBaZzBOVXEwSHkxTEpqS2RkVUFYNko0Sm5IbXJ0bWZSMGU0VWF1aHVUVG4xQkhXcjQ?oc=5) 朝日新聞
+
+○12月17日 [拉致問題の解決目指す条例が成立 被害者家族も期待 都議会 「東京都」](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSHhYaF9JZ0hKZzZPNVVjUkh6aUs4OFNBSWtyTTRtVEs3LU9OUmtnNEh6Rk1yRFBKekhOajRGcmlnTWY0N0MxWGN6TDEtNThMOVZMZTgtTkh2YjRZUUpURHlYUTNaZ2xkT1E2NDZB?oc=5) 朝日新聞
 
 ○12月17日 [「税の偏在是正」決着 高市首相が小池都知事に示した「バーター」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xQUg3V2dVb1lhc0RGU0ZldmVaRWNfVEZ3bkV4MFdNZ1h1MER3SjBwOVNZODdtblRBMlA2Mm5NQ3dFUEVjTHhiYmlsbDR2a1FWcDc3TFN6anp0bHBLa0Vlb3R1TWJVNmM?oc=5) 朝日新聞
 
@@ -76,17 +78,19 @@
 
 ○12月20日 [社説【税収の偏在是正】東京、地方が共栄する道を](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xUk9XTmQzNWloWExiR2o1WUJxUzZlM2lRTU5FUl90VmFWeS1UMGJpS2U4czZtSURlSklqZ2lqeXlHRzNBRFlwOGhQcExYSUk1V3FieEQ4UQ?oc=5) 北國新聞
 
+○12月20日 [【写真・画像】地方と東京、税収巡り溝 一極集中是正策、都知事は反対 - - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pRkVnZmpRT0xGZUlOU0tGbGowSEtXcnBZZE4zZlBZUUdyMVAydUgwTWx1Z3pBb3NMdmxiQVhYa0xfNmd4X1puTkxvcTVPTW5WMXFMb1ZORWEyTENzOUdhcWJOVkg?oc=5) 佐賀新聞
+
 【日本国内のIR（統合型リゾート）関連ニュース】
 
 ○12月7日 [2030年IR開業を見据えた観光の変化とAI活用の可能性～“次の大阪”から考える地域のこれから～](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44eG5ITDF4NDB3OEkyTkdvOEpXU1FmNkV0SGRLT1FHc1FWYlNRRXM4QUd4RUZ1QjVKQnBlSWVuYzdzcUN2RVFweGh3ZEFWampVTGtRV0FHcWpxUjh5?oc=5) 愛媛新聞
 
 ○12月8日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JN21nSmhDODk3M2NUNFR5TVVsLUNLWExCM3pwZHFHb1ZFaTh2ZVo5SzNlS1RXNVNYUlpjdVVwMTF2WTNtVDNfQTRCaVd6QQ?oc=5) 静岡新聞DIGITAL
 
+○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSXBhS0hEQWxYS2EtM2lNYmoyUTBfNldsX3BWR01Qa1llQ2VMcFR5d1l2aTJGQ0RHcE5NaUZ6TW1BR2tkdWhoMWdjVDNacFNlWF9TYmoyUkFUUQ?oc=5) 中国新聞デジタル
+
 ○12月8日 [大阪観光局支援の「KLP塾」で若者が成長 「観光する側」から「価値をつくる側」へ 大阪IRを見据えて人材育成](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1TWTJiRnAyUkhxclFTaGZBbE1udzhDQm43SXlCbEhvbmZVTzRKYzZSbm1ubTJwY0VkREZGdVdZdmNyWjB6N0dMUmV5ZmhycjB5S3dXaExOYWRLV2JmeWRfdV81LVVJYmlaeEFWb0ZKc1RnWllHa2hFcGVkRTVMcXJxWU1kbWFU?oc=5) Yahoo!ニュース
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WmhrQ2pVYk5hcjZiekJRZ0cwOHRsbWlENHNfSmxaQTF2YllDR3RLRnRZc2FQNkd1RU55Nm5USzRQSy1tZTNXSjFPUjM2OFUtMGxXQ2xxQU9MQQ?oc=5) 北海道新聞デジタル
-
-○12月8日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DMmxORHJ4WUEySEdGdmVza2NlckxLOTBVaWJxNUNrQ05LOEpsU21MZU9UTXRXclp1ekpKUEhqRUFjSkdadHhVd0RHenJoRmlhNndPYUdRQmRBNV9zYmg1ZXdRd2I?oc=5) 埼玉新聞
 
 ○12月8日 [愛知県が検討するIR誘致 「県民意志を直接確認する機会を」反対する市民団体が大村知事に質問状（テレビ愛知）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hUWdvMDRKa1NNOWN2dG1vZkdZbW41T0Fja01CQW9GaEdmUV90WWlqWDJCb0M4dmdxdFA5WktlbnVqTVREdTFkdThXNldLY1NKVzVzemlhSVQ5eTlTN3VPQS1zV1VkSjE1TTAxVjVOMW54NHZSUmZrUXdMdUYwS1k?oc=5) Yahoo!ニュース
 
@@ -162,7 +166,7 @@
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWTNVRVh0WWVRRXJmZGZ6VGRsb1VGNDZGV0JqMHJNSTNpd2YtQUhLVnB6b05WZ3htX0V6V2RxNEFyNWgySFd2VHhERVVRWFdmUVVtbGoyaTEzT1NUbXp6Szk3VEtGRnM?oc=5) TBS NEWS DIG
 
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMidEFVX3lxTE41N3RoZkdjSzFmdGstajl4TXdJLUlnQi03T2xQb3VhUDgxcF9LeTVVUzFJbkNXZkMzLVBUWVlfcVM1OFNjSmktbFZqOC1yNmtjLXZxVEh1d3RjVjY0dUQzVVlNWXZyOFdxVnlTWDRYN0FUNmZx0gF6QVVfeXFMTWJhTjhuSUFZMHhnY19icVhtTlMzNEtWUktySXlFeVFCdXNUYnVHUHJ0c0U2YXpKRkJqMlBnMDN2RDZYTF9UYVdFYlM3MTNrVVE1U2JGNmU5VllPQW1hWjRnWC1SbVEwRVdzTnR5OW9HQlRqUER2aXdCUHc?oc=5) ｄメニューニュース
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TXVyM294RnZUMFRJa0U5MW95ME50Y3lDSmJVdDN5bmRYMmFQRkRSVkF3dEhTcTJVLUs3Zk1GeUFVTWpJakdXTE1QaGJ3d3k0RXg0U2k1ZE1PeldwUUVZ?oc=5) ライブドアニュース
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏（64）が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる（CBCテレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE50SW0xWXNNMjFETTRnZlZnaS1UdUxOT2szVHRQaDA2T1pib25RNHlXd0pHQ1FVbzROWlBiUnhhbGV6aXV2X2FFY2lUOUp3VjNEZGhwZEdfLXg2UjRNQXkza3ZmZTNPY2o2Q21JMzRBOHpmTERoUTY2dmQ0eHh3MXM?oc=5) Yahoo!ニュース
 
