@@ -1,4 +1,4 @@
-更新日時: 2026年12月22日（火）04:36 JST
+更新日時: 2026年12月22日（火）04:50 JST
 
 【ニュース】
 
@@ -64,7 +64,13 @@
 
 ○12月8日 [愛知IR誘致の賛否、住民投票を 市民団体、大村知事に質問状 (共同通信)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYi1pTVBzZXlUQUkxRVhPd2VGX2d6UWRKa0hsSnVBRGY1MG1wdFRUNm5RUDlhQ0FuRExiV1RvZ0VRalVHTGhDME1xMnE3Qk01V1RXWGo4Nk1tRl9hZ0lwMGN6SXlaWHJDYXZkNTZRY3AwSHV5Y2V5Y0hjX0xSeEppYWRLb1VPNW9QMmdLQU13?oc=5) Yahoo!ニュース
 
+○12月8日 [愛知IR誘致巡り反対派が公開質問状 事業者名の公表や依存症対策の調査求める](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTZwNEtGR3BYSnhESUtvY1hVVXJXdHZVbXlLbEluQWh4dlF1SEpOWmFaaFdUTnJ3c2J1alRCY0c4X1p5SkZJR3hfTE44UnA2SkFhRURQM0R4R1kxbXlOa09jem5rb1VqS3BzVko1bFRhVWxwTVNsUTJDMm9sdnZJc0V1RnRBZVU?oc=5) 日テレNEWS NNN
+
 ○12月8日 [カジノを含むIR誘致…反対する団体が大村愛知県知事宛てに公開質問状を提出「利用していく人間を不幸に」](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2TW1GXzhjcHJhR3RmajVnM2VTM1UyMS1fZ0gyQ1lvRTdaTDRQQ25BWWJpbVZnS3FmRm9JY0hkVHhra3JXcVRjQnFsRUo3Zw?oc=5) FNNプライムオンライン
+
+○12月9日 [愛知IR誘致巡り反対派が公開質問状 事業者名の公表や依存症対策の ...](https://news.yahoo.co.jp/articles/27a97a1cdb93c7b78e278d62cbbd2ccd6ceea86b) Yahoo!ニュース
+
+○12月9日 [IR誘致、愛知県知事に公開質問状…弁護士ら団体 「情報公開など不 ...](https://www.yomiuri.co.jp/local/chubu/news/20261209-GYTNT00027/) 読売新聞
 
 ○12月9日 [愛知：ＩＲ誘致知事に公開質問状 弁護士ら団体 「情報公開など不十分」 ：地域ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUlpPWDJrS1M4d1BDaHNQWnN5eF9aS2FEY29uVDhTU2RPbVF3NWFRVjVrcm80bkRKUEdVSlRUYVhWbWJJdGx0ekdJQ2hwNDNTb2xvSnE1bllQaWFtdjZmRmFpOXZYOFRZV2h2UU56RV8?oc=5) 読売新聞
 
@@ -119,8 +125,6 @@
 ○12月14日 [「底無し沼ですね」「反省もしない」視察中にカジノへ…福岡県議の海外視察問題に新事実 玉川徹さん「遊びに行くために視察使ってる」（中日スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5fVFlvVlRLSjRtdEx3MjZxRVBoa0Y0UTJGZVZaWENQaUF6VWIzWjNHV2ZJVDBXcGZ5ZjE5M002RlJfUm9BdHgzalEwV0VxeEtYZTdwdXd6WG9YeUZSc0RfQXFwRkNUeFJsRGFCVlNWY1ZuQzBaZUtrVXBEZmhpUkE?oc=5) Yahoo!ニュース
 
 ○12月15日 [Kangwon Land Eyes Wellness and Culture to Rival Osaka IR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJaZHJ5Z0Y4NEtzNXRaUkQyS3RaSzFOMFNKaWppWm16cEVpLU5rS3FnZG9RZ0I2bElEU1NoWFlpXzVUXzNOZ3RabnY5T1J5SU5yNDNtcWtBYWhOX0ZEa0VYcEJlYktSbG9ZcnhYejNUTlVqT0hSQnBGME43SUZ3Wnk4cFR0UEV4UTM2REp6RFRXbjRTS2cyNUYzcjN0WVV3RmdjcnVUWGF5c2M?oc=5) World Casino News
-
-○12月16日 [愛知IR誘致巡り反対派が公開質問状 事業者名の公表や依存症対策の調査求める（中京テレビＮＥＷＳ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE02UmdDallYOElLVF9xVC1YTkpyU0szQzRBMUNYaFVZa3NzZDVpWE80SGNULXZVaXE4RVdvaDdTQ1ZnZE9zWlB3VHBEMmtiOThveFBpMDJqYXM0c1NxWThqMmJ6b1pQeW56UnpJeEN3ajhweDBTOFRhTlhyWGJyMGs?oc=5) Yahoo!ニュース
 
 ○12月16日 [福岡・大任、旧産炭地が唐突なカジノ誘致 ドンなき県議会にくせ球か](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdC1wU3ptTnhWNmRmX2IyM0haLXVJSEN4LXBsSjJwY3V3VmxLUGRHZ2dPSHZnUllkT2Q0QjlzWVI3a2hxdGZ1OEpzZ1AxYXRLaExaVU1XNlpZaGxGcHBhREJodl9kTlp0U0U4eg?oc=5) 日本経済新聞
 
