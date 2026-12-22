@@ -1,4 +1,4 @@
-更新日時: 2026年12月23日（水）02:35 JST
+更新日時: 2026年12月23日（水）02:39 JST
 
 【ニュース】
 
@@ -85,8 +85,6 @@
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWTNVRVh0WWVRRXJmZGZ6VGRsb1VGNDZGV0JqMHJNSTNpd2YtQUhLVnB6b05WZ3htX0V6V2RxNEFyNWgySFd2VHhERVVRWFdmUVVtbGoyaTEzT1NUbXp6Szk3VEtGRnM?oc=5) TBS NEWS DIG
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mYVVwQzJJLTZ2elpWcWRPc2VySnM0c2N2VVFyTzdqMDg5LVJxaWFPcGVMTWVBQU9WenVCekJMQ0ZOcE1IMjZfT2UwR1gxNnpndnhZN2g4Q2ZqUGdVR0E?oc=5) ライブドアニュース
-
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xbzc4dVdJNjJlR25BM3l1Zm9xcU16XzNHZ3ZHS2JKckNmYTF0NFR2VXAwVldSdFZ3Q01BYUdXTzluUEE4bzdGUVBQZFJGRUZ0TWllbGhWZDZoZw?oc=5) TBS NEWS DIG
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏（64）が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる（CBCテレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE50SW0xWXNNMjFETTRnZlZnaS1UdUxOT2szVHRQaDA2T1pib25RNHlXd0pHQ1FVbzROWlBiUnhhbGV6aXV2X2FFY2lUOUp3VjNEZGhwZEdfLXg2UjRNQXkza3ZmZTNPY2o2Q21JMzRBOHpmTERoUTY2dmQ0eHh3MXM?oc=5) Yahoo!ニュース
 
