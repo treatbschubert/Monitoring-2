@@ -1,8 +1,10 @@
-更新日時: 2026年12月25日（金）01:55 JST
+更新日時: 2026年12月25日（金）02:19 JST
 
 【ニュース】
 
 ○12月21日 [都議会各会派、小池都知事に27年度予算の要望 福祉や住宅政策で](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zR0duZFRZa1BzTjRXOV96VGVwX0ppcWlaWXNEQTNLSFF1aVZQX1VqSDBsSV8zVEh3SVBzdTZRT3FQWXprc1AweGE1YXlQd09hQ1pLcHlRLWVPSzF1Um50blJKV1VKcnJ5elhVdA?oc=5) 日本経済新聞
+
+○12月22日 [都の来年度予算 都議会各会派が要望 福祉、教育、物価対策、生活支援など](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkQmxETnNjM2g4WTg5V0pJT1J4Q0NVQ2hkbTBrWmN0UkJtc3dUZUtCLUJIdG4tR0UyWW5CSS05MV9NRWRtYjNMWFQ0MjlPci1VUG1V?oc=5) 東京新聞
 
 ○12月22日 [小池百合子知事「かの国」発言 問題は属性への悪意感じさせる「差別的言動」〈都政ウオッチ〉](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kOXRsenBVMEhiNE9CZTRCM2xHcTNiWTg0SGtJTDZpUWZaajBDY2JDUmZCbWZVOGdZVlo4VkJxeTZMSjFyMmZXUHpQQjRaZXQya3Fz?oc=5) 東京新聞
 
@@ -20,9 +22,13 @@
 
 ○12月23日 [大学定員「東京のせいにしないで」 規制撤廃、改めて主張―小池都知事](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkE2WEh6MDhYcEtUXzZmdUdjemEzY2sxdWZJdGhyU05LM2M0Z25jSV9FcWg2Vmx5TDduSEw4TXlCOHpqb1A5dllqUWhxWDdHOHNpSmRtUmhKbFVYWTV4RTFYTGRUR0ZOaHBtWUxxWWZQVXVnbzBNZkJOajVyT0lSTDdn?oc=5) 時事ドットコム
 
+○12月24日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
+
 ○12月24日 [台東学童都知事杯 池雪ジュニアストロング サヨナラＶ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4S2N0OVVXVGtaMC1Sdi1QLWpLVUNPNzFtM3R5bjVmYzJRVmRoN1ZobFM3WEljOUxUWDg1bmM1d3pxdFhkX1hMb0ZrMjFyalVZSThj?oc=5) 東京新聞
 
 ○12月24日 [神戸市長、東京と地方との財政格差巡り「固定資産税でも偏在是正を」 指定都市市長会で問題提起へ](https://news.google.com/rss/articles/CBMiakFVX3lxTE80TlVfVUkyMVhJTWxoRVBJSmdPeENMbnB1VndGM2hvdXQ3UWg5VVpkaHJNUUhjR3NtS1hqNk1LTVFRZ25jSEJWWm1lRTFmNHhFcWstYWZ5QUJaR3Rub29ockc1RWV4d3FoaWc?oc=5) 神戸新聞
+
+○12月25日 [みんなの広場：小池都知事の発言は軽率＝無職・二宮力・65](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUWY5cG8xaWRKUzFicDlKai1EbHlsX2FqdnBXWnY5VGJQVjFaVWVkVGwxMmdpYWxWb3N2Rms3bjl0aVN3ZWtGSzlPZFlnZlRRbHh4NkdmTm9QWkktbzhEOUs2eDVqMjZs?oc=5) 毎日新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
@@ -62,15 +68,17 @@
 
 ○12月11日 [ゴルフ・喫煙・カジノ…次々と発覚する県議会の海外視察の実態 県でも不適切な事務処理 宿泊代などを航空券代に付け替え 福岡 (TNCテレビ西日本)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUd1ajBmZUdzSmpVSVNjcF9MVDVqYm0xZW9lOTE5cGFFY0FBSkFFNHhvcFN0R2piYktOZFNqQnNpVkJtZGR6aEVta0M5bjNleUxUSF9HUDBMVGZDWHdBQlJ0a2RfcGR1amo3OFdYM2ZnamRVczJPNE1MdWlmTG54alFCeENFTmgtZGx1SkhR?oc=5) Yahoo!ニュース
 
-○12月12日 [遊びと視察「両方です」…福岡県議3人が韓国視察中にカジノ訪問 2人は飲酒後で入場できず「行ったことは適切」との説明も](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWkRzX1hkVTU1LXhOaGxQUExrVjV2RnR5MHZpUi1yOHNLckRlT0g4NE1Va0xTaTNocGFnWGp0QmlQY2IxX3BFeTNFZXNlMGRjM2x3TktTUGR6ZERyZ3NzdVhLeGYtdHFEdUJWcFVsaUEtUlpHZDF1bU8zN0IxeERXTlQ1X1Z4MFIwVEVwU1Z3?oc=5) Yahoo!ニュース
-
 ○12月12日 [福岡 韓国への視察 県議がカジノ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DTFVMajVIbV9La0xrTEpMUDhicXBmM0lxbVRjU0ktTmhHaDFwMUlCMUIzWE5Vc3lSZ3RibGtGVHFFQjhaalM2YmxKTm90UWZ0OE84U2x0dlVMZw?oc=5) 北海道新聞デジタル
+
+○12月12日 [遊びと視察「両方です」…福岡県議3人が韓国視察中にカジノ訪問 2人は飲酒後で入場できず「行ったことは適切」との説明も](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WTU5kV0VGWFMtYkhnT3A2MFhVUExUOGprSGpPVml4Mi1EOVZERjZ6RU9zMHlmTlJEZXBDQ2cxZkt2dzBUa2J3S0p4WE9KQQ?oc=5) FNNプライムオンライン
 
 ○12月13日 [福岡県議会の韓国視察、川端耕一議員がカジノ「少しだけした」…訪問目的は遊興と視察「両方だ」：地域ニュース](https://news.google.com/rss/articles/CBMickFVX3lxTE9iVnFLTHVJeUNld0N1V0dEalhFX3RCdVM0YzdxZmc5UmVaYWs0aGloLW5yc0U2aUhBWEMyVWZJN0REdzlJSHZkT1JiXzVMbVlWYThoUTVKNUluUkJBZTlhRkx0XzVlVmhfc0FWUnpUYldwUQ?oc=5) 読売新聞
 
 ○12月14日 [「底無し沼ですね」「反省もしない」視察中にカジノへ…福岡県議の海外視察問題に新事実 玉川徹さん「遊びに行くために視察使ってる」](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jazNvYU5GVlIxNi15QmtyU0k0T1JrV000dGJ2aWpCYXlLR2hmN0hBbkE0eVlPRUhWdFJKb1QySm9qczZ5eXVGbGpzakV5MHM0M3h6ag?oc=5) 中日新聞Web
 
 ○12月15日 [Kangwon Land Eyes Wellness and Culture to Rival Osaka IR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJaZHJ5Z0Y4NEtzNXRaUkQyS3RaSzFOMFNKaWppWm16cEVpLU5rS3FnZG9RZ0I2bElEU1NoWFlpXzVUXzNOZ3RabnY5T1J5SU5yNDNtcWtBYWhOX0ZEa0VYcEJlYktSbG9ZcnhYejNUTlVqT0hSQnBGME43SUZ3Wnk4cFR0UEV4UTM2REp6RFRXbjRTS2cyNUYzcjN0WVV3RmdjcnVUWGF5c2M?oc=5) World Casino News
+
+○12月16日 [大任町のカジノIR構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.yahoo.co.jp/articles/59cca53d1132c052441bdabd198677b11ad0c494) Yahoo!ニュース
 
 ○12月16日 [7年前断念した北海道IR誘致再燃 苫小牧市中心に推進協議会発足も市民団体は撤回決議 2027年5月からの国申請へ賛否交錯](https://news.google.com/rss/articles/CBMif0FVX3lxTE1FMkVMRGV3SHE4WkZCcjV1SDdpamVhSVRET28xS05vb2wtNTZtQ19BMm5CNnNCN19CMmVBN0g4aFI0a2xaRjRaRGU5eWgteDYydTZDRk0tRi1DcWQ0ekZ2TEdVcHhYT0FfMDlPM1pHbDNlYzlHRFB6TVdiLXRYcmc?oc=5) Yahoo!ニュース
 
@@ -95,6 +103,8 @@
 ○12月17日 [Japan’s Fukuoka hardens stance against supporting Ōtō town in 2027 IR application round](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0R6cHhTVi1FZTd5VWlrcnJsemM5MW5KLTlKM3VOWXhDcjNjY3M2a0pqejhERU51bmdfOC1pQVEyRzRnZnpIVDJkUnpCR2VHRW42dUYtb2daMjJFa2FLMGRlYjJmSEhqUmJjV2czMTB1LTh2dkREcHRZRkR6akctUUJDVGhzV1JtN0VzN21IWnhlRmdsTGZRbUEtdW5HMUxpWDIxUkNDY2NFQnZncWw4?oc=5) GGRAsia
 
 ○12月17日 [Fukuoka Calls Ōtō IR Deadline Extremely Difficult to Meet](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0FFYms1cjR5Um42aGdSbUJib2gtUVA0OFp3NjRTTFNlbGoxUzI3ci1QVnNEMVROcV92SUxnYU0yd1Y2bTlqR0Z5aU5TUWw5d011a3lHRFU3WGdOenRNNGRWUHpnVzFxM0RvN0VJeHBvNDNaYXc4RnJlSXRhMy1hOXlSalNGb1hfaVlaZF9DZWtMQnZkQVN0d3plb3RHWlQtX3c?oc=5) World Casino News
+
+○12月18日 [長崎と大阪のIR計画の概要 - 長崎IR、審査結果いつ出る？ 県担当者 ...](https://www.nishinippon.co.jp/image/578947/) 西日本新聞
 
 ○12月20日 [これが大阪IRの未来図なのか？韓国で唯一「韓国人が入れるカジノ」江原ランドで見た生々しい光景](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTHFFREctd3hPRU5YUExZMWFyMXhvZzRhOHBuOEphYk0xZ0lhTk5jc2F1Yy0xQXBaanRoc0xVVGtmWVV2eTFWYTJYcXVnWGZ2WS1WQThkWVJEYTZfOFFn?oc=5) ライブドアニュース
 
