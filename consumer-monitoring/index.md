@@ -1,4 +1,4 @@
-更新日時: 2026年12月26日（土）02:15 JST
+更新日時: 2026年12月26日（土）02:22 JST
 
 【ニュース】
 
@@ -8,11 +8,17 @@
 
 ○12月22日 [［社説］税収の偏在是正 国は地方と東京の溝深めぬ抜本改革を](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBZG5YWkg0ZjRMYkRPbTAzcDZhYmxkc3duZEtBZG9jTGpZbDc4X1BUNFJIalRSN01JY1Q3T3lPSUV4UlVpY0ZSMnFZcmczVEtMLW9sdXVKSEdDU0FNR0lsM2lyVXlYc0JmTWs4ag?oc=5) 日本経済新聞
 
+○12月23日 [『銀河の一票』最終回、都知事選の結末＆“告発の手紙”の真相明らかに【あらすじ】](https://news.google.com/rss/articles/CBMidEFVX3lxTFBnVFlESHpxNTFVLTc5LVNMRl9xR2UtYnJLS3RmVHFLaTZOVnU3UTBER3c3REdtZnhqZUJCNXV1ZEFGNDlwSTcxWVc0MWpXMDR5eW5DNWRRYV9qTXBMQ0p3NXhiSVVkZzd6dU1HdURzVVp6MWky?oc=5) 山陽新聞
+
+○12月23日 [「都知事に」の声も…選挙で圧勝の森沢恭子・品川区長が語った将来像 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sM0JvbHFwT3UxbENtM3pIdU9vbFZTZFk1Y19OeDktaVM2Zkh4VEJfOWFfLV8zVXY0X2VXNmxsd3YxcUlSVWtHamc0Y3czd1phcXNmSW5HdXJkMmZubDhrSGFhQWw3QTQ?oc=5) 朝日新聞
+
 ○12月23日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5hRXlES1FKcFREZ0FJcG5Eb3NyWm91bk1kbkNYRmdMdDRldGxmT3oxZjNHNGNpZzVfMmVNcTZIeFg0aGFiRHdCd1hzcUZTWEIzWktERDhnc1VFVjhJX1R3cHBneEt0RVdXdEdZMGFlTnVKRzJIbEFr?oc=5) 山陽新聞
 
 ○12月23日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
 
 ○12月24日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
+
+○12月24日 [台東学童都知事杯 池雪ジュニアストロング サヨナラＶ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4S2N0OVVXVGtaMC1Sdi1QLWpLVUNPNzFtM3R5bjVmYzJRVmRoN1ZobFM3WEljOUxUWDg1bmM1d3pxdFhkX1hMb0ZrMjFyalVZSThj?oc=5) 東京新聞
 
 ○12月24日 [神戸市長、東京と地方との財政格差巡り「固定資産税でも偏在是正を」 指定都市市長会で問題提起へ](https://news.google.com/rss/articles/CBMiakFVX3lxTE80TlVfVUkyMVhJTWxoRVBJSmdPeENMbnB1VndGM2hvdXQ3UWg5VVpkaHJNUUhjR3NtS1hqNk1LTVFRZ25jSEJWWm1lRTFmNHhFcWstYWZ5QUJaR3Rub29ockc1RWV4d3FoaWc?oc=5) 神戸新聞
 
@@ -56,13 +62,19 @@
 
 ○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5YjFVVlJwNUROaXVLRndkMjRWcHlNbFoxdEhzenhIUFBEVGk5eDdxTWo2Z2ZKZzBpc1ZPQ2FOT3Bhc0NmaGo5Q25US19aNHc5ZXNVc3draw?oc=5) TBS NEWS DIG
 
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWTNVRVh0WWVRRXJmZGZ6VGRsb1VGNDZGV0JqMHJNSTNpd2YtQUhLVnB6b05WZ3htX0V6V2RxNEFyNWgySFd2VHhERVVRWFdmUVVtbGoyaTEzT1NUbXp6Szk3VEtGRnM?oc=5) TBS NEWS DIG
+
 ○12月16日 [福岡・大任、旧産炭地が唐突なカジノ誘致 ドンなき県議会にくせ球か](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdC1wU3ptTnhWNmRmX2IyM0haLXVJSEN4LXBsSjJwY3V3VmxLUGRHZ2dPSHZnUllkT2Q0QjlzWVI3a2hxdGZ1OEpzZ1AxYXRLaExaVU1XNlpZaGxGcHBhREJodl9kTlp0U0U4eg?oc=5) 日本経済新聞
 
 ○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ | 福岡のニュース｜RKB NEWS｜RKB毎日放送 (1ページ)](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lamNnZFQwYlBNQUhCM3hpWGF4QjIwMG5qZTVrRm85dXhJZ01ZTUYwbWJ2OEFveE50Q0t2TExkSEQ3aG1QSmxhMXR0VHdsb1M1UnRqVy1FU2F5MTFzLTdLdXU0S2w4N0U?oc=5) TBS NEWS DIG
 
 ○12月16日 [大任町のカジノIR構想 福岡県が見解「極めて困難」 文書で伝達へ（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRWW5rbC11QTVhcGlRd2ZNcDl3ejBkTXp3a18zQjQxa1dMZlcxMFpSMVdJTzRSOWdfUG93dGdqRVBtMTlWMGFHRE9nYm1OcVRTZzl3Nl9PVlRzdUFzWVd1d3A4SFNqZGtWTXFnazZyRTJ1Sldpc3B5SThKSklidVU?oc=5) Yahoo!ニュース
 
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TXVyM294RnZUMFRJa0U5MW95ME50Y3lDSmJVdDN5bmRYMmFQRkRSVkF3dEhTcTJVLUs3Zk1GeUFVTWpJakdXTE1QaGJ3d3k0RXg0U2k1ZE1PeldwUUVZ?oc=5) ライブドアニュース
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xbzc4dVdJNjJlR25BM3l1Zm9xcU16XzNHZ3ZHS2JKckNmYTF0NFR2VXAwVldSdFZ3Q01BYUdXTzluUEE4bzdGUVBQZFJGRUZ0TWllbGhWZDZoZw?oc=5) TBS NEWS DIG
+
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏（64）が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる（CBCテレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE50SW0xWXNNMjFETTRnZlZnaS1UdUxOT2szVHRQaDA2T1pib25RNHlXd0pHQ1FVbzROWlBiUnhhbGV6aXV2X2FFY2lUOUp3VjNEZGhwZEdfLXg2UjRNQXkza3ZmZTNPY2o2Q21JMzRBOHpmTERoUTY2dmQ0eHh3MXM?oc=5) Yahoo!ニュース
+
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UkJ5Y1RTbk9sLWdJYjVwaHF1bnplZkY0NDFxMmFMNFRuLXA3MXFZVV9RREpXVGxiU2tUZVZoeXFPQldlQzVTMXVuT1Z5ajVYSnVUS1I0VDh4NVBoa05B?oc=5) TBS NEWS DIG
 
 ○12月17日 [北海道：申請期限１年切るＩＲ、曖昧路線で募る不満 「可能性追求」の知事に対し、推進派「工程明示を」：地域ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE11YUhZRHRwZzF1c2h4bThGd0FWRi1NZWZBR3I1eVlhakVWYXB0ckNjMDZGNlJ5RDVPeDJPZlpnSUlZWHU4dlFodEJiU0k1OXh3by01SC1KRlpjcllxZVpyV3NGQnFOUzNTN25rUGdhbmdERjY5?oc=5) 読売新聞
 
@@ -110,8 +122,6 @@
 
 ○12月25日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wcm56clBFV0hYMlU4cWdWNHBkT2xURWF0bGRNbWZFSGpDT0N0UkNBVUVGa2pSZUt3SjlTQXhhbFg4OUJfbzdzZHdPaTYxS25lekE?oc=5) 山陽新聞
 
-○12月25日 [福岡・大任町のIR誘致 県が国に申請せず「どういう形で考えても ...](https://news.yahoo.co.jp/articles/60a637d3999e3fe3e679d9816c11b1b88617efb1) Yahoo!ニュース
-
 ○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPbmJQWG9CdFNHQzNtclUwaGIwM09hamVBam5yRVJTUk01S2hCcUt0ZC1aV19wSlZvTWlkTmN1eC11a3F5UnFTZG5jcVZiSWtCQl9ocEF6Q3U1aGJpcHZnaURSNG9CZms?oc=5) 朝日新聞
 
 ○12月25日 [大任町が目指す「IR」誘致で福岡県「スケジュール的に極めて困難」国への申請を行わず](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVXlYYS1jZUhwQ0dSQ1JaVUlKc0tYS1pRS21ydmlGcFJHTktjaG5TSXdSeEdEeU1qNkE2YjZlTWpMTmsyN2VlTzBFaDFzVEUtS24xZXlqaDNmbHhPUnpWVG9sUmFhcDg1RXkxR1JuQmXSAXZBVV95cUxOMk1ka25Iajlkd2IxcGMzS25PXzhNQUhjQTJhUnVpLWNJWHBUM2wzdVFoWG9lMXhXTzJhZTBwb0liLVpEbHhCVmFYTkJudzIzVVZmYzB4MGZ6TTJsX2liWUV4V0t1NldWbnJKc0dTSERqVUdma2t3?oc=5) ｄメニューニュース
@@ -156,7 +166,9 @@
 
 【東京都知事（小池百合子）】
 
-該当データなし
+○12月25日　[小池知事記者会見（2026年12月25日）](https://www.metro.tokyo.lg.jp/governor/kishakaiken/2026/12/25)
+
+○12月18日　[小池知事記者会見（2026年12月18日）](https://www.metro.tokyo.lg.jp/governor/kishakaiken/2026/12/18)
 
 【東京都議会】
 
