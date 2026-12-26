@@ -1,14 +1,14 @@
-更新日時: 2026年12月26日（土）11:25 JST
+更新日時: 2026年12月26日（土）11:38 JST
 
 【ニュース】
 
 ○12月22日 [［社説］税収の偏在是正 国は地方と東京の溝深めぬ抜本改革を](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBZG5YWkg0ZjRMYkRPbTAzcDZhYmxkc3duZEtBZG9jTGpZbDc4X1BUNFJIalRSN01JY1Q3T3lPSUV4UlVpY0ZSMnFZcmczVEtMLW9sdXVKSEdDU0FNR0lsM2lyVXlYc0JmTWs4ag?oc=5) 日本経済新聞
 
-○12月23日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4waHJLZW13U05NUWdkeDFzdTZvQWNzUEV1b0o5c2NWSUlCYmNJNHpaWmhBYnlnX0ppMll2Q3lPcTh0M1dpWHdnWHN4dFZibnA0RU50Tm1wMGlmSzg2ZVE?oc=5) 山陽新聞
-
 ○12月23日 [『銀河の一票』最終回、都知事選の結末＆“告発の手紙”の真相明らかに【あらすじ】](https://news.google.com/rss/articles/CBMidEFVX3lxTFBnVFlESHpxNTFVLTc5LVNMRl9xR2UtYnJLS3RmVHFLaTZOVnU3UTBER3c3REdtZnhqZUJCNXV1ZEFGNDlwSTcxWVc0MWpXMDR5eW5DNWRRYV9qTXBMQ0p3NXhiSVVkZzd6dU1HdURzVVp6MWky?oc=5) 山陽新聞
 
 ○12月23日 [「都知事に」の声も…選挙で圧勝の森沢恭子・品川区長が語った将来像 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sM0JvbHFwT3UxbENtM3pIdU9vbFZTZFk1Y19OeDktaVM2Zkh4VEJfOWFfLV8zVXY0X2VXNmxsd3YxcUlSVWtHamc0Y3czd1phcXNmSW5HdXJkMmZubDhrSGFhQWw3QTQ?oc=5) 朝日新聞
+
+○12月23日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5hRXlES1FKcFREZ0FJcG5Eb3NyWm91bk1kbkNYRmdMdDRldGxmT3oxZjNHNGNpZzVfMmVNcTZIeFg0aGFiRHdCd1hzcUZTWEIzWktERDhnc1VFVjhJX1R3cHBneEt0RVdXdEdZMGFlTnVKRzJIbEFr?oc=5) 山陽新聞
 
 ○12月23日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
 
@@ -19,6 +19,8 @@
 ○12月24日 [神戸市長、東京と地方との財政格差巡り「固定資産税でも偏在是正を」 指定都市市長会で問題提起へ](https://news.google.com/rss/articles/CBMiakFVX3lxTE80TlVfVUkyMVhJTWxoRVBJSmdPeENMbnB1VndGM2hvdXQ3UWg5VVpkaHJNUUhjR3NtS1hqNk1LTVFRZ25jSEJWWm1lRTFmNHhFcWstYWZ5QUJaR3Rub29ockc1RWV4d3FoaWc?oc=5) 神戸新聞
 
 ○12月25日 [みんなの広場：小池都知事の発言は軽率＝無職・二宮力・65](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUWY5cG8xaWRKUzFicDlKai1EbHlsX2FqdnBXWnY5VGJQVjFaVWVkVGwxMmdpYWxWb3N2Rms3bjl0aVN3ZWtGSzlPZFlnZlRRbHh4NkdmTm9QWkktbzhEOUs2eDVqMjZs?oc=5) 毎日新聞
+
+○12月25日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMidEFVX3lxTE8yRDcybGktZldPWGs5RF8wdVp0T3ZYZ1Ryd0NENWQyYmNuNm5xVHd1Z3RtVXNnMzJKTDM1NnM0d1Y2bVlPOHZvX1BoRnRCM08tczVDR3lqMGhQa1pSN0xXQnA3WVNuSGVqRnRLblFsMEVUX0hQ?oc=5) 山陽新聞
 
 ○12月25日 [小池百合子知事に「東京の課題」尋ねたら…AI巡る米中との差に言及 国策の「罰ゲーム」指摘も](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45UUJkN2d0bHFNbl8tWl9DNXJxQ1hWVjRMNFdfNWtua3h5emhUSVZTV2pkQW5YOHJaTW80QS1nZWYyN0RRX2NHZWZNbjFlUmhZVFc4?oc=5) 東京新聞
 
@@ -35,10 +37,6 @@
 ○12月25日 [「北海道にIR誘致を」迫る経済界 鈴木直道知事側が突きつけた要求 「北海道」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ2dNN2RtUW0zTEZ6WUU5bFNqYjIzOVhXemZxLThXOWRsVE1iR3V3b045TkJIMG5wMUZjQnFwYWpVcFc5QXREM3RTOW5aTjk0OUo4dGpxMmFkUExyczYyc2tzWnoyMzg?oc=5) 朝日新聞
 
 ○12月25日 [「一心不乱で取り組んできた10年」と語った小池百合子知事が選んだ「今年の1文字」は](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9objFCdUpSMDdFd05WNWpaY2hpeVctNlpNdGNsdEw5S2RzX2w2MWx0enFJUlZFVGhKemNDZWJsaVBHSUJBV19GYnN0U2pZRDduOHFj?oc=5) 東京新聞
-
-○12月25日 [東京の抹茶生産後押し／小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0dzVEk0TjNPLTBPQ3BRc1prVDVaTkphbVoyVEVXQ3V6bFFUNENSR0NjV3Y1amRJa0NleERLZ3hTUVVNSHpYV01LNFhrRnk1NGd4ZXpyLXBDY2x1dy1kZFBFWmFtTmFNbXZUaDZqbU42T1B2QjBTbkRrdVBRVVNvYlJjblhSQ2xkd0NCbnRMSmFrQmpORkQtR3dGSGl1eEFVRmRGcVN4a0hsemlVelpv?oc=5) 四国新聞
-
-○12月25日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HUGNTZ3hUSVdKWF9pdjl1ZDUxWGpNc1NkdFVUSGlUOExDTTViN2xmZzdjWnZEcEF5VXZGeXdZRGItTExDS2lERzlyNU1nOTNneFBzUXJ0TmllWmJfN3c3a2lsZ2YzZ0E?oc=5) 山陽新聞
 
 ○12月25日 [浜田省司・高知県知事「目指す姿へ前進」 与党税制改正大綱で東京への税収偏在是正 高知は３０億円増収](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVkNROGhkd2hsd2lEaGxpaXFtbVNfLU42ZTgwd0VOaTVhUkJaQ24tVEVWc0NPTkZwMGx6UEVjam5haG9sYkxsNnpxY0NhdWRJenowRHZCRFVNMEwydjFF?oc=5) 高知新聞
 
@@ -100,6 +98,8 @@
 
 ○12月21日 [アミューズメントカジノ一斉立ち入り 違反107件確認 東京都内で店舗増加](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoX3Fxd0NibzJ6eHZDdkdfclNYSU1YamFvWGN4Smhkd09YSmtxVGF2Vk5YSlM0bEVFSUYwWHVGcThiLVFLYktNN0trdFdUdw?oc=5) FNNプライムオンライン
 
+○12月22日 [日本語を貼り付けるだけで、IRの英訳がメールで届く「無料AI英訳」の提供を開始](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xVFFfOGV2ZnNyZG1oWmdZM3VFUXRhN21GZS1ScjJkMmJ2NURrdWJ0RjlFYUNZTXhxak51NkFrV0lwY3BNNktxUU8yWnZIcjlMQ0dMdmkwd0JFZ1dUMXR4ZUtVSEpxT0VqLWhJ?oc=5) 時事ドットコム
+
 ○12月22日 [スパトレ、カジノ管理委員会事務局の英語研修を受託](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Qckg3SXZXdi1RbnV0UmNmcnktOXpUcWp4bWd0dkN6OWh2SUpqZTZkbFM1TWZpRF9RWF92SjFQeTFGZTAyU2Ew?oc=5) Dellows News
 
 ○12月22日 [「常習性は顕著」カジノで常習賭博 愛媛県警元警官に執行猶予付き有罪判決【愛媛】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE13LVJBOE5VT1hER1RXVktMNlNwRUR6MWxHVEZmNzZ2M2ppVG91LWtlRUZUUVlRdEprcUI0YXlROVpScWxrMjlyRW5BV1ZHZw?oc=5) FNNプライムオンライン
@@ -112,13 +112,13 @@
 
 ○12月23日 [国際リゾート構想の見直しへ市長や地元企業ら約20人が議論 住民や地域への経済効果やIRをめぐる世界の動きを共有 構想具体化へ 北海道苫小牧市](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xSGFwTWRQMlltWjd0dllUXzRiUXd1T0t0cnh5YXp4emlia2RfTFJQNGlRckdRdzJidFBwcVR2RDB6ZUNrd2ZXU2djaXpIaUtpS1BOVTFKcVRmNEpVb3BOblZGQlhIc3JFVmNMUFhLb9IBdEFVX3lxTFBtLS1rWV9DeEtvLWpmbDR1bURXR290LWJQa04wc1JWWjU3SC1vOEdxcUxLaWlKb3VYVU5jQkhwRTYtdHhaYjhQYTc3TFFUc0pfOFd4QjdXZnJLRkFscGw1bXdVSE9tZ05GZEltdDYxTEE1MWNZ?oc=5) ｄメニューニュース
 
-○12月24日 [竹中平蔵｢ジャングリア沖縄の隣にIRを誘致して相乗効果を ...](https://news.livedoor.com/article/detail/33140728/) ライブドアニュース
-
 ○12月24日 [大阪の1兆5000億円規模のIR開業に韓国カジノ業界が危機感…外国人観光客の流出も懸念（KOREA WAVE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9jOGt5UnN0ZTVfVzRLSk0zbmpuUnQ3YmNaWF9sbWtOOHNuVThkQkpnWEl6NHh0UFNjZkJMbWluZWhOLTRUT1pzUlBidmhhdDl6OS1BN05YUnRDcmtYS25aLTgxLWNmbkdRY2ZCbnFZN2JqM3RMSlJjS1N6V1M5OWM?oc=5) Yahoo!ニュース
 
 ○12月24日 [大阪の1兆5000億円規模のIR開業に韓国カジノ業界が危機感…外国人観光客の流出も懸念](https://news.google.com/rss/articles/CBMickFVX3lxTFA5Wld5XzdtMjdnbm5URUhUeFhOS2h3NDVUY2JRcHRBR0RoenJ4VUQtbXc2R015eExsOHJURGFMZERfVG00ejBJS2JyRHRCQjR3T1d5TGtNdnh0U2hSeHNUcWlGN0w3NDJ2bFY1dmhibG9Pd9IBVEFVX3lxTE1qQXdubjRKcDN3OWR1LUphR01XZ01UOEdqYVkwUHpYYUFiS2NvMFB1N29NOXhQSURobmtJZlVyb3Ruc0UwbGY1eFQ5dXZiNUMzVmhMOA?oc=5) AFPBB News
 
 ○12月24日 [竹中平蔵｢ジャングリア沖縄の隣にIRを誘致して相乗効果を｣…古謝知事に"思い切った決断"を期待](https://news.google.com/rss/articles/CBMic0FVX3lxTE5SbnRyeGl0UVdFR1hDM19PRk92NDVvSWd2dEN1RjdFQklyUVpuYkRmTzVjQjlVOGExYktvRTdCMGZRV3pYM0ZYamRHV0ZweHVuOVY3a2hfTzB0LVJ0M2NzVFBpT1RXRHc5ZDlzVVQzdURocms?oc=5) ニコニコニュース
+
+○12月24日 [竹中平蔵｢ジャングリア沖縄の隣にIRを誘致して相乗効果を｣…古謝知事に"思い切った決断"を期待 (プレジデントオンライン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaU1YZF9tczJqT1dpTEtyZDUxeWFyakRUQzBrU0FYdDBOaVc3NVBHZlhHcy1yYkFEd245R3Nxd01yWklBakZVbGpnNlpRM0RqTmZHREN0cHUtX095NmxzejI3dHFTSE1VaGx0MHNlX1lmV1lwNlNpWGY5cDJDNTdGcnF2UDUzRGx2WHBGNXdR?oc=5) Yahoo!ニュース
 
 ○12月25日 [愛知ＩＲ誘致の賛否、住民投票を 市民団体、大村知事に質問状](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wcm56clBFV0hYMlU4cWdWNHBkT2xURWF0bGRNbWZFSGpDT0N0UkNBVUVGa2pSZUt3SjlTQXhhbFg4OUJfbzdzZHdPaTYxS25lekE?oc=5) 山陽新聞
 
