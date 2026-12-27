@@ -1,4 +1,4 @@
-更新日時: 2026年12月27日（日）10:40 JST
+更新日時: 2026年12月27日（日）10:55 JST
 
 【ニュース】
 
@@ -11,8 +11,6 @@
 ○12月24日 [小池百合子 若いころから人と違う道を選んできた](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaFdGR2dNNUE5azY5OXlwR0hHNE1CUWZyNXdnU0JjZzhOYnlGUTY0YzQzWGJvb0xtZnRIUUVCV3NBUTNCblh1QllWSmE0T205OFozcVI2MkQxdw?oc=5) 日本経済新聞
 
 ○12月25日 [みんなの広場：小池都知事の発言は軽率＝無職・二宮力・65](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUWY5cG8xaWRKUzFicDlKai1EbHlsX2FqdnBXWnY5VGJQVjFaVWVkVGwxMmdpYWxWb3N2Rms3bjl0aVN3ZWtGSzlPZFlnZlRRbHh4NkdmTm9QWkktbzhEOUs2eDVqMjZs?oc=5) 毎日新聞
-
-○12月25日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMidEFVX3lxTE8yRDcybGktZldPWGs5RF8wdVp0T3ZYZ1Ryd0NENWQyYmNuNm5xVHd1Z3RtVXNnMzJKTDM1NnM0d1Y2bVlPOHZvX1BoRnRCM08tczVDR3lqMGhQa1pSN0xXQnA3WVNuSGVqRnRLblFsMEVUX0hQ?oc=5) 山陽新聞
 
 ○12月25日 [小池知事インタビュー 「ディープテック」事業化支援 都民の「安全・安心」を確実に推進](https://news.google.com/rss/articles/CBMiYkFVX3lxTE41cEg4YUNvakZsREphang4RGsxNkN5VVk4M2t5dTFJSG1ObngzcHptX1BjOUpDZlNmWDF2OEpSWUd3QmF0Q044RTF3UFlOYm5mR1FDdGpqX3FEUzZ2NFRqa1V3?oc=5) 東京新聞
 
@@ -30,6 +28,8 @@
 
 ○12月25日 [東京の抹茶生産後押し／小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0dzVEk0TjNPLTBPQ3BRc1prVDVaTkphbVoyVEVXQ3V6bFFUNENSR0NjV3Y1amRJa0NleERLZ3hTUVVNSHpYV01LNFhrRnk1NGd4ZXpyLXBDY2x1dy1kZFBFWmFtTmFNbXZUaDZqbU42T1B2QjBTbkRrdVBRVVNvYlJjblhSQ2xkd0NCbnRMSmFrQmpORkQtR3dGSGl1eEFVRmRGcVN4a0hsemlVelpv?oc=5) 四国新聞
 
+○12月25日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ｜全国のニュース｜富山新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KMHE1bGs5UmdlRkRiZTBXS09QcFRYMnB2OFQ0ajBnNS1IV3ZnZVRsYXlHN0xoZGhUam9WTVJlTk16SU0zVW5VcERLcHV0emIzb1Vaai13aDBYUQ?oc=5) 北國新聞
+
 ○12月25日 [【写真】東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZllYU3B1eDMyVHV4QkVPYS13bHZNamZ1X3dSTmtsaV9oRm5jZUhXazdXVE93V2p3TmdWcE1WQm1TRENJS2NJZ01HbTRMTmYzZ2F4T2RJNjd3ZTZ0RDZ6UExydno5ejQ?oc=5) 南日本新聞
 
 ○12月25日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HUGNTZ3hUSVdKWF9pdjl1ZDUxWGpNc1NkdFVUSGlUOExDTTViN2xmZzdjWnZEcEF5VXZGeXdZRGItTExDS2lERzlyNU1nOTNneFBzUXJ0TmllWmJfN3c3a2lsZ2YzZ0E?oc=5) 山陽新聞
@@ -39,6 +39,8 @@
 ○12月25日 [小池知事「まったりとしている」 大学定員の「23区規制」巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jRmxYclVQbk83ZzI4UWNJS3pfWUI0dllWQ3dtVTNVOGMzS0Z4am5oOV91NXhDT0syQ0ZzdGZBLUJCUjNlQ2NGWGVZY0tpaHVBYlRTZnpxdUZROUdMbGpJeHc1czdXemxw?oc=5) 毎日新聞
 
 ○12月26日 [東京都の4800億円減収、小池百合子知事はなぜ認めた？ 追加「偏在是正」の仕組みと使い道〈Q&A〉](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvZFJZTjh3UHhsZ0tfX2N1N0l3UGpiNFItVmU5U1IyYjZzRFlRMGZqdjBuNVlIaEhkVkE5NU12ekJnS0VST3VFRjJwZUJIbWVydHdZ?oc=5) 東京新聞
+
+○12月27日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtR1pVRmpsU0k0TEMxRzVtdXkyUVVpN0w2SGUtNWVQTE9zcUF4LVRiWWQ1Wk5MLXBhWFBycU9LVTNCT3p0NG5DVkRsWUt3VUxDaHlleXNtZVBVSHREeUE?oc=5) 山陽新聞
 
 ○12月27日 [福岡県、大任町IR誘致の国への申請見送り 準備期間不足が理由](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ITXo2SENXTTVOai12amRrNC1sMnlxUVJ4ell6dzE2WUJMQ1h2RVZkZGMxWWZhX2RuMzdWZUR1OUZaaUc5TjlKMmdtaGlFc3pfUXVDZWdpLURjRVluSno2WkRqb0tqdFNk?oc=5) 毎日新聞
 
@@ -114,19 +116,11 @@
 
 ○12月24日 [竹中平蔵｢ジャングリア沖縄の隣にIRを誘致して相乗効果を｣…古謝知事に"思い切った決断"を期待 (プレジデントオンライン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaU1YZF9tczJqT1dpTEtyZDUxeWFyakRUQzBrU0FYdDBOaVc3NVBHZlhHcy1yYkFEd245R3Nxd01yWklBakZVbGpnNlpRM0RqTmZHREN0cHUtX095NmxzejI3dHFTSE1VaGx0MHNlX1lmV1lwNlNpWGY5cDJDNTdGcnF2UDUzRGx2WHBGNXdR?oc=5) Yahoo!ニュース
 
-○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても ...](https://www.msn.com/ja-jp/video/other/%E5%A4%A7%E4%BB%BB%E7%94%BA%E3%81%AEir%E8%AA%98%E8%87%B4-%E7%A6%8F%E5%B2%A1%E7%9C%8C%E3%81%AF%E5%9B%BD%E3%81%AB%E7%94%B3%E8%AB%8B%E3%81%9B%E3%81%9A-%E3%81%A9%E3%81%86%E3%81%84%E3%81%86%E5%BD%A2%E3%81%A7%E8%80%83%E3%81%88%E3%81%A6%E3%82%82%E9%96%93%E3%81%AB%E5%90%88%E3%82%8F%E3%81%AA%E3%81%84/vi-AA2kieP5) 日テレNEWS NNN on MSN
-
-○12月25日 [「スケジュール的に極めて困難」大任町の”カジノIR構想” 福岡県 ...](https://news.yahoo.co.jp/articles/26f497dbf673d1e05d447643103b42b24a634b82) Yahoo!ニュース
-
-○12月25日 [福岡・大任町のIR誘致 県が国に申請せず「どういう形で考えても ...](https://www.fnn.jp/articles/-/1178956) FNNプライムオンライン
-
 ○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPbmJQWG9CdFNHQzNtclUwaGIwM09hamVBam5yRVJTUk01S2hCcUt0ZC1aV19wSlZvTWlkTmN1eC11a3F5UnFTZG5jcVZiSWtCQl9ocEF6Q3U1aGJpcHZnaURSNG9CZms?oc=5) 朝日新聞
 
 ○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」（朝日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1IaFZ2N0hWNnJYUkN0U2VYX3cxZkFpU09MeTEyb1RiTzFXNWxYRmJGWlZrb2RITElPLTM0b0NWeGNjd2lOXzdQMXBkVzUyYTRmUlB0MnJRYWk2SW5oVWJ3ZFFXai1nMC1UWG43cHNxdHNRYlphOTJ6bWtUM3U3MHc?oc=5) Yahoo!ニュース
 
 ○12月25日 [大任町が目指す「IR」誘致で福岡県「スケジュール的に極めて困難」国への申請を行わず](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVXlYYS1jZUhwQ0dSQ1JaVUlKc0tYS1pRS21ydmlGcFJHTktjaG5TSXdSeEdEeU1qNkE2YjZlTWpMTmsyN2VlTzBFaDFzVEUtS24xZXlqaDNmbHhPUnpWVG9sUmFhcDg1RXkxR1JuQmXSAXZBVV95cUxOMk1ka25Iajlkd2IxcGMzS25PXzhNQUhjQTJhUnVpLWNJWHBUM2wzdVFoWG9lMXhXTzJhZTBwb0liLVpEbHhCVmFYTkJudzIzVVZmYzB4MGZ6TTJsX2liWUV4V0t1NldWbnJKc0dTSERqVUdma2t3?oc=5) ｄメニューニュース
-
-○12月25日 [大任町のIR誘致計画 福岡県が国への申請を見送り](https://news.yahoo.co.jp/articles/5aa06c3d08ced9a4ee03679bd1f0b7a757132853) Yahoo!ニュース
 
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFNlc1RRUVppTFJ3UWpfWlBjVHZsNGtUbk91UFNjRHpMejJoazF3eWhUOUdoSlV0LXZmTmxKTGt5QVk4emhVbXUwR2R6enFrNTlMOHBLY3pZRmV1ZFhhMjl2U0ljc1hGNE92LW9vYllWZXhEVUV6Z1lKSDJNbVRfTkZWSWFHZ9IBiwFBVV95cUxOdVpLQ3lyY194emo1SmtNdFRmR0NGcnBxdzBadUdLenlSWk9MU2x5amVUVDVTNnFITlRSakdyQjJRVzZoYjMxX1N1clJ0OFRjd0o2QWpUbkxZZF9VYnduZUlrSHNyeUY3enV0MklYaFZhbHItMVZGaEhFXy1sNjBIQ1hReWVOeGlSR3g4?oc=5) ｄメニューニュース
 
@@ -158,7 +152,7 @@
 
 ○12月25日 [【阿武町“4630万円”誤振込事件】ネットカジノで使い電子計算機使用詐欺罪に問われた裁判 最高裁で来年2月19日に「弁論」決定 有罪見直しの可能性も 山口](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyQkpBMmhkQXExMEtBVVpkZnV1Y0NMblljbkRjM0FmUm1SbjlXV2UtLXllb1pEWERaM3EyODlTU0FkM0NqcmIzUzNnNlRXdmRkRU5Od3h5aw?oc=5) TBS NEWS DIG
 
-○12月25日 [【4630万円誤振込事件】ネットカジノで使い、電子計算機使用詐欺罪に問われた裁判 最高裁で来年2月に弁論決定→有罪見直しの可能性も 山口](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LaXBOam9YTFZCbWRCR3pCSWVWYUVLRV9EdU4xN1ZmVjl3OEtwa3dRc3J3VzFLTERpOGhGN2F1djFNZzBRR3IxS3ZDMkRTZGZ1WEtjT18xUW85cW5XYkxLMA?oc=5) TBS NEWS DIG
+○12月25日 [【4630万円誤振込事件】ネットカジノで使い、電子計算機使用詐欺罪に問われた裁判 最高裁で来年2月に弁論決定→有罪見直しの可能性も 山口](https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ekZPenMwVEhxbmNpQUpaWFFzamIycmQwcGRHZnlHTWl2bWR6WTJSYkJHdWNkNjY5cmhkWHAxVEFhZ2lpNk9FdHNVQXBMRTlQZjJZczJUY204dXd4SS1QYg?oc=5) TBS NEWS DIG
 
 ○12月25日 [【4630万円誤振込事件】ネットカジノで使い、電子計算機使用詐欺罪に問われた裁判 最高裁で来年2月に弁論決定→有罪見直しの可能性も 山口（ｔｙｓテレビ山口）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hemI0U25XT19UY2x0Si16c2dhVEY5V01sUFF2d2FLOGxUYkZNVmNMbDI1NkpWRmJnakc3LW1YcDVFMU5waFNrZ3dEZTZUS0dhTjRCNjg2YVlUNE80Q3B3NXB0OF80elVFUXlyaHhsME43cEI1SmJUNU14QUtNZm8?oc=5) Yahoo!ニュース
 
@@ -168,15 +162,11 @@
 
 ○12月25日 [金沢市長、ＩＲ誘致「来るべき時に向け準備」 定例会見 苫小牧](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMRlhBS3dfenZPd2NzVEFXZlg5R3J0MGxQWUlxaUM1cjUyUDlCZXE0bFFFOFRBWTVCcGRxRkJITktKczI4THhMRERIWQ?oc=5) 47NEWS
 
-○12月26日 [大任町IR誘致で県 国への申請見送り スケジュール的に困難と判断 ...](https://mainichi.jp/articles/20261226/ddl/k40/010/201000c) 毎日新聞デジタル
-
 ○12月26日 [福岡・大任町のIR計画、福岡県が誘致見送り 「スケジュール的に困難」、計画は白紙に](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIYXhHU2tfWVdwSWZYal9iakhVS0lZdUFYVnpIR21ETEE3X3I2cU9MUmtSYUgxa1JMdWQxZFRhZ2g4ZUpxaUdjcndnS1E2UG11Wkx3ZzRR?oc=5) 西日本新聞me
 
 ○12月26日 [初期投資額は６千億〜９千億円規模…大村湾グリーンＩＲ誘致検討協議会が試算、２０３０年代開業目標 長崎](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDF6OXY2SFd1cHlUUE5jLVktcHBwTjRWT0xNUDZoYWJEbGRpdE9BejFEcGJ3YXI5QzZOcVhGUllpeDdvN3dZUnhyQlBsa2dZazZBRkJ6MEhlLVNHY2RfUEd1OE1SY1BmakRiYzNLdmJXN3BCanF3LXBGY1liLXN0dHlNb1lIQdIBiwFBVV95cUxQNU1aSHRUZEdmTkN5UmM3ZU5xM3dJX2lrS2lKdlZ5ODlaWXU0MTFrU1kxdmtEV25RSnhraDVFSTJvWGRObXhoVUNXS19DV0dqWWNLN1BZa1hRTHVTNmNUSXBXUW9mUFhxel9vY21QU1o4RmctWHZlTmtaN3k3TmI1LWV6V3NnOHJxQW9B?oc=5) ｄメニューニュース
 
 ○12月26日 [「田川地区活性化へ起死回生の一手」福岡県大任町のカジノ含むＩＲ誘致構想が事実上白紙](https://news.google.com/rss/articles/CBMickFVX3lxTE10bnVoRkhZVzhvc0J2MExRT3liSFRsaGpvRWNTU0VyNVdIRXlLVHBFOFR5bE5rMG1qSy1GVzJnenJWdzRCOWx2T2MwQ3BOUW9FUjZFYlhKSlpIY1pSRDVDTndROV9fRmpQR3F4Y1FQRjFoUQ?oc=5) 読売新聞
-
-○12月26日 [「田川地区活性化へ起死回生の一手」福岡県大任町のカジノ含むIR ...](https://www.yomiuri.co.jp/local/kyushu/news/20261226-GYS1T00033/) 読売新聞オンライン
 
 ○12月26日 [Omura Bay IR in Nagasaki Could Cost Up to JPY900 Billion](https://news.google.com/rss/articles/CBMipwFBVV95cUxPOFNuVEdxcnFZNlZ2VUJEdXlZSU1QLTcwUkVPTHV5WU9oTWJYeE5zVW1Ccy01emlJYUJLR094LURmYi1hdHJqRjJPR1RaN0laNnF4VGZWaUxaRWJnQUFxbXJCTFVvY1BSbjJEMUJHdWxMUGYtLWVSTVFkLTVNQXZoT2drNlNCS1VvbWRrVXNSMC00Ml9ZRTg4N0VkTVBrWGZfc0NqVlE4MA?oc=5) Asia Gaming Brief
 
