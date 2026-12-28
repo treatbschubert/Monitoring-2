@@ -1,4 +1,4 @@
-更新日時: 2026年12月29日（火）05:28 JST
+更新日時: 2026年12月29日（火）05:52 JST
 
 【ニュース】
 
@@ -20,8 +20,6 @@
 
 ○12月25日 [【写真】東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZllYU3B1eDMyVHV4QkVPYS13bHZNamZ1X3dSTmtsaV9oRm5jZUhXazdXVE93V2p3TmdWcE1WQm1TRENJS2NJZ01HbTRMTmYzZ2F4T2RJNjd3ZTZ0RDZ6UExydno5ejQ?oc=5) 南日本新聞
 
-○12月25日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HUGNTZ3hUSVdKWF9pdjl1ZDUxWGpNc1NkdFVUSGlUOExDTTViN2xmZzdjWnZEcEF5VXZGeXdZRGItTExDS2lERzlyNU1nOTNneFBzUXJ0TmllWmJfN3c3a2lsZ2YzZ0E?oc=5) 山陽新聞
-
 ○12月25日 [浜田省司・高知県知事「目指す姿へ前進」 与党税制改正大綱で東京への税収偏在是正 高知は３０億円増収](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yVkNROGhkd2hsd2lEaGxpaXFtbVNfLU42ZTgwd0VOaTVhUkJaQ24tVEVWc0NPTkZwMGx6UEVjam5haG9sYkxsNnpxY0NhdWRJenowRHZCRFVNMEwydjFF?oc=5) 高知新聞
 
 ○12月25日 [小池知事「まったりとしている」 大学定員の「23区規制」巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jRmxYclVQbk83ZzI4UWNJS3pfWUI0dllWQ3dtVTNVOGMzS0Z4am5oOV91NXhDT0syQ0ZzdGZBLUJCUjNlQ2NGWGVZY0tpaHVBYlRTZnpxdUZROUdMbGpJeHc1czdXemxw?oc=5) 毎日新聞
@@ -37,6 +35,8 @@
 ○12月28日 [小池知事が進める住宅への太陽光導入、助成金に過大申請が横行…「実質ゼロ」勧誘のワナも](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYblY4cHdMbFJxOXhEcDk3SG9udjJyTExDM0ZiZ1lVc2pRMU9WUDZKenUzRHdScnFyU1pNbGZWMHMxUHNjbTZBZmdlbFlCQWtmY3ZZ?oc=5) 東京新聞
 
 ○12月28日 [小池知事が進める住宅への太陽光導入、助成金に過大申請が横行…「実質ゼロ」勧誘のワナも](https://news.google.com/rss/articles/CBMiZEFVX3lxTE52c1B6VGY1ZjBKQU9sVFBQY29IQ1lYakNjWnBoNjRwaEhPNEVSYjFIU0t6ajhiN0JmU2tab1lKQUNrZVVfX1QzX1hhX003c2d3TkNPWlVDcmQ2cm1VQUdqU1FVOFc?oc=5) 東京新聞
+
+○12月28日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HUGNTZ3hUSVdKWF9pdjl1ZDUxWGpNc1NkdFVUSGlUOExDTTViN2xmZzdjWnZEcEF5VXZGeXdZRGItTExDS2lERzlyNU1nOTNneFBzUXJ0TmllWmJfN3c3a2lsZ2YzZ0E?oc=5) 山陽新聞
 
 ○12月28日 [小池百合子・東京都知事、鉄道新線など整備「スピード感持って進める」](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRFdCMmhNbndUbV94WE1NdWRnamdldzQxU25kdnNhNEVnbXNoM3RZM20taG04UHZ5VmdDUnNlZFF2WkpxZXV4Wkt4NFdVZmxvc2F3TmtKeDZWMTdrN1hGR0lKTF9YdExWVWtnaA?oc=5) 日本経済新聞
 
@@ -58,9 +58,9 @@
 
 ○12月16日 [米株式市場「23時間取引」は投資家にプラスかマイナスか？「株式市場がカジノ化する」と警告も（ニューズウィーク日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jbmU4M2VCMlZhX2luZDQ5YTZudkxvLW5CZmVYTzJhNi1rXzNyYTlxcjAzbkhucEM2SVk5X1pST2l3LU1FRWVnMlc5MjV2X0hNN2hnUWlGM05KcDJxZUgzeW1mUklELTZkNTU4eFgyX2ZUT1F6UnFFbTMyeGk5NXM?oc=5) Yahoo!ニュース
 
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mYVVwQzJJLTZ2elpWcWRPc2VySnM0c2N2VVFyTzdqMDg5LVJxaWFPcGVMTWVBQU9WenVCekJMQ0ZOcE1IMjZfT2UwR1gxNnpndnhZN2g4Q2ZqUGdVR0E?oc=5) ライブドアニュース
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TXVyM294RnZUMFRJa0U5MW95ME50Y3lDSmJVdDN5bmRYMmFQRkRSVkF3dEhTcTJVLUs3Zk1GeUFVTWpJakdXTE1QaGJ3d3k0RXg0U2k1ZE1PeldwUUVZ?oc=5) ライブドアニュース
 
-○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UkJ5Y1RTbk9sLWdJYjVwaHF1bnplZkY0NDFxMmFMNFRuLXA3MXFZVV9RREpXVGxiU2tUZVZoeXFPQldlQzVTMXVuT1Z5ajVYSnVUS1I0VDh4NVBoa05B?oc=5) TBS NEWS DIG
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mYVVwQzJJLTZ2elpWcWRPc2VySnM0c2N2VVFyTzdqMDg5LVJxaWFPcGVMTWVBQU9WenVCekJMQ0ZOcE1IMjZfT2UwR1gxNnpndnhZN2g4Q2ZqUGdVR0E?oc=5) ライブドアニュース
 
 ○12月17日 [【行政・法人向け拡大】スパトレ、カジノ管理委員会事務局の職員向けに、業務に特化した講師派遣型の英語研修を提供](https://news.google.com/rss/articles/CBMie0FVX3lxTE5JUnRWVHZYMGdCaThLVUdreHZWSGc3UkdlT2M1ZmVrNVZXbkRIenBaQmVJNlJSclQtYTFJcVdEelFmQ0RzLXFtLUhSVkgwTU5GN2c4UGxwU25QZy1FdHRyN2ZxQnVmVjZPQ254MHBwSFpUd1FaOEswYWdzTQ?oc=5) 産経ニュース
 
