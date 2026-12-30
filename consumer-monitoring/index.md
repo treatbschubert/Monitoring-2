@@ -1,4 +1,4 @@
-更新日時: 2026年12月30日（水）11:47 JST
+更新日時: 2026年12月30日（水）12:00 JST
 
 【ニュース】
 
@@ -16,11 +16,9 @@
 
 ○12月29日 [【写真・画像】東京の抹茶生産後押し 小池知事、２７年度予算に計上へ - - 全国のニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lQXk0X21pUVloSlBjcG5kVHhvTlUxZnYwQ3BMcFNveUp0MlEwWEcyOVU4QkszdzdjRllvaWhvRDZLNjBVY0RuTkFpN1dSM2xMQmVmUVpNczA3RGpUM0E?oc=5) 佐賀新聞
 
+○12月29日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5TE1nRTNSTGhlZ0dXN1JheHplUFdWQVJ6NnBaeUdVNFY4S3JkbFBkSkh4ZVNsZGdtbFlKVTExX08yMTEtMVBrUkZDYW1fcER1b1E5M0hCRmpXWFM3alE?oc=5) 山陽新聞
+
 ○12月29日 [小池都知事、政府にJR中央線の複々線化を要望 毎日新聞インタ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Bd2lZQTZrMDFocGNPckpQRHNxQUxzaHVpcURMYkM1MnQ3cXZFOXJEVDVhQUtHSWVkSy1KLUd2bnNmdEI4azJVTjJYRmgtMFROWkxSd2h6aUJ3MUNsV0RrY0ZoTDY2ZlIx?oc=5) 毎日新聞
-
-○12月30日 [小池百合子都知事、映画のトークイベントに登壇「最後まで楽しんでいただきたい」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9acjFvRkRJaFFxVXAxRmFYdlN6dVZIdnJyblZJRktMZlNYMkNicjR6ODhDWE54NnJyTU02cFdWN1Z3a01QaFMzQm5rZ01pdnRDRldUS1NHeTMwc2o2U2NGZU8yMWRUS1E?oc=5) 山陽新聞
-
-○12月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzM3ci1mRTlvWHo1NXlHbXhpVHA0RkdyYTJCTVJscVZLb1pzcUY2VVIwWHZKcldwTFlhQ1lhaG9QQWRKd2hYYktqYVpNUTUtWjdMSmdtdEFLVnNFV1pwTmZmSGNTWGFzMkt2cnpJLXVTMENsN1NRNEt6OGcxNENKUloyb3dZdw?oc=5) 山陽新聞
 
 ○12月30日 [小池知事、毎日新聞が年末インタビュー 鉄路や港、国に強化提案 ／東京](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOXg3OGZGbzJScGpMbXFnUVNHekwzX1QzLThwX1cxeHVJdnYxYm1fM3NhRFlQUlMxT1JRMUFZQWtmS2lZdjB6d2dXRWRkbWswQlpGQXo2M0d3UUltaHl3SFQ1bzdnSmhn?oc=5) 毎日新聞
 
