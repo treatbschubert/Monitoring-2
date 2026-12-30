@@ -1,8 +1,6 @@
-更新日時: 2026年12月30日（水）03:16 JST
+更新日時: 2026年12月30日（水）11:22 JST
 
 【ニュース】
-
-○12月26日 [東京都の4800億円減収、小池百合子知事はなぜ認めた？ 追加「偏在是正」の仕組みと使い道〈Q&A〉](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvZFJZTjh3UHhsZ0tfX2N1N0l3UGpiNFItVmU5U1IyYjZzRFlRMGZqdjBuNVlIaEhkVkE5NU12ekJnS0VST3VFRjJwZUJIbWVydHdZ?oc=5) 東京新聞
 
 ○12月27日 [福岡県、大任町IR誘致の国への申請見送り 準備期間不足が理由](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ITXo2SENXTTVOai12amRrNC1sMnlxUVJ4ell6dzE2WUJMQ1h2RVZkZGMxWWZhX2RuMzdWZUR1OUZaaUc5TjlKMmdtaGlFc3pfUXVDZWdpLURjRVluSno2WkRqb0tqdFNk?oc=5) 毎日新聞
 
@@ -14,19 +12,23 @@
 
 ○12月28日 [小池百合子・東京都知事、鉄道新線など整備「スピード感持って進める」](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRFdCMmhNbndUbV94WE1NdWRnamdldzQxU25kdnNhNEVnbXNoM3RZM20taG04UHZ5VmdDUnNlZFF2WkpxZXV4Wkt4NFdVZmxvc2F3TmtKeDZWMTdrN1hGR0lKTF9YdExWVWtnaA?oc=5) 日本経済新聞
 
+○12月29日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzlNSEVsNnF4RFE4R1N4d0laZERoR0NYMF9heXN1VG1kSnRXeVEwdko4dlJNVFlLT2xqemFYckQzTk00WWJlaUcwZ1lVOUh6VXl6ZzhVUFFHTUU0WFFQVjVjUUZZd1dnNU14UXlFWF9XdXp0VXFFUFV5ZW56c3E5LTRPdUQ?oc=5) 山陽新聞
+
 ○12月29日 [【写真・画像】東京の抹茶生産後押し 小池知事、２７年度予算に計上へ - - 全国のニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lQXk0X21pUVloSlBjcG5kVHhvTlUxZnYwQ3BMcFNveUp0MlEwWEcyOVU4QkszdzdjRllvaWhvRDZLNjBVY0RuTkFpN1dSM2xMQmVmUVpNczA3RGpUM0E?oc=5) 佐賀新聞
 
-○12月29日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5TE1nRTNSTGhlZ0dXN1JheHplUFdWQVJ6NnBaeUdVNFY4S3JkbFBkSkh4ZVNsZGdtbFlKVTExX08yMTEtMVBrUkZDYW1fcER1b1E5M0hCRmpXWFM3alE?oc=5) 山陽新聞
-
 ○12月29日 [小池都知事、政府にJR中央線の複々線化を要望 毎日新聞インタ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Bd2lZQTZrMDFocGNPckpQRHNxQUxzaHVpcURMYkM1MnQ3cXZFOXJEVDVhQUtHSWVkSy1KLUd2bnNmdEI4azJVTjJYRmgtMFROWkxSd2h6aUJ3MUNsV0RrY0ZoTDY2ZlIx?oc=5) 毎日新聞
+
+○12月30日 [小池百合子都知事、映画のトークイベントに登壇「最後まで楽しんでいただきたい」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9acjFvRkRJaFFxVXAxRmFYdlN6dVZIdnJyblZJRktMZlNYMkNicjR6ODhDWE54NnJyTU02cFdWN1Z3a01QaFMzQm5rZ01pdnRDRldUS1NHeTMwc2o2U2NGZU8yMWRUS1E?oc=5) 山陽新聞
+
+○12月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzM3ci1mRTlvWHo1NXlHbXhpVHA0RkdyYTJCTVJscVZLb1pzcUY2VVIwWHZKcldwTFlhQ1lhaG9QQWRKd2hYYktqYVpNUTUtWjdMSmdtdEFLVnNFV1pwTmZmSGNTWGFzMkt2cnpJLXVTMENsN1NRNEt6OGcxNENKUloyb3dZdw?oc=5) 山陽新聞
 
 ○12月30日 [小池知事、毎日新聞が年末インタビュー 鉄路や港、国に強化提案 ／東京](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOXg3OGZGbzJScGpMbXFnUVNHekwzX1QzLThwX1cxeHVJdnYxYm1fM3NhRFlQUlMxT1JRMUFZQWtmS2lZdjB6d2dXRWRkbWswQlpGQXo2M0d3UUltaHl3SFQ1bzdnSmhn?oc=5) 毎日新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
 
-○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5YjFVVlJwNUROaXVLRndkMjRWcHlNbFoxdEhzenhIUFBEVGk5eDdxTWo2Z2ZKZzBpc1ZPQ2FOT3Bhc0NmaGo5Q25US19aNHc5ZXNVc3draw?oc=5) TBS NEWS DIG
+○12月16日 [7年前断念した北海道IR誘致再燃 苫小牧市中心に推進協議会発足も市民団体は撤回決議 2027年5月からの国申請へ賛否交錯](https://news.google.com/rss/articles/CBMif0FVX3lxTE1FMkVMRGV3SHE4WkZCcjV1SDdpamVhSVRET28xS05vb2wtNTZtQ19BMm5CNnNCN19CMmVBN0g4aFI0a2xaRjRaRGU5eWgteDYydTZDRk0tRi1DcWQ0ekZ2TEdVcHhYT0FfMDlPM1pHbDNlYzlHRFB6TVdiLXRYcmc?oc=5) Yahoo!ニュース
 
-○12月16日 [7年前断念した北海道IR誘致再燃 苫小牧市中心に推進協議会発足も市民団体は撤回決議 2027年5月からの国申請へ賛否交錯](https://news.google.com/rss/articles/CBMiV0FVX3lxTE52NWNUVUNXTWZzaFNkbUROd2kxSWg4NmY3TlVEM1RkUlAxRG9LRm9XelUwZG8yTjA0SnFGalZ0NDM5V05aVXQ3cWRTaG5uYkRyYkFkdjRHaw?oc=5) TBS NEWS DIG
+○12月16日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5YjFVVlJwNUROaXVLRndkMjRWcHlNbFoxdEhzenhIUFBEVGk5eDdxTWo2Z2ZKZzBpc1ZPQ2FOT3Bhc0NmaGo5Q25US19aNHc5ZXNVc3draw?oc=5) TBS NEWS DIG
 
 ○12月16日 [福岡・大任、旧産炭地が唐突なカジノ誘致 ドンなき県議会にくせ球か](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdC1wU3ptTnhWNmRmX2IyM0haLXVJSEN4LXBsSjJwY3V3VmxLUGRHZ2dPSHZnUllkT2Q0QjlzWVI3a2hxdGZ1OEpzZ1AxYXRLaExaVU1XNlpZaGxGcHBhREJodl9kTlp0U0U4eg?oc=5) 日本経済新聞
 
@@ -36,7 +38,7 @@
 
 ○12月16日 [大任町のカジノIR構想 福岡県が見解「極めて困難」 文書で伝達へ（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRWW5rbC11QTVhcGlRd2ZNcDl3ejBkTXp3a18zQjQxa1dMZlcxMFpSMVdJTzRSOWdfUG93dGdqRVBtMTlWMGFHRE9nYm1OcVRTZzl3Nl9PVlRzdUFzWVd1d3A4SFNqZGtWTXFnazZyRTJ1Sldpc3B5SThKSklidVU?oc=5) Yahoo!ニュース
 
-○12月16日 [米株式市場「23時間取引」は投資家にプラスかマイナスか？「株式市場がカジノ化する」と警告も（ニューズウィーク日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jbmU4M2VCMlZhX2luZDQ5YTZudkxvLW5CZmVYTzJhNi1rXzNyYTlxcjAzbkhucEM2SVk5X1pST2l3LU1FRWVnMlc5MjV2X0hNN2hnUWlGM05KcDJxZUgzeW1mUklELTZkNTU4eFgyX2ZUT1F6UnFFbTMyeGk5NXM?oc=5) Yahoo!ニュース
+○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xbzc4dVdJNjJlR25BM3l1Zm9xcU16XzNHZ3ZHS2JKckNmYTF0NFR2VXAwVldSdFZ3Q01BYUdXTzluUEE4bzdGUVBQZFJGRUZ0TWllbGhWZDZoZw?oc=5) TBS NEWS DIG
 
 ○12月16日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UkJ5Y1RTbk9sLWdJYjVwaHF1bnplZkY0NDFxMmFMNFRuLXA3MXFZVV9RREpXVGxiU2tUZVZoeXFPQldlQzVTMXVuT1Z5ajVYSnVUS1I0VDh4NVBoa05B?oc=5) TBS NEWS DIG
 
@@ -44,9 +46,9 @@
 
 ○12月17日 [北海道：申請期限１年切るＩＲ、曖昧路線で募る不満 「可能性追求」の知事に対し、推進派「工程明示を」：地域ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE11YUhZRHRwZzF1c2h4bThGd0FWRi1NZWZBR3I1eVlhakVWYXB0ckNjMDZGNlJ5RDVPeDJPZlpnSUlZWHU4dlFodEJiU0k1OXh3by01SC1KRlpjcllxZVpyV3NGQnFOUzNTN25rUGdhbmdERjY5?oc=5) 読売新聞
 
-○12月17日 [Fukuoka Calls Ōtō IR Deadline Extremely Difficult to Meet](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0FFYms1cjR5Um42aGdSbUJib2gtUVA0OFp3NjRTTFNlbGoxUzI3ci1QVnNEMVROcV92SUxnYU0yd1Y2bTlqR0Z5aU5TUWw5d011a3lHRFU3WGdOenRNNGRWUHpnVzFxM0RvN0VJeHBvNDNaYXc4RnJlSXRhMy1hOXlSalNGb1hfaVlaZF9DZWtMQnZkQVN0d3plb3RHWlQtX3c?oc=5) World Casino News
+○12月17日 [【行政・法人向け拡大】スパトレ、カジノ管理委員会事務局の職員向けに、業務に特化した講師派遣型の英語研修を提供](https://news.google.com/rss/articles/CBMie0FVX3lxTE5JUnRWVHZYMGdCaThLVUdreHZWSGc3UkdlT2M1ZmVrNVZXbkRIenBaQmVJNlJSclQtYTFJcVdEelFmQ0RzLXFtLUhSVkgwTU5GN2c4UGxwU25QZy1FdHRyN2ZxQnVmVjZPQ254MHBwSFpUd1FaOEswYWdzTQ?oc=5) 産経ニュース
 
-○12月20日 [これが大阪IRの未来図なのか？韓国で唯一「韓国人が入れるカジノ」江原ランドで見た生々しい光景](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTHFFREctd3hPRU5YUExZMWFyMXhvZzRhOHBuOEphYk0xZ0lhTk5jc2F1Yy0xQXBaanRoc0xVVGtmWVV2eTFWYTJYcXVnWGZ2WS1WQThkWVJEYTZfOFFn?oc=5) ライブドアニュース
+○12月17日 [Fukuoka Calls Ōtō IR Deadline Extremely Difficult to Meet](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0FFYms1cjR5Um42aGdSbUJib2gtUVA0OFp3NjRTTFNlbGoxUzI3ci1QVnNEMVROcV92SUxnYU0yd1Y2bTlqR0Z5aU5TUWw5d011a3lHRFU3WGdOenRNNGRWUHpnVzFxM0RvN0VJeHBvNDNaYXc4RnJlSXRhMy1hOXlSalNGb1hfaVlaZF9DZWtMQnZkQVN0d3plb3RHWlQtX3c?oc=5) World Casino News
 
 ○12月21日 [大阪･関西万博跡地に“巨大カジノ”が建築中 愛知でも進む誘致 5年で2億円使ったギャンブル依存症者からは心配の声も](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSUVvSzJzRkktdU5jdExBZXY2MlU0UzhsSkczdW03UTJ5YXNSN3NzRnVZdGFFbVdWeGVkRnh3eFI2aUt0LTVRUjAxd0RXNzd6dGZIYlQtTm9XOWs3MGU4?oc=5) TBS NEWS DIG
 
@@ -62,15 +64,13 @@
 
 ○12月22日 [「常習性は顕著」カジノで常習賭博 愛媛県警元警官に執行猶予付き有罪判決【愛媛】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE13LVJBOE5VT1hER1RXVktMNlNwRUR6MWxHVEZmNzZ2M2ppVG91LWtlRUZUUVlRdEprcUI0YXlROVpScWxrMjlyRW5BV1ZHZw?oc=5) FNNプライムオンライン
 
-○12月22日 [苫小牧市がIR誘致へ検討会を立ち上げ 初会合で経済効果など分析、来年3月までに道へ報告へ（HTB北海道ニュース）](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xY3h1eUZzQlBhTlJCWWxsSGdhQzlHOGRfWUxHcHVKWkFfck00X19ZU05ULVNic29qT2Njai1oYzdTSHdZb1NwUXk3dWxMRjJPMzlpYUJGaEJJWktUX1IyWTJQSFZ0ZDkwajJVdQ?oc=5) ｄメニューニュース
-
 ○12月22日 [苫小牧市がIR誘致へ検討会を立ち上げ 初会合で経済効果など分析、来年3月までに道へ報告へ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akhldUw4N3g2ZWl5bHJyemtGSE1hZGtwMlRVY3I5M0JpQ2EtTFdmRGVFalFOX01GemlZNjJLSC05M3cwVFVsa3d6RDFIdC0ydy1rVlVsTFBBZw?oc=5) HTB 北海道テレビ
 
-○12月23日 [国際リゾート構想の見直しへ市長や地元企業ら約20人が議論 住民や地域への経済効果やIRをめぐる世界の動きを共有 構想具体化へ 北海道苫小牧市](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FUUFidzVXZUtIMlliN2NlemNsU0V4cmRuaGZpM1NDNHBQWmFQQWo0N0xqTkRKb3p3Y3Fid0J5aUNBRWx3am9wZllDNGNteFhuUUpFUmNNbC0xaC1OVDdZ?oc=5) TBS NEWS DIG
+○12月22日 [苫小牧市がIR誘致へ検討会を立ち上げ 初会合で経済効果など分析、来年3月までに道へ報告へ（HTB北海道ニュース）](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xY3h1eUZzQlBhTlJCWWxsSGdhQzlHOGRfWUxHcHVKWkFfck00X19ZU05ULVNic29qT2Njai1oYzdTSHdZb1NwUXk3dWxMRjJPMzlpYUJGaEJJWktUX1IyWTJQSFZ0ZDkwajJVdQ?oc=5) ｄメニューニュース
+
+○12月23日 [国際リゾート構想の見直しへ市長や地元企業ら約20人が議論 住民や地域への経済効果やIRをめぐる世界の動きを共有 構想具体化へ 北海道苫小牧市](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EbHBvenFJbVlBRFNwVno3a1JXZGQ5SlpHVW5WVkV0YTFkZGNJdzI2V242U2h6WkFqbXFJb3RsWmVLZnVwQWhMRXpBVUozY3oya3BsOFRIVUlsZTRadFBoVWN5aGZnUDQ?oc=5) TBS NEWS DIG
 
 ○12月24日 [大阪の1兆5000億円規模のIR開業に韓国カジノ業界が危機感…外国人観光客の流出も懸念（KOREA WAVE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9jOGt5UnN0ZTVfVzRLSk0zbmpuUnQ3YmNaWF9sbWtOOHNuVThkQkpnWEl6NHh0UFNjZkJMbWluZWhOLTRUT1pzUlBidmhhdDl6OS1BN05YUnRDcmtYS25aLTgxLWNmbkdRY2ZCbnFZN2JqM3RMSlJjS1N6V1M5OWM?oc=5) Yahoo!ニュース
-
-○12月24日 [大阪の1兆5000億円規模のIR開業に韓国カジノ業界が危機感…外国人観光客の流出も懸念](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSkE0MXdzRnJEdnM0bUwzcXVDWFFWMU50RlhRUEFvQWFRcWFXUFVBcXo0NTBEM0d4S1N5U3NLQWlHcDJ2VDIzcDF4aklPZHVrV1HSAVRBVV95cUxNakF3bm40SnAzdzlkdS1KYUdNV2dNVDhHamFZMFB6WGFBYktjbzBQdTdvTTl4UElEaG5rSWZVcm90bnNFMGxmNXhUOXV2YjVDM1ZoTDg?oc=5) AFPBB News
 
 ○12月24日 [竹中平蔵｢ジャングリア沖縄の隣にIRを誘致して相乗効果を｣…古謝知事に"思い切った決断"を期待（プレジデントオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbTN3Q1cwYW8xaGV4cWwwX2wyam9PaGN1T3lyaGxybExyc2JzUW5ubWtma19iQmtBSEJzQTQwQnFNM2w5ZkU2eW5nTFpXSE9ka1ZaWTNKZGlfZy03UE52R3JLMnVwcEstVk1Dcnh4a05GY2MzNUhRems2Q0NpcE0?oc=5) Yahoo!ニュース
 
@@ -80,6 +80,8 @@
 
 ○12月25日 [大任町が目指す「IR」誘致で福岡県「スケジュール的に極めて困難」国への申請を行わず](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVXlYYS1jZUhwQ0dSQ1JaVUlKc0tYS1pRS21ydmlGcFJHTktjaG5TSXdSeEdEeU1qNkE2YjZlTWpMTmsyN2VlTzBFaDFzVEUtS24xZXlqaDNmbHhPUnpWVG9sUmFhcDg1RXkxR1JuQmXSAXZBVV95cUxOMk1ka25Iajlkd2IxcGMzS25PXzhNQUhjQTJhUnVpLWNJWHBUM2wzdVFoWG9lMXhXTzJhZTBwb0liLVpEbHhCVmFYTkJudzIzVVZmYzB4MGZ6TTJsX2liWUV4V0t1NldWbnJKc0dTSERqVUdma2t3?oc=5) ｄメニューニュース
 
+○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFNlc1RRUVppTFJ3UWpfWlBjVHZsNGtUbk91UFNjRHpMejJoazF3eWhUOUdoSlV0LXZmTmxKTGt5QVk4emhVbXUwR2R6enFrNTlMOHBLY3pZRmV1ZFhhMjl2U0ljc1hGNE92LW9vYllWZXhEVUV6Z1lKSDJNbVRfTkZWSWFHZ9IBiwFBVV95cUxOdVpLQ3lyY194emo1SmtNdFRmR0NGcnBxdzBadUdLenlSWk9MU2x5amVUVDVTNnFITlRSakdyQjJRVzZoYjMxX1N1clJ0OFRjd0o2QWpUbkxZZF9VYnduZUlrSHNyeUY3enV0MklYaFZhbHItMVZGaEhFXy1sNjBIQ1hReWVOeGlSR3g4?oc=5) ｄメニューニュース
+
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YV05GTUtNWDVrQlRZVjlmTWV2TzdBUW04bmVzal9nXzNkM0dsNVBlQjh5TW1wckp5VGlhWUVudnBTcWxtaDR2Y1g2NEtEaU8yejdmRmIxRTNDRWVPdVE?oc=5) ライブドアニュース
 
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」（2026年12月24日掲載）｜FBS NEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWlvbklzSXBXWnVCQnBBTHB2NzY5X09vODR2T1ppQUFTMi1LZHE4WkJrM1hEQ1NtUUJNbnpTU1plalEwa29PMlp4Q2JxWkhpYUJTWlpUTW5leDl3eHA1UWQ0dU5yN3U2RThnTlVMUDhxbzZjb2VWNVEyOWV5RE5OMmdkUXFmTWs?oc=5) 日テレNEWS NNN
@@ -88,7 +90,7 @@
 
 ○12月25日 [大任町が目指す「IR」誘致で福岡県「スケジュール的に極めて困難」国への申請を行わず（KBC九州朝日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE05R0p0bUdlX3hXSzZITlh4LXlIVTBYTXBoZTFSMjlxTFRwa1RNUmxiTkRfT2FkZHV1cnVEM0ZoUUtscG9VX3pac3U4MF9DSi00RG81anplU29BLUlySVhMMnpEODZReUtic01tYkJ6dHdNRUh2S2doZ3dXd1Jsb0E?oc=5) Yahoo!ニュース
 
-○12月25日 [「スケジュール的に極めて困難」大任町の”カジノIR構想” 福岡県が申請行わない決定](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rdXZnVnUzaWhBM1FJaWNSNWxsS3FVZXZUZHRTeG1IWXZjOVR0OTVwZ0tQc3M3MXdCRzVoZ3BpWWZXWVFOZmJTYTNBSjB2LUJHeWJfV3ZkYw?oc=5) TBS NEWS DIG
+○12月25日 [「スケジュール的に極めて困難」大任町の”カジノIR構想” 福岡県が申請行わない決定](https://news.google.com/rss/articles/CBMib0FVX3lxTE9PTmpMY0twTTVpN3daVTMtQ3duTnJKMW9neER6eEk0Y2Q4Rmw5d2tsTWNXeWV2VDRycUFCb3hLMVNoZ0JIcVdNaTRjRUNDYU40TEdRZk1xOUFVLUxJMTFTdHRWbzJiM2dNRE05dUdja9IBdEFVX3lxTE5ZQ3cxanQxblkwSGgxWlVyNUk5X05OVFJpYlphaVhfdE1LdU9uWm9lRkJzWGJrdTAzMlQ0TzNyQ2VlTmFJYzJWNWs3U3ZxeE95VVIxMHBMQkZSSW5Ld1B4X21NNGN3bnI3cTdmd2tsSlBWcDM0?oc=5) ｄメニューニュース
 
 ○12月25日 [「スケジュール的に極めて困難」大任町の”カジノIR構想” 福岡県が申請行わない決定（RKB毎日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzTlVXUFdEZFFPajRpQTlLUVlEWnBNblBWOGh0amtyUVlJUG5XYlg2VzV0bWZUclQ5LW9kLVQtbkV3RFBQdkNVOUlEcC1zdjRPUVEyWXFJc1J2R0xQNjZzNlhkY2xPa1dDTElBaWhZMkY1MHRmNXRSMWV0TG1JSGM?oc=5) Yahoo!ニュース
 
@@ -100,7 +102,7 @@
 
 ○12月25日 [「北海道にIR誘致を」迫る経済界 鈴木直道知事側が突きつけた要求 「北海道」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ2dNN2RtUW0zTEZ6WUU5bFNqYjIzOVhXemZxLThXOWRsVE1iR3V3b045TkJIMG5wMUZjQnFwYWpVcFc5QXREM3RTOW5aTjk0OUo4dGpxMmFkUExyczYyc2tzWnoyMzg?oc=5) 朝日新聞
 
-○12月25日 [福岡・大任町のIR誘致 県が国に申請せず「どういう形で考えても間に合わない」 永原町長「依然として51％の可能性があると思う」](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSWURGMExPUmwtOVBNeEkxSWNiclZNTVhzbzdRcGZURl82SFVlNHhBd1Q3SmhjWGtFV3pZTG1PTXJ6bVkxRXlNeVhsNmw3N05vVkdoUWptMDFyZTdHRTZJeDVTUQ?oc=5) 福岡TNCニュース
+○12月25日 [福岡・大任町のIR誘致 県が国に申請せず「どういう形で考えても間に合わない」 永原町長「依然として51％の可能性があると思う」](https://news.google.com/rss/articles/CBMib0FVX3lxTFBneFFVdThLZ1BDdTAyN2VHSE9INVRDQV96NDFzZzBFTlltQXpSSFZsTkROX1NSMUdJOG9HcGV0VWFHYmpEVk5GdEY3Z2dwTHQ3ZWU4NTBEQlE1TXl4ZVJMV1dSMUZnREQ1WE5iaVIwWdIBdEFVX3lxTFBpWld4aU8tZG5QVFJoSXBvS015RXBtZVJWSlVWeXBDNUFXZUh1VlJxVEg1QnlPQzBHcVhidmswZkpaWlcySG1ac3N6MFJTNVBKN0RWMGM5U2gwNXJ3ZEotQm5wNmFrZUVOcFZ5dWtXT1hWT3NJ?oc=5) ｄメニューニュース
 
 ○12月25日 [福岡・大任町のIR誘致 県が国に申請せず「どういう形で考えても間に合わない」 永原町長「依然として51％の可能性があると思う」 (TNCテレビ西日本)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSURtbVV2cVY0bHFwQmtwZ0pxRHlSVURwMlZFVHpSRHAtaldGVmg3MW1pWkkyQ3VLUlVlRk1kNTlIam93SXE4NlQ0U2tnNjl0OGJwZTNsVlVSM3hrYkp3dnV1cGtOLUMxakVzNTYzNjE1N1hrYVU2RHhsZFpRczRLNURmUUxQNXpaZGdyaklR?oc=5) Yahoo!ニュース
 
@@ -110,7 +112,7 @@
 
 ○12月25日 [【IR誘致】大任町長「悲観していません」 福岡県は「間に合わない」国に申請せず (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aRmlueWRQdjlOV01JNDZYNWNhMnJiNy1rQzBnWVM0TFJOb3hfYkRwYTJlSkNqSlR2cE45bUlpSmZTZjUtN3ByU0JiNnNiYmVobDVqSUs5WFBqcE5sRGc?oc=5) ライブドアニュース
 
-○12月25日 [【4630万円誤振込事件】ネットカジノで使い、電子計算機使用詐欺罪に問われた裁判 最高裁で来年2月に弁論決定→有罪見直しの可能性も 山口](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VemNBVzZMQlBGajFEUXRKNW9hOUp2NGV0Uks2a0RYVTUySkxyd19hT0Q3N01NZ1YxRVc0THN6OVRLQkdOVTlWUG5FanhzVWRNNnpZR2NVN2JBZw?oc=5) TBS NEWS DIG
+○12月25日 [【4630万円誤振込事件】ネットカジノで使い、電子計算機使用詐欺罪に問われた裁判 最高裁で来年2月に弁論決定→有罪見直しの可能性も 山口](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UGZOMmg4OFZkeTBhTU9BR2pQLWJ4Y2JpSnJGa0phS2V3UHIyY01nZE5JUmc0SkRJZndyRTc4RkZvRndrOEFuZkpLUVZiM2ZVR2Rja1hUdUI5NXA3clI3QjBrNA?oc=5) TBS NEWS DIG
 
 ○12月25日 [【阿武町“4630万円”誤振込事件】ネットカジノで使い電子計算機使用詐欺罪に問われた裁判 最高裁で来年2月19日に「弁論」決定 有罪見直しの可能性も 山口](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyQkpBMmhkQXExMEtBVVpkZnV1Y0NMblljbkRjM0FmUm1SbjlXV2UtLXllb1pEWERaM3EyODlTU0FkM0NqcmIzUzNnNlRXdmRkRU5Od3h5aw?oc=5) TBS NEWS DIG
 
@@ -122,7 +124,7 @@
 
 ○12月26日 [福岡・大任町のIR計画、福岡県が誘致見送り 「スケジュール的に困難」、計画は白紙に](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIYXhHU2tfWVdwSWZYal9iakhVS0lZdUFYVnpIR21ETEE3X3I2cU9MUmtSYUgxa1JMdWQxZFRhZ2g4ZUpxaUdjcndnS1E2UG11Wkx3ZzRR?oc=5) 西日本新聞me
 
-○12月26日 [初期投資額は６千億～９千億円規模…大村湾グリーンＩＲ誘致検討協議会が試算、２０３０年代開業目標 長崎](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZdlJXVEJZc0lDYS1NNGhhM0luWGk3c2FRbzFTWHQzR204MTU3akFNT0pBMnNOM3JSLWFVSEVYZWhxUVZGNW9HancyMA?oc=5) 47NEWS
+○12月26日 [初期投資額は６千億〜９千億円規模…大村湾グリーンＩＲ誘致検討協議会が試算、２０３０年代開業目標 長崎](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDF6OXY2SFd1cHlUUE5jLVktcHBwTjRWT0xNUDZoYWJEbGRpdE9BejFEcGJ3YXI5QzZOcVhGUllpeDdvN3dZUnhyQlBsa2dZazZBRkJ6MEhlLVNHY2RfUEd1OE1SY1BmakRiYzNLdmJXN3BCanF3LXBGY1liLXN0dHlNb1lIQdIBiwFBVV95cUxQNU1aSHRUZEdmTkN5UmM3ZU5xM3dJX2lrS2lKdlZ5ODlaWXU0MTFrU1kxdmtEV25RSnhraDVFSTJvWGRObXhoVUNXS19DV0dqWWNLN1BZa1hRTHVTNmNUSXBXUW9mUFhxel9vY21QU1o4RmctWHZlTmtaN3k3TmI1LWV6V3NnOHJxQW9B?oc=5) ｄメニューニュース
 
 ○12月26日 [「田川地区活性化へ起死回生の一手」福岡県大任町のカジノ含むＩＲ誘致構想が事実上白紙](https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZTHBQTUxtMGN5VDV2NlFheENNZGdwLU4yNWhZUGhySEtZeEtOM0VXN0VqQmFJQ0dOYWVILU9rcTNHckhLaG1aSDQ0R0dDV3lfelFCSl9wcTRhQXZ6SHlSZmdVaEdsMzJkLW1oeEdFLUFWMVhf?oc=5) 読売新聞
 
