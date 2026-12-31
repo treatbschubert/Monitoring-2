@@ -1,4 +1,4 @@
-更新日時: 2027年1月1日（金）02:37 JST
+更新日時: 2027年1月1日（金）02:56 JST
 
 【ニュース】
 
@@ -36,7 +36,7 @@
 
 ○12月21日 [アミューズメントカジノ一斉立ち入り 違反107件確認 東京都内で店舗増加](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoX3Fxd0NibzJ6eHZDdkdfclNYSU1YamFvWGN4Smhkd09YSmtxVGF2Vk5YSlM0bEVFSUYwWHVGcThiLVFLYktNN0trdFdUdw?oc=5) FNNプライムオンライン
 
-○12月21日 [苫小牧駅前再整備やIR巡り意見交換 市と商議所が「経済会議」](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSbFZWbnlfNzdSRU5MaDQ1TTlobUNwUGZieDJlYmJyV2xJUFNHcUhWWTZNcVhTbEdISVRQOFR1aV9DdE9HYk1yWDhaRTZTNGpxQm8tWVFjOHJiUQ?oc=5) 北海道新聞デジタル
+○12月21日 [苫小牧駅前再整備やIR巡り意見交換 市と商議所が「経済会議」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xUHRYU2FodnFNNG5JcnFFQlVDSVFQbldhdm5NNFdFU3NuSlkyejhwcnJ2WnQxcWlKLXRwWm9GamNSNEVsUFE0WTJhZw?oc=5) 47NEWS
 
 ○12月21日 [ＪＲ苫小牧駅再整備とＩＲ「実現に向け官民一体」 市と商議所、意見交わす](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RUXljbjVMdTI3NHItdzFROGRvTjRkalh1dmxfSllLdTJ3d1RGZWY2a1NFWDFXQmNtNVQ1dllnZjNNZklOTzhTU0gzNA?oc=5) 47NEWS
 
@@ -131,8 +131,6 @@
 ○1月1日 [ＩＲ、年内にも採用活動開始 大阪・夢洲で３０年秋開業 | 全国のニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZS2RxMXpNSmp4V09kWE9nV0x0b01mQXQtRHZPQzk2NG5BQkh2YWRwMWFyUEJNemxYWXBoU3lXWDBQLTdEaVFiejdKWlZoZXNIcHF0czJVNzE2ZkxEYmc?oc=5) 福井新聞社
 
 ○1月1日 [IR、年内にも採用活動開始 大阪・夢洲で30年秋開業](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJaWdOVl94UjFRemFTeG13eXY1elBFOFJ5cGNpM2JaYWoxSUxMUGxJeUpQMG9yNEp1aU1aeFpQbmQ0cnNsOUM3VUp0UQ?oc=5) 47NEWS
-
-○1月1日 [IR、年内にも採用活動開始 大阪・夢洲で30年秋開業 (2027年1月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE13S1FZVl9ZME1JM20xRG5WUFl3dV83eDAxRFJWUFpVbjhZSDFkZGVCX0kzaVUzbDlqWDJtQWwyVV8tY1NMVGVZNVR4Zng4TTd3NTA2cndZTHpRcldoQ2c?oc=5) ライブドアニュース
 
 ○1月1日 [大阪IR、1万5000人労働力確保へ MGM大阪社長「パイ広げる」 カジノ人材育成も](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2lMNzB5Q1FROVdKcjBrbEUzLWd6RjRkYWZxU1ZjRHdGMFpzaHdIb1FNeFBxZVRxY0pZaElORVl2RE9mOHJVeTJRbDRVZEFneFpOcHdZa0tnOVFMY2VaQm9KQkkxc3ZKMnczc2kySDhKaDlONlQ2dURqVXNyZVRINlJQWkRaVk5NNnl0bGhMSkNHREc3UVJYTmx1TERVWUtycUd5X0wyejA5NnPSAbABQVVfeXFMT0lnQ1BIZVhISGtUVzhqaWxYaHk1RnJkd05fcXlINVNaaHdOZGFQTFMxZ1lQcFl0UDM5eU5JVU9YRVd2Q1NSTDQyT1dlZkZNcmZSSHAzNEQyX2tBSW84YlNsbnBmN3N5S1VYWkg3OEFHd0RzNjBvT3RwNGNIQldiTzZpWWhqMmtIcFRDWDV5dDNVRXRLSEd0QWxqbXQ2Zk1xekJmLTRiVTczbXBfZkotNC0?oc=5) ｄメニューニュース
 
