@@ -1,8 +1,10 @@
-更新日時: 2026年12月31日（木）11:50 JST
+更新日時: 2026年12月31日（木）12:04 JST
 
 【ニュース】
 
 ○12月27日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wWklHVkQtLTVydHZxeEN0ZTNZVDBscDlYWjBkSjNxZDZDbjZDRnV5azRhcjg4d3dvZVRNaGQyWnVBbjcycHMyYVhuN0xqQW16T0t0aEhoNHI4V2VQR2VBeVd4R3g0Vm5rRFFHMGw1MEJ2QW9HcVp6dy1B?oc=5) 山陽新聞
+
+○12月28日 [小池知事が進める住宅への太陽光導入、助成金に過大申請が横行…「実質ゼロ」勧誘のワナも](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYblY4cHdMbFJxOXhEcDk3SG9udjJyTExDM0ZiZ1lVc2pRMU9WUDZKenUzRHdScnFyU1pNbGZWMHMxUHNjbTZBZmdlbFlCQWtmY3ZZ?oc=5) 東京新聞
 
 ○12月28日 [小池百合子・東京都知事、鉄道新線など整備「スピード感持って進める」](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRFdCMmhNbndUbV94WE1NdWRnamdldzQxU25kdnNhNEVnbXNoM3RZM20taG04UHZ5VmdDUnNlZFF2WkpxZXV4Wkt4NFdVZmxvc2F3TmtKeDZWMTdrN1hGR0lKTF9YdExWVWtnaA?oc=5) 日本経済新聞
 
@@ -17,6 +19,8 @@
 ○12月30日 [小池知事、毎日新聞が年末インタビュー 鉄路や港、国に強化提案 「不合理」偏在是正には不快感 ／東京](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOXg3OGZGbzJScGpMbXFnUVNHekwzX1QzLThwX1cxeHVJdnYxYm1fM3NhRFlQUlMxT1JRMUFZQWtmS2lZdjB6d2dXRWRkbWswQlpGQXo2M0d3UUltaHl3SFQ1bzdnSmhn?oc=5) 毎日新聞
 
 ○12月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMizgFBVV95cUxNb0l2cGw5bS0zSC03LTBGdmxMdmlIX3ZoMTlRRHh6Zmp3T2RlamwwTGkxWWFEWTQ5ZzczYzVDVXRMM19SRXlSbl8tTExDT09VRjFid01VSkxyRjZaMWZtT05DVFNGLWFBQlN5QjRNUVBQLVhGU3ctcWJrcEgzcXlNQ0VQZHFVSEk2N1ZMMGI0Nkt4UjYzOVFhLWVuOHVGZ0xjOTRTNWhWM2RnYnBoRTl1Ml9faFZXRkhzMVBuUndwcmp3MV84bFcwSTVPUzBYQQ?oc=5) 山陽新聞
+
+○12月30日 [【写真・画像】東京の抹茶生産後押し 小池知事、２７年度予算に計上へ - - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zS1NsdTRQZFFKejV5RzFfRk5PS2FoMXVKclRhRmUtems2SUJMdmlUR0p1TEZ2eXhBR0R4MVdadko4bnU1WDhPU2JuTFh6YWhjSGtmZTVmTm1wcDlFWVBpaThmWlg?oc=5) 佐賀新聞
 
 ○12月31日 [フィンランド前首相、都知事、IHI常務の言葉 女性リーダーの発言に注目！](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk9PQW9md2lwZUNTUk5lOWY0S2YyZnZXeDJUZzl2MVBNZGU1TWgwT2h5TDdCLUNERmNSZjJYQ0JUTmZPTG90N1JHc3R4QzhUSEZwTXJkTXdIdU91N2VXM3M1Nm1QUFBzMHFZ?oc=5) 日本経済新聞
 
@@ -59,8 +63,6 @@
 ○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」 (朝日新聞)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYklYM0lIMnhWODBRaTVERVY0UjlpVjJrYUZxeEpxOUhPRzF2cElfMzBjdU1IWUo0dEdZN1ZNYzd4SS0yOEFPWThPVnJtVWFjNmUyQnozNHR6LUkxRUxMNEdLRElOZEE2Z1dSN1FuU3JTUGoweElfRm5Odi0zcWRxRW1QZndack9wS1A3Mi1n?oc=5) Yahoo!ニュース
 
 ○12月25日 [大任町が目指す「IR」誘致で福岡県「スケジュール的に極めて困難」国への申請を行わず](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVXlYYS1jZUhwQ0dSQ1JaVUlKc0tYS1pRS21ydmlGcFJHTktjaG5TSXdSeEdEeU1qNkE2YjZlTWpMTmsyN2VlTzBFaDFzVEUtS24xZXlqaDNmbHhPUnpWVG9sUmFhcDg1RXkxR1JuQmXSAXZBVV95cUxOMk1ka25Iajlkd2IxcGMzS25PXzhNQUhjQTJhUnVpLWNJWHBUM2wzdVFoWG9lMXhXTzJhZTBwb0liLVpEbHhCVmFYTkJudzIzVVZmYzB4MGZ6TTJsX2liWUV4V0t1NldWbnJKc0dTSERqVUdma2t3?oc=5) ｄメニューニュース
-
-○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFNlc1RRUVppTFJ3UWpfWlBjVHZsNGtUbk91UFNjRHpMejJoazF3eWhUOUdoSlV0LXZmTmxKTGt5QVk4emhVbXUwR2R6enFrNTlMOHBLY3pZRmV1ZFhhMjl2U0ljc1hGNE92LW9vYllWZXhEVUV6Z1lKSDJNbVRfTkZWSWFHZ9IBiwFBVV95cUxOdVpLQ3lyY194emo1SmtNdFRmR0NGcnBxdzBadUdLenlSWk9MU2x5amVUVDVTNnFITlRSakdyQjJRVzZoYjMxX1N1clJ0OFRjd0o2QWpUbkxZZF9VYnduZUlrSHNyeUY3enV0MklYaFZhbHItMVZGaEhFXy1sNjBIQ1hReWVOeGlSR3g4?oc=5) ｄメニューニュース
 
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YV05GTUtNWDVrQlRZVjlmTWV2TzdBUW04bmVzal9nXzNkM0dsNVBlQjh5TW1wckp5VGlhWUVudnBTcWxtaDR2Y1g2NEtEaU8yejdmRmIxRTNDRWVPdVE?oc=5) ライブドアニュース
 
