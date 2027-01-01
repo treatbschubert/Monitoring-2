@@ -1,6 +1,8 @@
-更新日時: 2027年1月1日（金）11:20 JST
+更新日時: 2027年1月1日（金）11:52 JST
 
 【ニュース】
+
+○12月28日 [自民、税収偏在是正で折り合わず 税調で地方要求、東京都側が反発](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RQWdZb3hBOVZQUFNMNFZuSEdWMHplSlo3czU5OXJWWHlQN2JSdzAwX2pOb0hwMVNnYzY2WF9KdEFOOW1KMEI2QVQzaEFzZHpibnV1akdDYTNiTmdkZWRDMHB6U0QxRDQ?oc=5) 山陽新聞
 
 ○12月28日 [小池百合子・東京都知事、鉄道新線など整備「スピード感持って進める」](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRFdCMmhNbndUbV94WE1NdWRnamdldzQxU25kdnNhNEVnbXNoM3RZM20taG04UHZ5VmdDUnNlZFF2WkpxZXV4Wkt4NFdVZmxvc2F3TmtKeDZWMTdrN1hGR0lKTF9YdExWVWtnaA?oc=5) 日本経済新聞
 
@@ -103,8 +105,6 @@
 ○12月25日 [金沢市長、ＩＲ誘致「来るべき時に向け準備」 定例会見 苫小牧](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMRlhBS3dfenZPd2NzVEFXZlg5R3J0MGxQWUlxaUM1cjUyUDlCZXE0bFFFOFRBWTVCcGRxRkJITktKczI4THhMRERIWQ?oc=5) 47NEWS
 
 ○12月26日 [福岡・大任町のIR計画、福岡県が誘致見送り 「スケジュール的に困難」、計画は白紙に](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIYXhHU2tfWVdwSWZYal9iakhVS0lZdUFYVnpIR21ETEE3X3I2cU9MUmtSYUgxa1JMdWQxZFRhZ2g4ZUpxaUdjcndnS1E2UG11Wkx3ZzRR?oc=5) 西日本新聞me
-
-○12月26日 [Nagasaki group puts cost of Omura Bay casino resort at up to JPY900 billion](https://agbrief.com/news/japan/26/12/2026/nagasaki-group-puts-omura-bay-ir-cost-at-up-to-jpy900-billion/) Asia Gaming Brief
 
 ○12月26日 [初期投資額は６千億～９千億円規模…大村湾グリーンＩＲ誘致検討協議会が試算、２０３０年代開業目標 長崎](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZdlJXVEJZc0lDYS1NNGhhM0luWGk3c2FRbzFTWHQzR204MTU3akFNT0pBMnNOM3JSLWFVSEVYZWhxUVZGNW9HancyMA?oc=5) 47NEWS
 
