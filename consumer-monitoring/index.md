@@ -1,4 +1,4 @@
-更新日時: 2027年1月2日（土）02:50 JST
+更新日時: 2027年1月2日（土）03:17 JST
 
 【ニュース】
 
@@ -54,11 +54,11 @@
 
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFNlc1RRUVppTFJ3UWpfWlBjVHZsNGtUbk91UFNjRHpMejJoazF3eWhUOUdoSlV0LXZmTmxKTGt5QVk4emhVbXUwR2R6enFrNTlMOHBLY3pZRmV1ZFhhMjl2U0ljc1hGNE92LW9vYllWZXhEVUV6Z1lKSDJNbVRfTkZWSWFHZ9IBiwFBVV95cUxOdVpLQ3lyY194emo1SmtNdFRmR0NGcnBxdzBadUdLenlSWk9MU2x5amVUVDVTNnFITlRSakdyQjJRVzZoYjMxX1N1clJ0OFRjd0o2QWpUbkxZZF9VYnduZUlrSHNyeUY3enV0MklYaFZhbHItMVZGaEhFXy1sNjBIQ1hReWVOeGlSR3g4?oc=5) ｄメニューニュース
 
+○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YV05GTUtNWDVrQlRZVjlmTWV2TzdBUW04bmVzal9nXzNkM0dsNVBlQjh5TW1wckp5VGlhWUVudnBTcWxtaDR2Y1g2NEtEaU8yejdmRmIxRTNDRWVPdVE?oc=5) ライブドアニュース
+
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」（2026年12月24日掲載）｜FBS NEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWlvbklzSXBXWnVCQnBBTHB2NzY5X09vODR2T1ppQUFTMi1LZHE4WkJrM1hEQ1NtUUJNbnpTU1plalEwa29PMlp4Q2JxWkhpYUJTWlpUTW5leDl3eHA1UWQ0dU5yN3U2RThnTlVMUDhxbzZjb2VWNVEyOWV5RE5OMmdkUXFmTWs?oc=5) 日テレNEWS NNN
 
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (FBS福岡放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1FTSTBfVktsYm5mT19CQVBaRC1LdXJNS1lzR0NrVV9RRE5zcjFBY1RUV19sb2otLWhZUmJCejVPTHNwYmNyY0RTcTc5blpxM2hGcERqR0R6bFI2bHRnX1NxejZ4SHlTWUVzdzdKSHI4QmtvY0ZLQlJJbkY5bG9iVlNsNjhOa2ZXS05hLTF3?oc=5) Yahoo!ニュース
-
-○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YV05GTUtNWDVrQlRZVjlmTWV2TzdBUW04bmVzal9nXzNkM0dsNVBlQjh5TW1wckp5VGlhWUVudnBTcWxtaDR2Y1g2NEtEaU8yejdmRmIxRTNDRWVPdVE?oc=5) ライブドアニュース
 
 ○12月25日 [「スケジュール的に極めて困難」大任町の”カジノIR構想” 福岡県が申請行わない決定](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rdXZnVnUzaWhBM1FJaWNSNWxsS3FVZXZUZHRTeG1IWXZjOVR0OTVwZ0tQc3M3MXdCRzVoZ3BpWWZXWVFOZmJTYTNBSjB2LUJHeWJfV3ZkYw?oc=5) TBS NEWS DIG
 
@@ -90,7 +90,7 @@
 
 ○12月25日 [金沢市長、ＩＲ誘致「来るべき時に向け準備」 定例会見 苫小牧](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMRlhBS3dfenZPd2NzVEFXZlg5R3J0MGxQWUlxaUM1cjUyUDlCZXE0bFFFOFRBWTVCcGRxRkJITktKczI4THhMRERIWQ?oc=5) 47NEWS
 
-○12月26日 [福岡・大任町のIR計画、福岡県が誘致見送り 「スケジュール的に困難」、計画は白紙に](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIYXhHU2tfWVdwSWZYal9iakhVS0lZdUFYVnpIR21ETEE3X3I2cU9MUmtSYUgxa1JMdWQxZFRhZ2g4ZUpxaUdjcndnS1E2UG11Wkx3ZzRR?oc=5) 西日本新聞me
+○12月26日 [福岡・大任町のIR計画、福岡県が誘致見送り 「スケジュール的に困難」、計画は白紙に](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnVHdwRDR4c0xJWS1OZ0lzQ3M3bmp5R3k1Y01pWHZZckh2UmdnS2I1ZldlRVZ0ZkJ2VmhGalVBVTFnVjE0R1VYdFV0OA?oc=5) 47NEWS
 
 ○12月26日 [初期投資額は６千億～９千億円規模…大村湾グリーンＩＲ誘致検討協議会が試算、２０３０年代開業目標 長崎](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZdlJXVEJZc0lDYS1NNGhhM0luWGk3c2FRbzFTWHQzR204MTU3akFNT0pBMnNOM3JSLWFVSEVYZWhxUVZGNW9HancyMA?oc=5) 47NEWS
 
@@ -109,6 +109,8 @@
 ○12月30日 [【筑豊この1年2026・10-12月】13年ぶり大相撲「飯塚場所」 大任町IR県申請見送り](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SVjRHd2xxem1nRXlUb041Q0JyeWRVNko3akVwcmt4WWRwN24zMmJYU1NHd3FmelBHaW12cUF4d1E0YjhJeHByd1dBLW5vNlFvOVhkV3FR?oc=5) 西日本新聞me
 
 ○12月30日 [【筑豊この1年2026・10-12月】13年ぶり大相撲「飯塚場所」 大任町IR県申請見送り（西日本新聞me）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeC1VekR6WG4xcXZldy16d3I2SUdISjFlMk5COVRNZFcxMklQOEdUMllmMmF5REV0eTl4dS1XR2E2UW5GanJ0RjBWbG9zZGotRmlGQzZZV2JwOXpMaHNoNnlEa3hPNFJKUGlPU0RGQWZEWW44RmIwWDNfY1haemdUdm9hRFVsNkRF?oc=5) ｄメニューニュース
+
+○12月31日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ | TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE01UFRVN2o3YnlhVlNtSTF4dUhvb25iVnEzMlBmdzdXM04yMHlaRFQ4Sjc3aUVtRktuT2lxMzY4QjBMLTVOVkZidk41TDhUeGdVUEpVSDJUMms4RDRR?oc=5) TBS NEWS DIG
 
 ○12月31日 [【インタビュー】長崎がIR誘致に再挑戦 「大村湾グリーンIR」の現在地 大村商工会議所・時忠之副会頭に聞く](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaQ1RoSTFwZDZCQ0lKdVFfUWl0SHBLZWNEVmJodkdmaG1CVXUtUmVPVFZBeVZDdklnQkh2X3FGQUxoRG9SalNCdFZTRDk3V2hkc05UQkotOXZqNmtUY1kw?oc=5) ライブドアニュース
 
