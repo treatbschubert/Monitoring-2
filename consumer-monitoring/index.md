@@ -1,4 +1,4 @@
-更新日時: 2027年1月2日（土）03:17 JST
+更新日時: 2027年1月2日（土）03:28 JST
 
 【ニュース】
 
@@ -18,11 +18,7 @@
 
 ○12月31日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkx0U0ViYTBoNzVRNVp2bGExUmYyTkJ0ZmhFNVMyYktVVXdhMFZnbFdZbGljRFAzeDQxenNJRVJGdjM2R0JyM2pfb1BMUGRPSU1Jd2gzUUJrakFpZmUwQ1V0b19LZ2k1X2p5OGo3cTgtSTgxcG1oRzdnWTZMZmMwUDUyVm1rMEp0d3Z6NlhQN0laLUk?oc=5) 山陽新聞
 
-○1月1日 [自民、税収偏在是正で折り合わず 税調で地方要求、東京都側が反発](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XZDNTOUY3RWplaTVwN3Z0ZmVCYjl0Z2NkR2pQR25jc05rUjAyY0FpcGh1Tm56S0taNGZEX0VWMFpEUGpHNDdDbktTU3huVTBNZkE?oc=5) 山陽新聞
-
 【日本国内のIR（統合型リゾート）関連ニュース】
-
-○12月20日 [これが大阪IRの未来図なのか？韓国で唯一「韓国人が入れるカジノ」江原ランドで見た生々しい光景](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTHFFREctd3hPRU5YUExZMWFyMXhvZzRhOHBuOEphYk0xZ0lhTk5jc2F1Yy0xQXBaanRoc0xVVGtmWVV2eTFWYTJYcXVnWGZ2WS1WQThkWVJEYTZfOFFn?oc=5) ライブドアニュース
 
 ○12月21日 [大阪･関西万博跡地に“巨大カジノ”が建築中 愛知でも進む誘致 5年で2億円使ったギャンブル依存症者からは心配の声も](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSUVvSzJzRkktdU5jdExBZXY2MlU0UzhsSkczdW03UTJ5YXNSN3NzRnVZdGFFbVdWeGVkRnh3eFI2aUt0LTVRUjAxd0RXNzd6dGZIYlQtTm9XOWs3MGU4?oc=5) TBS NEWS DIG
 
