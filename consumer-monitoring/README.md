@@ -1,8 +1,10 @@
-更新日時: 2027年1月2日（土）11:22 JST
+更新日時: 2027年1月2日（土）11:44 JST
 
 【ニュース】
 
 ○12月29日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
+
+○12月30日 [小池百合子都知事、映画のトークイベントに登壇「最後まで楽しんでいただきたい」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9acjFvRkRJaFFxVXAxRmFYdlN6dVZIdnJyblZJRktMZlNYMkNicjR6ODhDWE54NnJyTU02cFdWN1Z3a01QaFMzQm5rZ01pdnRDRldUS1NHeTMwc2o2U2NGZU8yMWRUS1E?oc=5) 山陽新聞
 
 ○12月30日 [小池知事、毎日新聞が年末インタビュー 鉄路や港、国に強化提案 「不合理」偏在是正には不快感 ／東京](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOXg3OGZGbzJScGpMbXFnUVNHekwzX1QzLThwX1cxeHVJdnYxYm1fM3NhRFlQUlMxT1JRMUFZQWtmS2lZdjB6d2dXRWRkbWswQlpGQXo2M0d3UUltaHl3SFQ1bzdnSmhn?oc=5) 毎日新聞
 
@@ -12,13 +14,15 @@
 
 ○12月31日 [『銀河の一票』最終回、都知事選の結末＆“告発の手紙”の真相明らかに【あらすじ】](https://news.google.com/rss/articles/CBMidEFVX3lxTFBnVFlESHpxNTFVLTc5LVNMRl9xR2UtYnJLS3RmVHFLaTZOVnU3UTBER3c3REdtZnhqZUJCNXV1ZEFGNDlwSTcxWVc0MWpXMDR5eW5DNWRRYV9qTXBMQ0p3NXhiSVVkZzd6dU1HdURzVVp6MWky?oc=5) 山陽新聞
 
-○12月31日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkx0U0ViYTBoNzVRNVp2bGExUmYyTkJ0ZmhFNVMyYktVVXdhMFZnbFdZbGljRFAzeDQxenNJRVJGdjM2R0JyM2pfb1BMUGRPSU1Jd2gzUUJrakFpZmUwQ1V0b19LZ2k1X2p5OGo3cTgtSTgxcG1oRzdnWTZMZmMwUDUyVm1rMEp0d3Z6NlhQN0laLUk?oc=5) 山陽新聞
+○1月1日 [堀越麗禾＆チョコレートプラネット、カルタで脱炭素学ぶ 読み手は小池百合子都知事](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkTzRmRmdnYUVadGRFb05xUjFUMzhOcXNXTG40TlNBSnVHTVNuakhIb1pKRTJfakNlR1hNWGxoTVd2akFnV2NuZldBTXZJblhUenJ4alZGS3JTdEEzcDVsQ2R0bG1JVEk?oc=5) 山陽新聞
 
 ○1月1日 [自民、税収偏在是正で折り合わず 税調で地方要求、東京都側が反発](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XZDNTOUY3RWplaTVwN3Z0ZmVCYjl0Z2NkR2pQR25jc05rUjAyY0FpcGh1Tm56S0taNGZEX0VWMFpEUGpHNDdDbktTU3huVTBNZkE?oc=5) 山陽新聞
 
-○1月2日 [小池百合子都知事、映画のトークイベントに登壇「最後まで楽しんでいただきたい」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9acjFvRkRJaFFxVXAxRmFYdlN6dVZIdnJyblZJRktMZlNYMkNicjR6ODhDWE54NnJyTU02cFdWN1Z3a01QaFMzQm5rZ01pdnRDRldUS1NHeTMwc2o2U2NGZU8yMWRUS1E?oc=5) 山陽新聞
+○1月2日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMifkFVX3lxTE9McEwyajlRNW1iZ2l2SUluR3FzdEdpaFlpcTE5YmZheEZ5aWU0LURDMC1FMEtvdVNkdkxTbnI3TlNBcmVZNHc5VENhM3BjejVtT0RNUVpfbi1uTFhEQnpzYlFVaDAxUlliSk03TWQ0Uk9PT1BxZkh0bXVsLVkxZw?oc=5) 山陽新聞
 
 【日本国内のIR（統合型リゾート）関連ニュース】
+
+○12月20日 [これが大阪IRの未来図なのか？韓国で唯一「韓国人が入れるカジノ」江原ランドで見た生々しい光景](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTHFFREctd3hPRU5YUExZMWFyMXhvZzRhOHBuOEphYk0xZ0lhTk5jc2F1Yy0xQXBaanRoc0xVVGtmWVV2eTFWYTJYcXVnWGZ2WS1WQThkWVJEYTZfOFFn?oc=5) ライブドアニュース
 
 ○12月21日 [大阪･関西万博跡地に“巨大カジノ”が建築中 愛知でも進む誘致 5年で2億円使ったギャンブル依存症者からは心配の声も](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSUVvSzJzRkktdU5jdExBZXY2MlU0UzhsSkczdW03UTJ5YXNSN3NzRnVZdGFFbVdWeGVkRnh3eFI2aUt0LTVRUjAxd0RXNzd6dGZIYlQtTm9XOWs3MGU4?oc=5) TBS NEWS DIG
 
@@ -50,9 +54,9 @@
 
 ○12月25日 [大任町が目指す「IR」誘致で福岡県「スケジュール的に極めて困難」国への申請を行わず](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVXlYYS1jZUhwQ0dSQ1JaVUlKc0tYS1pRS21ydmlGcFJHTktjaG5TSXdSeEdEeU1qNkE2YjZlTWpMTmsyN2VlTzBFaDFzVEUtS24xZXlqaDNmbHhPUnpWVG9sUmFhcDg1RXkxR1JuQmXSAXZBVV95cUxOMk1ka25Iajlkd2IxcGMzS25PXzhNQUhjQTJhUnVpLWNJWHBUM2wzdVFoWG9lMXhXTzJhZTBwb0liLVpEbHhCVmFYTkJudzIzVVZmYzB4MGZ6TTJsX2liWUV4V0t1NldWbnJKc0dTSERqVUdma2t3?oc=5) ｄメニューニュース
 
-○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YV05GTUtNWDVrQlRZVjlmTWV2TzdBUW04bmVzal9nXzNkM0dsNVBlQjh5TW1wckp5VGlhWUVudnBTcWxtaDR2Y1g2NEtEaU8yejdmRmIxRTNDRWVPdVE?oc=5) ライブドアニュース
-
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (FBS福岡放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1FTSTBfVktsYm5mT19CQVBaRC1LdXJNS1lzR0NrVV9RRE5zcjFBY1RUV19sb2otLWhZUmJCejVPTHNwYmNyY0RTcTc5blpxM2hGcERqR0R6bFI2bHRnX1NxejZ4SHlTWUVzdzdKSHI4QmtvY0ZLQlJJbkY5bG9iVlNsNjhOa2ZXS05hLTF3?oc=5) Yahoo!ニュース
+
+○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YV05GTUtNWDVrQlRZVjlmTWV2TzdBUW04bmVzal9nXzNkM0dsNVBlQjh5TW1wckp5VGlhWUVudnBTcWxtaDR2Y1g2NEtEaU8yejdmRmIxRTNDRWVPdVE?oc=5) ライブドアニュース
 
 ○12月25日 [「スケジュール的に極めて困難」大任町の”カジノIR構想” 福岡県が申請行わない決定](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rdXZnVnUzaWhBM1FJaWNSNWxsS3FVZXZUZHRTeG1IWXZjOVR0OTVwZ0tQc3M3MXdCRzVoZ3BpWWZXWVFOZmJTYTNBSjB2LUJHeWJfV3ZkYw?oc=5) TBS NEWS DIG
 
@@ -104,8 +108,6 @@
 
 ○12月30日 [【筑豊この1年2026・10-12月】13年ぶり大相撲「飯塚場所」 大任町IR県申請見送り（西日本新聞me）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeC1VekR6WG4xcXZldy16d3I2SUdISjFlMk5COVRNZFcxMklQOEdUMllmMmF5REV0eTl4dS1XR2E2UW5GanJ0RjBWbG9zZGotRmlGQzZZV2JwOXpMaHNoNnlEa3hPNFJKUGlPU0RGQWZEWW44RmIwWDNfY1haemdUdm9hRFVsNkRF?oc=5) ｄメニューニュース
 
-○12月31日 [大任町のカジノＩＲ構想 福岡県が見解「極めて困難」 文書で伝達へ | TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE01UFRVN2o3YnlhVlNtSTF4dUhvb25iVnEzMlBmdzdXM04yMHlaRFQ4Sjc3aUVtRktuT2lxMzY4QjBMLTVOVkZidk41TDhUeGdVUEpVSDJUMms4RDRR?oc=5) TBS NEWS DIG
-
 ○12月31日 [【インタビュー】長崎がIR誘致に再挑戦 「大村湾グリーンIR」の現在地 大村商工会議所・時忠之副会頭に聞く](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EN1VGQ0dmX2U3Rmt0RGp5RkMtaHVVQjlxWkhWb0xJbWJhUDV5M3JMc1F2akp1YmdzV1RQamZrbE8xZ1VUeTBoY3plbXlNY0k2cWJBRnJXcjFYQnJkeGItTFJNb1VxWXZVUVRZSFN3VWhKZ0NYSl9V0gF3QVVfeXFMTkQ3VUZDR2ZfZTdGa3REanlGQy1odVVCOXFaSFZvTEltYmFQNXkzckxzUXZqSnViZ3NXVFBqZmtsTzFnVVR5MGhjemVteU1jSTZxYkFGcldyMVhCcmR4Yi1MUk1vVXFZdlVRVFlIU3dVaEpnQ1hKX1U?oc=5) ｄメニューニュース
 
 ○12月31日 [愛知ＩＲ誘致の賛否、住民投票を](https://news.google.com/rss/articles/CBMibEFVX3lxTFA3YnhBNGJZaXlNRjEtRm43YTlrUEUyTkU0ZF9XRmhuN2o2ZkhGT0dKZUg4NUdLU2ZXa1Y0YlpaWXhGZDRQQmpZc19FT3I0S3JkVmhtaGN5b3VmazBPWFB2a3dCbTRqOVlTaGt3eQ?oc=5) 福井新聞社
@@ -126,15 +128,15 @@
 
 ○1月1日 [大阪IR、1万5000人労働力確保へ MGM大阪社長「パイ広げる」 カジノ人材育成も（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sX3Vubkp0SG5tNWc3UlpIRENqOHFjZXd4N3BnQkZnTkdzbXdPNDRETG45THVYaDVHNC1waHNMOTFha2FuUkZLRUxhQkVQVUY1S1pzTm85bDZxN2tsN25aeVdRd3RUS0hQU09WQV96aEpwOUViNmpzRDdkZVZPQWM?oc=5) Yahoo!ニュース
 
-○1月1日 [カジノ初期投資「もう膨らまない」 ＩＲ「ＭＧＭ大阪」社長](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpUlZycjFtWWxJNXh4V3NEakxzdGFkRmpMOWgtU2FybVBoMDFKVWhWQUV3TUtnbGRaVXRJVjJLdEx0ZWJlS0VUVUV4MHdrTnJjejV2QkY4NU1Remw5?oc=5) 朝日新聞
+○1月1日 [カジノ初期投資「もう膨らまない」 ＩＲ「ＭＧＭ大阪」社長](https://news.google.com/rss/articles/CBMibkFVX3lxTE11YVhLZ3dlZDFGYVdWaEJKcDhBRjVoZXExLVF3UjZFNHlLSzJFMzl1Z0pmcVExeFB4X0EtN3VMSFIxYU4wQmlHT18yUmxFSW9Gd3pmT2ZHR0hVR3dTVXo3OGVQLXhBNWJ4S3pmdUxn?oc=5) 朝日新聞
 
 ○1月1日 [カジノ含むIR「初期投資額、もう膨らまない」運営会社トップが説明 「大阪府」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Tkh3RGtKT054TTB0cmdFbVJyZk1TUjNlSlc2RElhSkpLem9peGRIUXphcWRNeXA3bHhCdFJMcTZocGpMd0hIeDNwc1FYQVA3TTJFUTViT0EwWm45a0dPenNRSlVPTEk?oc=5) 朝日新聞
 
 ○1月1日 [大阪IRの工事進捗率 26年11月末時点で約12% MGM大阪社長「夢洲の外へ観光の波及効果を」](https://news.google.com/rss/articles/CBMifEFVX3lxTE5qbXdIaGd6TlFMcVk5VVVnS2Y1NlE4OER4REJWT0ZiUlJnN2VUdVA1VmNQTHg1RjlEbmFiUFR0TkF3RVFlMUxKYTJtbGZYRzRndlNIcXVMeGxLSTk5dUpKUUpra2l6ZU9tY05yNHZEdzM0TXpSSy1Hak51Y2HSAXxBVV95cUxOam13SGhnek5RTHFZOVVVZ0tmNTZRODhEeERCVk9GYlJSZzdlVHVQNVZjUEx4NUY5RG5hYlBUdE5Bd0VRZTFMSmEybWxmWEc0Z3ZTSHF1THhsS0k5OXVKSlFKa2tpemVPbWNOcjR2RHczNE16UkstR2pOdWNh?oc=5) ｄメニューニュース
 
-○1月1日 [佐世保商工会議所｢県北地域の振興策として極めて有効｣市にＩＲ誘致を要望(6) | 【長崎】21市町いまコレ！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZ3ZEaFUyLXN6TWNLc2pYY1VqQ1YtaDRmd2JVWnB1YjJoQXZ3ek5qbzlFMm5sRjAzclNiMmVUeklKY2szazNFOGhwZURxeEJDZXB6Q2RfemcyeXYzUTlwZnBCdExsVFVx?oc=5) NCC長崎文化放送
-
 ○1月1日 [2030年開業の「大阪IR」に韓国がおびえている理由 絶好調のカジノ業界を襲う「顧客流出」と「大増税」の二重苦](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MbWU0OTVwQlBoNTlJNkdFTWRETVdCNmJXVVVfZEIwTUhoUTVVbzhJTVN0TktsWWJvQWhOM1FiNFROSVdTb21KbWxzSzl0bWY4U1J5SGZJU0UxV25rblF5ZUstaDlYSnNPOFhIZWVWVG95NTJnWUJiZXY4SdIBd0FVX3lxTE1tRThFMXlyRkVFaWdXVEtxcWpTeDB5dmltV0Utb2J4cGRxQUpnRzYzQlpwY3RiWTFHY2wyMUllVGVuVHFkSG9yVUlEaGg1MTF0WV81cE5MbkxfeE54VE54VnJyR0dUZjVoSWxtQWYtR1JDVTdwNlRJ?oc=5) ｄメニューニュース
+
+○1月2日 [【行政・法人向け拡大】スパトレ、カジノ管理委員会事務局の職員向けに、業務に特化した講師派遣型の英語研修を提供](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mOFZvVEREdFNvaU5JUzAzcE9reC1Sb2REeWpzdHF1V3FPajlyQUt5SlpSMW5qVHo0ZUdKckk5aHViMXJEWmY0ZW83Ri1oMDdqVlNyb0VIaEo1TE0?oc=5) 朝日新聞
 
 ○1月2日 [2030年秋、大阪・夢洲に「MGM大阪」開業へ…韓国のカジノ業界がおびえる (2027年1月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jOHh3T0dSTEpZeUVyVThMcHNTV216QzMxcGgzNnBfWlNtTlpCTHZpVTEtbVZYVWg3bFRmSkZXNzlBdUFVTTNoNFZCdWo4LXg1RHl2NlRiTjZzWW51enc?oc=5) ライブドアニュース
 
