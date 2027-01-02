@@ -1,4 +1,4 @@
-更新日時: 2027年1月3日（日）01:42 JST
+更新日時: 2027年1月3日（日）01:56 JST
 
 【ニュース】
 
@@ -18,21 +18,13 @@
 
 ○1月2日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMifkFVX3lxTE9McEwyajlRNW1iZ2l2SUluR3FzdEdpaFlpcTE5YmZheEZ5aWU0LURDMC1FMEtvdVNkdkxTbnI3TlNBcmVZNHc5VENhM3BjejVtT0RNUVpfbi1uTFhEQnpzYlFVaDAxUlliSk03TWQ0Uk9PT1BxZkh0bXVsLVkxZw?oc=5) 山陽新聞
 
-○1月2日 [小池百合子都知事、映画のトークイベントに登壇「最後まで楽しんでいただきたい」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9acjFvRkRJaFFxVXAxRmFYdlN6dVZIdnJyblZJRktMZlNYMkNicjR6ODhDWE54NnJyTU02cFdWN1Z3a01QaFMzQm5rZ01pdnRDRldUS1NHeTMwc2o2U2NGZU8yMWRUS1E?oc=5) 山陽新聞
-
-○1月2日 [大学定員規制の撤廃を 東京都議会が意見書採択](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OMGFPTTZTQjlaMEd3bVBPa3ZrVTBtdjAyZDI2UEJPa195ZU1nY3hDQVRpTW5NaHZlYndWc0JraWxvSGFVZndrX0VZdzVtUEN6Q3lwNGV3Q2VVNWV5S09NNkFjUzFqSWM?oc=5) 山陽新聞
-
 【日本国内のIR（統合型リゾート）関連ニュース】
-
-○12月20日 [これが大阪IRの未来図なのか？韓国で唯一「韓国人が入れるカジノ」江原ランドで見た生々しい光景](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTHFFREctd3hPRU5YUExZMWFyMXhvZzRhOHBuOEphYk0xZ0lhTk5jc2F1Yy0xQXBaanRoc0xVVGtmWVV2eTFWYTJYcXVnWGZ2WS1WQThkWVJEYTZfOFFn?oc=5) ライブドアニュース
 
 ○12月21日 [大阪･関西万博跡地に“巨大カジノ”が建築中 愛知でも進む誘致 5年で2億円使ったギャンブル依存症者からは心配の声も](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSUVvSzJzRkktdU5jdExBZXY2MlU0UzhsSkczdW03UTJ5YXNSN3NzRnVZdGFFbVdWeGVkRnh3eFI2aUt0LTVRUjAxd0RXNzd6dGZIYlQtTm9XOWs3MGU4?oc=5) TBS NEWS DIG
 
 ○12月21日 [アミューズメントカジノ一斉立ち入り 違反107件確認 東京都内で店舗増加](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoX3Fxd0NibzJ6eHZDdkdfclNYSU1YamFvWGN4Smhkd09YSmtxVGF2Vk5YSlM0bEVFSUYwWHVGcThiLVFLYktNN0trdFdUdw?oc=5) FNNプライムオンライン
 
 ○12月21日 [来年2月の愛知県知事選 経営コンサルタントの山下俊輔氏(64)が立候補を表明 外国人受け入れ政策の見直しや統合型リゾート反対掲げる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UkJ5Y1RTbk9sLWdJYjVwaHF1bnplZkY0NDFxMmFMNFRuLXA3MXFZVV9RREpXVGxiU2tUZVZoeXFPQldlQzVTMXVuT1Z5ajVYSnVUS1I0VDh4NVBoa05B?oc=5) TBS NEWS DIG
-
-○12月21日 [3000人のカジノホームレスさまよう韓国【江原ランド】に潜入…元中毒者が日本人に訴える「切実な言葉」](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BeXNmVTBDYkxiY2xPNk1ONDBXeEhDeDVoUmQyX1BYS3pqOW10TnY0NWJDNm9QbUx3d29iZmM5ZFExak1mZ0hsLTJyREcweDdhYzRKQVN1S3VTWTNmdGRB?oc=5) ライブドアニュース
 
 ○12月21日 [苫小牧駅前再整備やIR巡り意見交換 市と商議所が「経済会議」](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSbFZWbnlfNzdSRU5MaDQ1TTlobUNwUGZieDJlYmJyV2xJUFNHcUhWWTZNcVhTbEdISVRQOFR1aV9DdE9HYk1yWDhaRTZTNGpxQm8tWVFjOHJiUQ?oc=5) 北海道新聞デジタル
 
@@ -58,9 +50,9 @@
 
 ○12月25日 [大任町が目指す「IR」誘致で福岡県「スケジュール的に極めて困難」国への申請を行わず](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVXlYYS1jZUhwQ0dSQ1JaVUlKc0tYS1pRS21ydmlGcFJHTktjaG5TSXdSeEdEeU1qNkE2YjZlTWpMTmsyN2VlTzBFaDFzVEUtS24xZXlqaDNmbHhPUnpWVG9sUmFhcDg1RXkxR1JuQmXSAXZBVV95cUxOMk1ka25Iajlkd2IxcGMzS25PXzhNQUhjQTJhUnVpLWNJWHBUM2wzdVFoWG9lMXhXTzJhZTBwb0liLVpEbHhCVmFYTkJudzIzVVZmYzB4MGZ6TTJsX2liWUV4V0t1NldWbnJKc0dTSERqVUdma2t3?oc=5) ｄメニューニュース
 
-○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (FBS福岡放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1FTSTBfVktsYm5mT19CQVBaRC1LdXJNS1lzR0NrVV9RRE5zcjFBY1RUV19sb2otLWhZUmJCejVPTHNwYmNyY0RTcTc5blpxM2hGcERqR0R6bFI2bHRnX1NxejZ4SHlTWUVzdzdKSHI4QmtvY0ZLQlJJbkY5bG9iVlNsNjhOa2ZXS05hLTF3?oc=5) Yahoo!ニュース
-
 ○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YV05GTUtNWDVrQlRZVjlmTWV2TzdBUW04bmVzal9nXzNkM0dsNVBlQjh5TW1wckp5VGlhWUVudnBTcWxtaDR2Y1g2NEtEaU8yejdmRmIxRTNDRWVPdVE?oc=5) ライブドアニュース
+
+○12月25日 [大任町のIR誘致 福岡県は国に申請せず「どういう形で考えても間に合わない」 (FBS福岡放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1FTSTBfVktsYm5mT19CQVBaRC1LdXJNS1lzR0NrVV9RRE5zcjFBY1RUV19sb2otLWhZUmJCejVPTHNwYmNyY0RTcTc5blpxM2hGcERqR0R6bFI2bHRnX1NxejZ4SHlTWUVzdzdKSHI4QmtvY0ZLQlJJbkY5bG9iVlNsNjhOa2ZXS05hLTF3?oc=5) Yahoo!ニュース
 
 ○12月25日 [福岡県、大任町IR誘致で国への申請見送り 準備間に合わないと判断](https://news.google.com/rss/articles/CBMibEFVX3lxTE1SUlBROUxraGhpelRlMFVWNkc5dnY4djJzWlNLY05lNUx5ck1Hd0VfX0RSUUpVdWJCcnZTV1IxUGlrcEZ6Wi0tR0tOU0xfb3lJQkNXMFlDQjRpWnZsNGdWYUNqVkRhcjJkcFh1cA?oc=5) 日本経済新聞
 
@@ -136,17 +128,19 @@
 
 ○1月1日 [大阪IRの工事進捗率 26年11月末時点で約12% MGM大阪社長「夢洲の外へ観光の波及効果を」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KTk1LUmx1eEpIM0Vlb1V0a1EtbkpaX1ZISGUzWXFlelJ3aTBCR2FHRGhWYkFUTHJEWGpwNmxlSUFHbFdIYWZqMUliN3NGaDU3aXNQcERUdklrUm1QSlZRd1VR?oc=5) 朝日放送テレビ
 
-○1月1日 [佐世保商工会議所｢県北地域の振興策として極めて有効｣市にＩＲ誘致を要望(6) | 【長崎】21市町いまコレ！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZ3ZEaFUyLXN6TWNLc2pYY1VqQ1YtaDRmd2JVWnB1YjJoQXZ3ek5qbzlFMm5sRjAzclNiMmVUeklKY2szazNFOGhwZURxeEJDZXB6Q2RfemcyeXYzUTlwZnBCdExsVFVx?oc=5) NCC長崎文化放送
-
 ○1月1日 [2030年開業の「大阪IR」に韓国がおびえている理由 絶好調のカジノ業界を襲う「顧客流出」と「大増税」の二重苦](https://news.google.com/rss/articles/CBMickFVX3lxTE9RRVVmdlI1c0xXU3l0Rm1oaEcwQ3YyQ25LNVpJV1JEMkIyc3gwejU5TVZpVFhXalZjTDBUTmFsTFBmWDcyRzlZM2xzYVY2UVlITHZjZW5RcmhuY083RW9ySkhpOWJ4OUdQd0xGVmR5V2ZPZ9IBd0FVX3lxTE1tRThFMXlyRkVFaWdXVEtxcWpTeDB5dmltV0Utb2J4cGRxQUpnRzYzQlpwY3RiWTFHY2wyMUllVGVuVHFkSG9yVUlEaGg1MTF0WV81cE5MbkxfeE54VE54VnJyR0dUZjVoSWxtQWYtR1JDVTdwNlRJ?oc=5) ｄメニューニュース
 
 ○1月1日 [2030年秋、大阪・夢洲に「MGM大阪」開業へ…韓国のカジノ業界がおびえる (2027年1月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jOHh3T0dSTEpZeUVyVThMcHNTV216QzMxcGgzNnBfWlNtTlpCTHZpVTEtbVZYVWg3bFRmSkZXNzlBdUFVTTNoNFZCdWo4LXg1RHl2NlRiTjZzWW51enc?oc=5) ライブドアニュース
 
 ○1月2日 [【行政・法人向け拡大】スパトレ、カジノ管理委員会事務局の職員向けに、業務に特化した講師派遣型の英語研修を提供](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mOFZvVEREdFNvaU5JUzAzcE9reC1Sb2REeWpzdHF1V3FPajlyQUt5SlpSMW5qVHo0ZUdKckk5aHViMXJEWmY0ZW83Ri1oMDdqVlNyb0VIaEo1TE0?oc=5) 朝日新聞
 
+○1月2日 [佐世保商工会議所｢県北地域の振興策として極めて有効｣市にＩＲ誘致を要望(9) | 【長崎】21市町いまコレ！](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoeUNwOVIwT3hDUlVGRmJyeWE3TWpGMUVVZG9LOG5wTm9fRzc3N3R1N0xkbXZQOTN0a3UtZkFmLXNoUWgwUXMyaEY0dXJkZ1I2a0pXQ3VYdTdQQ1N5V0t5TkpTS01qS3N3?oc=5) NCC長崎文化放送
+
 ○1月2日 [佐世保商工会議所｢県北地域の振興策として極めて有効｣市にＩＲ誘致を要望(7) | 【長崎】21市町いまコレ！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nLWMxaV8wYURMOUtGRk9hVjN3TWk2NWdpQzlhMWZSTzZ3WmFYMWpPWU5rZFJFbE9KNmlvYlN6ZHB0bFFpNnlyMDNiZXlaWmlxWGJZWmhYZi1WZHpCTkNMSHJNUElDbTRK?oc=5) NCC長崎文化放送
 
 ○1月2日 [MGM Osaka Hiring: 15,000 Jobs and Dealer School for 2030 IR](https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1pkUEhjaVFCWExXNUl6SVJxZVJocjBhTTN5RXNhNW9KcWV5c0dvVTJRdWNqTHRlWGlYalZ4VWluYld1aXlLbWc5UTFjbDhTOEZjanFwVmdrR1RlS3ZmLUNfRG9JWWJVU1ZKN3BwSWIxT3VxUjB4VFU1aEpPUGt3cHhxRlZ1LTUzd2s5Z3UwQ2Vhc25QcC1IVnJNTHJzLVFmT2c?oc=5) World Casino News
+
+○1月3日 [佐世保商工会議所｢県北地域の振興策として極めて有効｣市にＩＲ誘致を要望(2) | 【長崎】21市町いまコレ！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE04c3U0aFJ3SWpDXzhLOHFqOVd3TEY1MXZwU0M4YVB0b2NlTXFVRjhrclhnbDZiUVVQbDI3MlBkYU5hN2p5RkIyRTYxdnJNaHIzS2dkUEtSenQ3STZsRXl5M0VmU3cwZzNS?oc=5) NCC長崎文化放送
 
 【東京都知事（小池百合子）】
 
